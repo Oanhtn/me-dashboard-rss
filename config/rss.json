@@ -3,10 +3,40 @@
   "items_domestic": 5,
   "items_intl": 3,
   "sources": [
-    { "id": "cafef", "name": "CafeF", "url": "https://cafef.vn/doanh-nghiep.rss", "scope": "domestic", "enabled": true },
-    { "id": "vietstock", "name": "Vietstock", "url": "https://vietstock.vn/0/tin-moi.rss", "scope": "domestic", "enabled": true },
-    { "id": "cnbc-top", "name": "CNBC Top News", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html", "scope": "intl", "enabled": true },
-    { "id": "cnbc-market", "name": "CNBC Market Insider", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20409666", "scope": "intl", "enabled": true },
-    { "id": "yahoo-sp500", "name": "Yahoo Finance · S&P 500", "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=^GSPC&region=US&lang=en-US", "scope": "intl", "enabled": false }
+    {
+      "id": "cafef",
+      "name": "CafeF",
+      "url": "https://cafef.vn/doanh-nghiep.rss",
+      "scope": "domestic",
+      "enabled": true
+    },
+    {
+      "id": "vietstock",
+      "name": "Vietstock",
+      "url": "https://vietstock.vn/0/tin-moi.rss",
+      "scope": "domestic",
+      "enabled": true
+    },
+    {
+      "id": "cnbc-top",
+      "name": "CNBC Top News",
+      "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+      "scope": "intl",
+      "enabled": true
+    },
+    {
+      "id": "cnbc-market",
+      "name": "CNBC Market Insider",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20409666",
+      "scope": "intl",
+      "enabled": true
+    },
+    {
+      "id": "yahoo-sp500",
+      "name": "Yahoo Finance · S&P 500",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=^GSPC&region=US&lang=en-US",
+      "scope": "intl",
+      "enabled": false
+    }
   ]
 }
