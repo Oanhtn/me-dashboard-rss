@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:00:16+00:00",
+  "generated_at": "2026-11-28T23:35:35+00:00",
   "sources": [
     {
       "id": "cafef",
@@ -73,6 +73,11 @@
       "scope": "intl",
       "items": [
         {
+          "title": "AI data center boom strains construction labor across the U.S.",
+          "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+          "published": "2026-11-28T14:00+00:00"
+        },
+        {
           "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
           "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
           "published": "2026-11-28T14:34+00:00"
@@ -83,19 +88,14 @@
           "published": "2026-11-27T22:00+00:00"
         },
         {
-          "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
-          "link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-          "published": "2026-11-27T16:43+00:00"
+          "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+          "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+          "published": "2026-11-28T21:25+00:00"
         },
         {
-          "title": "AI data center boom strains construction labor across the U.S.",
-          "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-          "published": "2026-11-28T14:00+00:00"
-        },
-        {
-          "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-          "link": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
-          "published": "2026-11-28T13:46+00:00"
+          "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+          "link": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+          "published": "2026-11-28T14:06+00:00"
         }
       ],
       "error": null
