@@ -1,11 +1,26 @@
 {
-  "generated_at": "2026-11-29T14:51:37+00:00",
+  "generated_at": "2026-11-29T21:09:06+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Con trai tỷ phú Phạm Nhật Vượng xây đường ống dẫn nước dài gần 30 km, công suất 520 triệu lít/ngày cho siêu dự án gần 80.000 tỷ đồng",
+          "link": "https://cafef.vn/con-trai-ty-phu-pham-nhat-vuong-xay-duong-ong-dan-nuoc-dai-gan-30-km-cong-suat-520-trieu-lit-ngay-cho-sieu-du-an-gan-80000-ty-dong-188261129225311925.chn",
+          "published": "2026-11-29T17:02+00:00"
+        },
+        {
+          "title": "Máy bay Pháp khổng lồ cao gần 17 m, 2 động cơ Rolls-Royce sức đẩy 64,5 tấn, tháo sạch 300 ghế để chở 62 tấn hàng, chọn Hà Nội cho chuyến thương mại đầu tiên",
+          "link": "https://cafef.vn/may-bay-phap-khong-lo-cao-gan-17-m-2-dong-co-rolls-royce-suc-day-645-tan-thao-sach-300-ghe-de-cho-62-tan-hang-chon-ha-noi-cho-chuyen-thuong-mai-dau-tien-188261129224146296.chn",
+          "published": "2026-11-29T17:01+00:00"
+        },
+        {
+          "title": "Việt Nam vượt Nhật Bản và Trung Quốc, trở thành thị trường nghìn tỷ từ chiếc máy đo huyết áp Omron, vừa xây thêm nhà máy thứ hai rộng 12.000 m²",
+          "link": "https://cafef.vn/viet-nam-vuot-nhat-ban-va-trung-quoc-tro-thanh-thi-truong-nghin-ty-tu-chiec-may-do-huyet-ap-omron-vua-xay-them-nha-may-thu-hai-rong-12000-m-188261129223318802.chn",
+          "published": "2026-11-29T17:01+00:00"
+        },
         {
           "title": "Ít ngày trước khi người thừa kế 37 tuổi đột ngột qua đời, gia tộc 11,7 tỷ USD đứng sau chuỗi GO! tại Việt Nam hé lộ khả năng trao quyền điều hành cho người ngoài",
           "link": "https://cafef.vn/it-ngay-truoc-khi-nguoi-thua-ke-37-tuoi-dot-ngot-qua-doi-gia-toc-117-ty-usd-dung-sau-chuoi-go-tai-viet-nam-he-lo-kha-nang-trao-quyen-dieu-hanh-cho-nguoi-ngoai-188261129211613464.chn",
@@ -15,21 +30,6 @@
           "title": "“Ông lớn” bia Sabeco (SAB) đối mặt áp lực kép từ thuế tiêu thụ đặc biệt và chi phí tăng cao",
           "link": "https://cafef.vn/ong-lon-bia-sabeco-sab-doi-mat-ap-luc-kep-tu-thue-tieu-thu-dac-biet-va-chi-phi-tang-cao-18826112920324518.chn",
           "published": "2026-11-29T13:32+00:00"
-        },
-        {
-          "title": "Hà Nội lựa chọn 20 doanh nghiệp công nghệ số thúc đẩy xuất khẩu",
-          "link": "https://cafef.vn/ha-noi-lua-chon-20-doanh-nghiep-cong-nghe-so-thuc-day-xuat-khau-18826112918083037.chn",
-          "published": "2026-11-29T13:08+00:00"
-        },
-        {
-          "title": "Thủ đoạn của ông trùm người Đài Loan trong vụ rửa tiền 373 tỷ đồng đánh bạc ở TPHCM",
-          "link": "https://cafef.vn/thu-doan-cua-ong-trum-nguoi-dai-loan-trong-vu-rua-tien-373-ty-dong-danh-bac-o-tphcm-188261129180706881.chn",
-          "published": "2026-11-29T12:06+00:00"
-        },
-        {
-          "title": "Đại gia Lê Văn Kiểm rót hơn 7.600 tỷ đồng xây nhà máy điện nổi trên mặt hồ lớn bằng 500 sân bóng đá, gấp 1,4 lần công trình từng lớn nhất Đông Nam Á",
-          "link": "https://cafef.vn/dai-gia-le-van-kiem-rot-hon-7600-ty-dong-xay-nha-may-dien-noi-tren-mat-ho-lon-bang-500-san-bong-da-gap-14-lan-cong-trinh-tung-lon-nhat-dong-nam-a-188261129182144884.chn",
-          "published": "2026-11-29T11:21+00:00"
         }
       ],
       "error": null
@@ -39,6 +39,16 @@
       "name": "Vietstock",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Mỹ siết đường tiếp cận chip AI của Trung Quốc qua mạng lưới phân phối Nvidia",
+          "link": "http://vietstock.vn/2026/11/my-siet-duong-tiep-can-chip-ai-cua-trung-quoc-qua-mang-luoi-phan-phoi-nvidia-775-1518943.htm",
+          "published": "2026-11-29T16:30+00:00"
+        },
+        {
+          "title": "Phó Thủ tướng đề nghị liên doanh Geleximco - Chery công bố lộ trình nội địa hóa",
+          "link": "http://vietstock.vn/2026/11/pho-thu-tuong-de-nghi-lien-doanh-geleximco-chery-cong-bo-lo-trinh-noi-dia-hoa-768-1518942.htm",
+          "published": "2026-11-29T15:32+00:00"
+        },
         {
           "title": "Petrovietnam được dùng lợi nhuận sau thuế xử lý chi phí đầu tư dầu khí thất bại",
           "link": "http://vietstock.vn/2026/11/petrovietnam-duoc-dung-loi-nhuan-sau-thue-xu-ly-chi-phi-dau-tu-dau-khi-that-bai-768-1518938.htm",
@@ -53,16 +63,6 @@
           "title": "Chery và Geleximco đang bàn 16 dự án tại Việt Nam",
           "link": "http://vietstock.vn/2026/11/chery-va-geleximco-dang-ban-16-du-an-tai-viet-nam-768-1518934.htm",
           "published": "2026-11-29T13:17+00:00"
-        },
-        {
-          "title": "Thị trường chứng quyền tuần 30/11-04/12/2026: Thị trường phân hóa",
-          "link": "http://vietstock.vn/2026/11/thi-truong-chung-quyen-tuan-3011-04122026-thi-truong-phan-hoa-1636-1518841.htm",
-          "published": "2026-11-29T13:00+00:00"
-        },
-        {
-          "title": "Điện ảnh được kỳ vọng đi đầu trong phát triển công nghiệp văn hóa",
-          "link": "http://vietstock.vn/2026/11/dien-anh-duoc-ky-vong-di-dau-trong-phat-trien-cong-nghiep-van-hoa-768-1518928.htm",
-          "published": "2026-11-29T11:02+00:00"
         }
       ],
       "error": null
@@ -73,9 +73,19 @@
       "scope": "intl",
       "items": [
         {
-          "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
-          "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
-          "published": "2026-11-29T14:28+00:00"
+          "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+          "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+          "published": "2026-11-29T20:10+00:00"
+        },
+        {
+          "title": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
+          "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+          "published": "2026-11-29T20:05+00:00"
+        },
+        {
+          "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
+          "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
+          "published": "2026-11-29T19:55+00:00"
         },
         {
           "title": "Netflix's gaming strategy is maturing. Will it pay off?",
@@ -83,19 +93,9 @@
           "published": "2026-11-29T13:00+00:00"
         },
         {
-          "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
-          "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-          "published": "2026-11-29T09:49+00:00"
-        },
-        {
           "title": "K-beauty’s global boom draws investors — but can the growth last?",
           "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
           "published": "2026-11-29T06:00+00:00"
-        },
-        {
-          "title": "AI data center boom strains construction labor across the U.S.",
-          "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-          "published": "2026-11-28T14:00+00:00"
         }
       ],
       "error": null
