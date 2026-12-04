@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-04T09:36:00+00:00",
+  "generated_at": "2026-12-04T13:09:54+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Thông tin thương hiệu phân mảnh, doanh nghiệp cần làm gì để AI hiểu đúng?",
+          "link": "https://cafef.vn/thong-tin-thuong-hieu-phan-manh-doanh-nghiep-can-lam-gi-de-ai-hieu-dung-188261204182534573.chn",
+          "published": "2026-12-04T12:30+00:00"
+        },
         {
           "title": "Đi tìm \"nền móng\" cho kỷ nguyên phát triển hạ tầng Việt Nam",
           "link": "https://cafef.vn/di-tim-nen-mong-cho-ky-nguyen-phat-trien-ha-tang-viet-nam-18826120415340152.chn",
@@ -25,11 +30,6 @@
           "title": "Cổ phiếu họ FPT bất ngờ nổi sóng: Chủ nhà thuốc Long Châu tăng kịch trần, FPT được kỳ vọng \"tái sinh\" với mức tăng hơn 72%",
           "link": "https://cafef.vn/co-phieu-ho-fpt-bat-ngo-noi-song-chu-nha-thuoc-long-chau-tang-kich-tran-fpt-duoc-ky-vong-tai-sinh-voi-muc-tang-hon-72-188261204151710124.chn",
           "published": "2026-12-04T08:21+00:00"
-        },
-        {
-          "title": "Việt Nam vừa hạ thủy siêu tàu phục vụ 'mạch máu Internet' toàn cầu: Mang 6.500 tấn cáp quang, có cỗ máy đào rãnh dưới đáy đại dương",
-          "link": "https://cafef.vn/viet-nam-vua-ha-thuy-sieu-tau-phuc-vu-mach-mau-internet-toan-cau-mang-6500-tan-cap-quang-co-co-may-dao-ranh-duoi-day-dai-duong-188261204143914128.chn",
-          "published": "2026-12-04T07:59+00:00"
         }
       ],
       "error": null
@@ -40,29 +40,29 @@
       "scope": "domestic",
       "items": [
         {
-          "title": "Kinh doanh thua lỗ, VRG vẫn lên kế hoạch phát hành cổ phiếu thưởng để tăng vốn lên 320 tỷ",
-          "link": "http://vietstock.vn/2026/12/kinh-doanh-thua-lo-vrg-van-len-ke-hoach-phat-hanh-co-phieu-thuong-de-tang-von-len-320-ty-764-1520835.htm",
-          "published": "2026-12-04T09:30+00:00"
+          "title": "Warren Buffett chỉ cách để nhà đầu tư cá nhân đánh bại các chuyên gia",
+          "link": "http://vietstock.vn/2026/12/warren-buffett-chi-cach-de-nha-dau-tu-ca-nhan-danh-bai-cac-chuyen-gia-4261-1520766.htm",
+          "published": "2026-12-04T13:02+00:00"
         },
         {
-          "title": "Bamboo Airways dự kiến bay lại từ tháng 12, đặt mục tiêu trả hết nợ lương trước Tết Nguyên đán",
-          "link": "http://vietstock.vn/2026/12/bamboo-airways-du-kien-bay-lai-tu-thang-12-dat-muc-tieu-tra-het-no-luong-truoc-tet-nguyen-dan-737-1520837.htm",
-          "published": "2026-12-04T09:06+00:00"
+          "title": "Điện Máy Xanh lùi ngày chốt quyền tạm ứng cổ tức hơn 2.5 ngàn tỷ",
+          "link": "http://vietstock.vn/2026/12/dien-may-xanh-lui-ngay-chot-quyen-tam-ung-co-tuc-hon-25-ngan-ty-738-1521045.htm",
+          "published": "2026-12-04T12:47+00:00"
         },
         {
-          "title": "Sowatco tính biến bãi container Suối Tiên thành khu nhà ở 9 ngàn tỷ đồng",
-          "link": "http://vietstock.vn/2026/12/sowatco-tinh-bien-bai-container-suoi-tien-thanh-khu-nha-o-9-ngan-ty-dong-4222-1520629.htm",
-          "published": "2026-12-04T09:00+00:00"
+          "title": "Hanwha đề cử Giám đốc Chiến lược vào HĐQT Pinetree",
+          "link": "http://vietstock.vn/2026/12/hanwha-de-cu-giam-doc-chien-luoc-vao-hdqt-pinetree-214-1521036.htm",
+          "published": "2026-12-04T12:22+00:00"
         },
         {
-          "title": "Gỡ vướng 2,5 triệu mã số thuế tồn và tạm hoãn xuất cảnh",
-          "link": "http://vietstock.vn/2026/12/go-vuong-25-trieu-ma-so-thue-ton-va-tam-hoan-xuat-canh-758-1520849.htm",
-          "published": "2026-12-04T08:57+00:00"
+          "title": "Theo dấu dòng tiền cá mập 04/12: Khối ngoại mua ròng, tự doanh gom MWG và KBC",
+          "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-0412-khoi-ngoai-mua-rong-tu-doanh-gom-mwg-va-kbc-830-1521023.htm",
+          "published": "2026-12-04T11:59+00:00"
         },
         {
-          "title": "Bamboo Airways đón Tổng giám đốc mới giữa khó khăn bủa vây",
-          "link": "http://vietstock.vn/2026/12/bamboo-airways-don-tong-giam-doc-moi-giua-kho-khan-bua-vay-737-1520833.htm",
-          "published": "2026-12-04T08:54+00:00"
+          "title": "VietCredit kế hoạch tăng vốn lên gần 1,800 tỷ qua phát hành cổ phiếu thưởng và ESOP",
+          "link": "http://vietstock.vn/2026/12/vietcredit-ke-hoach-tang-von-len-gan-1800-ty-qua-phat-hanh-co-phieu-thuong-va-esop-764-1520945.htm",
+          "published": "2026-12-04T11:32+00:00"
         }
       ],
       "error": null
@@ -73,29 +73,29 @@
       "scope": "intl",
       "items": [
         {
-          "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-          "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-          "published": "2026-12-04T09:32+00:00"
+          "title": "The big November jobs report will be released Friday. Here's what to expect",
+          "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+          "published": "2026-12-03T21:28+00:00"
         },
         {
-          "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
-          "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-          "published": "2026-12-03T22:08+00:00"
+          "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+          "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+          "published": "2026-12-04T12:04+00:00"
         },
         {
-          "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
-          "link": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
-          "published": "2026-12-04T09:07+00:00"
+          "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+          "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+          "published": "2026-12-04T11:52+00:00"
         },
         {
-          "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
-          "link": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
-          "published": "2026-12-04T06:57+00:00"
+          "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+          "link": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+          "published": "2026-12-04T12:26+00:00"
         },
         {
-          "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-          "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-          "published": "2026-12-04T05:17+00:00"
+          "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+          "link": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+          "published": "2026-12-04T12:21+00:00"
         }
       ],
       "error": null
