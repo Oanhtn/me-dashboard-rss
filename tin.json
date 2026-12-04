@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-04T07:21:50+00:00",
+  "generated_at": "2026-12-04T08:11:43+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Việt Nam vừa hạ thủy siêu tàu phục vụ 'mạch máu Internet' toàn cầu: Mang 6.500 tấn cáp quang, có cỗ máy đào rãnh dưới đáy đại dương",
+          "link": "https://cafef.vn/viet-nam-vua-ha-thuy-sieu-tau-phuc-vu-mach-mau-internet-toan-cau-mang-6500-tan-cap-quang-co-co-may-dao-ranh-duoi-day-dai-duong-188261204143914128.chn",
+          "published": "2026-12-04T07:59+00:00"
+        },
         {
           "title": "Shark Bình dùng 4 công ty ‘ma’ nhận 655 tỷ đồng cổ tức, trốn thuế hơn 32,7 tỷ đồng",
           "link": "https://cafef.vn/shark-binh-dung-4-cong-ty-ma-nhan-655-ty-dong-co-tuc-tron-thue-hon-327-ty-dong-188261204135406551.chn",
@@ -25,11 +30,6 @@
           "title": "Tổng giám đốc nhà máy Samsung kìm khóc khi chia tay người lao động tại Việt Nam",
           "link": "https://cafef.vn/tong-giam-doc-nha-may-samsung-kim-khoc-khi-chia-tay-nguoi-lao-dong-tai-viet-nam-188261204122341778.chn",
           "published": "2026-12-04T05:23+00:00"
-        },
-        {
-          "title": "Đại gia đứng sau tòa tháp Bitexco tiếp tục rót vốn vào Canada, nhắm đến kho tài nguyên hơn 4,6 triệu tấn",
-          "link": "https://cafef.vn/dai-gia-dung-sau-toa-thap-bitexco-tiep-tuc-rot-von-vao-canada-nham-den-kho-tai-nguyen-hon-46-trieu-tan-188261204100902274.chn",
-          "published": "2026-12-04T04:03+00:00"
         }
       ],
       "error": null
@@ -40,29 +40,29 @@
       "scope": "domestic",
       "items": [
         {
-          "title": "SpaceX muốn đưa Việt Nam trở thành trung tâm sản xuất thiết bị Starlink tại khu vực và trên thế giới",
-          "link": "http://vietstock.vn/2026/12/spacex-muon-dua-viet-nam-tro-thanh-trung-tam-san-xuat-thiet-bi-starlink-tai-khu-vuc-va-tren-the-gioi-768-1520779.htm",
-          "published": "2026-12-04T07:17+00:00"
+          "title": "Ngành cá tra đặt mục tiêu năm 2027 xuất khẩu 2,4 tỷ USD",
+          "link": "http://vietstock.vn/2026/12/nganh-ca-tra-dat-muc-tieu-nam-2027-xuat-khau-24-ty-usd-118-1520838.htm",
+          "published": "2026-12-04T08:09+00:00"
         },
         {
-          "title": "Nhịp đập Thị trường 04/12: Lùi về dưới mốc tham chiếu, thị trường phân hóa rõ nét",
-          "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0412-lui-ve-duoi-moc-tham-chieu-thi-truong-phan-hoa-ro-net-1636-1520725.htm",
-          "published": "2026-12-04T07:12+00:00"
+          "title": "Mỹ dọa trừng phạt các quốc gia hàng hải vì thuế carbon",
+          "link": "http://vietstock.vn/2026/12/my-doa-trung-phat-cac-quoc-gia-hang-hai-vi-thue-carbon-775-1520795.htm",
+          "published": "2026-12-04T08:05+00:00"
         },
         {
-          "title": "Chi tiết mức tăng phí trên 4 tuyến cao tốc từ tháng 1/ 2027",
-          "link": "http://vietstock.vn/2026/12/chi-tiet-muc-tang-phi-tren-4-tuyen-cao-toc-tu-thang-1-2027-768-1520797.htm",
-          "published": "2026-12-04T07:09+00:00"
+          "title": "Cục Thuế: Ưu tiên hỗ trợ đặc biệt kiều bào gỡ vướng nghĩa vụ thuế",
+          "link": "http://vietstock.vn/2026/12/cuc-thue-uu-tien-ho-tro-dac-biet-kieu-bao-go-vuong-nghia-vu-thue-758-1520815.htm",
+          "published": "2026-12-04T07:57+00:00"
         },
         {
-          "title": "Phân tích kỹ thuật phiên chiều 04/12: Áp lực bán vẫn hiện hữu",
-          "link": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-0412-ap-luc-ban-van-hien-huu-585-1520769.htm",
-          "published": "2026-12-04T06:03+00:00"
+          "title": "Bộ Xây dựng yêu cầu xác định rõ thời hạn triển khai các hạng mục, dịch vụ tại sân bay Long Thành",
+          "link": "http://vietstock.vn/2026/12/bo-xay-dung-yeu-cau-xac-dinh-ro-thoi-han-trien-khai-cac-hang-muc-dich-vu-tai-san-bay-long-thanh-4222-1520810.htm",
+          "published": "2026-12-04T07:56+00:00"
         },
         {
-          "title": "Ngành địa ốc và nguy cơ tái diễn căng thẳng tài chính",
-          "link": "http://vietstock.vn/2026/12/nganh-dia-oc-va-nguy-co-tai-dien-cang-thang-tai-chinh-4220-1519208.htm",
-          "published": "2026-12-04T06:02+00:00"
+          "title": "Tập đoàn Bảo Việt còn 1,950 tỷ vốn huy động từ năm 2019 chưa sử dụng hết",
+          "link": "http://vietstock.vn/2026/12/tap-doan-bao-viet-con-1950-ty-von-huy-dong-tu-nam-2019-chua-su-dung-het-3113-1520773.htm",
+          "published": "2026-12-04T07:36+00:00"
         }
       ],
       "error": null
