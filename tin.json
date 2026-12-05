@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:50:41+00:00",
+  "generated_at": "2026-12-05T23:29:53+00:00",
   "sources": [
     {
       "id": "cafef",
@@ -73,14 +73,14 @@
       "scope": "intl",
       "items": [
         {
+          "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+          "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+          "published": "2026-12-05T12:00+00:00"
+        },
+        {
           "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
           "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
           "published": "2026-12-05T15:23+00:00"
-        },
-        {
-          "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-          "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
-          "published": "2026-12-05T13:52+00:00"
         },
         {
           "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
@@ -88,14 +88,14 @@
           "published": "2026-12-05T16:58+00:00"
         },
         {
-          "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-          "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-          "published": "2026-12-05T12:00+00:00"
+          "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+          "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+          "published": "2026-12-05T21:33+00:00"
         },
         {
-          "title": "Trump names Michael Waltz as White House press secretary",
-          "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-          "published": "2026-12-05T15:01+00:00"
+          "title": "The Path: A mother's fight to treat Angelman Syndrome",
+          "link": "https://www.cnbc.com/2026/12/04/the-path-a-mothers-fight-to-treat-angelman-syndrome.html",
+          "published": "2026-12-05T00:25+00:00"
         }
       ],
       "error": null
