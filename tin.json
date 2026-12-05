@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-05T08:57:57+00:00",
+  "generated_at": "2026-12-05T09:50:50+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Chuỗi nhà hàng được Golden Gate mang về Việt Nam, từng thuộc NovaGroup gặp biến cố: Đóng cửa một nửa cửa hàng tại Singapore, 120 nhân viên mất việc",
+          "link": "https://cafef.vn/chuoi-nha-hang-duoc-golden-gate-mang-ve-viet-nam-tung-thuoc-novagroup-gap-bien-co-dong-cua-mot-nua-cua-hang-tai-singapore-120-nhan-vien-mat-viec-188261205160525643.chn",
+          "published": "2026-12-05T09:09+00:00"
+        },
         {
           "title": "Viettel hé lộ dàn tên lửa hiện đại cỡ lớn: Có loại dài tới 5 m, nặng 600 kg, bay cận âm với tầm xa 80 km",
           "link": "https://cafef.vn/viettel-he-lo-dan-ten-lua-hien-dai-co-lon-co-loai-dai-toi-5-m-nang-600-kg-bay-can-am-voi-tam-xa-80-km-188261205153427336.chn",
@@ -17,7 +22,7 @@
           "published": "2026-12-05T07:59+00:00"
         },
         {
-          "title": "Tân binh của tỷ phú Phạm Nhật Vượng gặp đối thủ hơn 20 năm kinh nghiệm, liên tiếp so găng giành loạt dự án gần 65.000 tỷ đồng",
+          "title": "Tân binh của tỷ phú Phạm Nhật Vượng liên tiếp so găng giành loạt dự án gần 65.000 tỷ đồng",
           "link": "https://cafef.vn/tan-binh-cua-ty-phu-pham-nhat-vuong-gap-doi-thu-hon-20-nam-kinh-nghiem-lien-tiep-so-gang-gianh-loat-du-an-gan-65000-ty-dong-188261205144105325.chn",
           "published": "2026-12-05T07:40+00:00"
         },
@@ -25,11 +30,6 @@
           "title": "Gần 56% doanh nghiệp Việt chưa định ứng dụng AI: Nhà khoa học VinFuture hiến kế thu hẹp khoảng cách số",
           "link": "https://cafef.vn/gan-56-doanh-nghiep-viet-chua-dinh-ung-dung-ai-nha-khoa-hoc-vinfuture-hien-ke-thu-hep-khoang-cach-so-188261205113228397.chn",
           "published": "2026-12-05T05:00+00:00"
-        },
-        {
-          "title": "Gặp Thiếu tướng Nguyễn Hữu Ngọc, ông Trịnh Văn Quyết muốn đưa FLC tham gia các dự án cao tốc, sân bay cùng doanh nghiệp thuộc Bộ Quốc phòng",
-          "link": "https://cafef.vn/gap-thieu-tuong-nguyen-huu-ngoc-ong-trinh-van-quyet-muon-dua-flc-tham-gia-cac-du-an-cao-toc-san-bay-cung-doanh-nghiep-thuoc-bo-quoc-phong-188261205103403883.chn",
-          "published": "2026-12-05T03:50+00:00"
         }
       ],
       "error": null
