@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-05T09:50:50+00:00",
+  "generated_at": "2026-12-05T10:38:28+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Đại công trường 9.139ha: 30.000 người miệt mài xây dựng siêu dự án lớn nhất lịch sử Vingroup",
+          "link": "https://cafef.vn/dai-cong-truong-9139ha-30000-nguoi-miet-mai-xay-dung-sieu-du-an-lon-nhat-lich-su-vingroup-1882612051709059.chn",
+          "published": "2026-12-05T10:08+00:00"
+        },
         {
           "title": "Chuỗi nhà hàng được Golden Gate mang về Việt Nam, từng thuộc NovaGroup gặp biến cố: Đóng cửa một nửa cửa hàng tại Singapore, 120 nhân viên mất việc",
           "link": "https://cafef.vn/chuoi-nha-hang-duoc-golden-gate-mang-ve-viet-nam-tung-thuoc-novagroup-gap-bien-co-dong-cua-mot-nua-cua-hang-tai-singapore-120-nhan-vien-mat-viec-188261205160525643.chn",
@@ -25,11 +30,6 @@
           "title": "Tân binh của tỷ phú Phạm Nhật Vượng liên tiếp so găng giành loạt dự án gần 65.000 tỷ đồng",
           "link": "https://cafef.vn/tan-binh-cua-ty-phu-pham-nhat-vuong-gap-doi-thu-hon-20-nam-kinh-nghiem-lien-tiep-so-gang-gianh-loat-du-an-gan-65000-ty-dong-188261205144105325.chn",
           "published": "2026-12-05T07:40+00:00"
-        },
-        {
-          "title": "Gần 56% doanh nghiệp Việt chưa định ứng dụng AI: Nhà khoa học VinFuture hiến kế thu hẹp khoảng cách số",
-          "link": "https://cafef.vn/gan-56-doanh-nghiep-viet-chua-dinh-ung-dung-ai-nha-khoa-hoc-vinfuture-hien-ke-thu-hep-khoang-cach-so-188261205113228397.chn",
-          "published": "2026-12-05T05:00+00:00"
         }
       ],
       "error": null
@@ -40,29 +40,29 @@
       "scope": "domestic",
       "items": [
         {
+          "title": "Bà Christine Lagarde được đề cử làm Chủ tịch Diễn đàn Kinh tế Thế giới",
+          "link": "http://vietstock.vn/2026/12/ba-christine-lagarde-duoc-de-cu-lam-chu-tich-dien-dan-kinh-te-the-gioi-775-1521139.htm",
+          "published": "2026-12-05T10:10+00:00"
+        },
+        {
+          "title": "TP Hồ Chí Minh: Tổng lực cho mục tiêu thu ngân sách vượt ngưỡng 1 triệu tỷ đồng",
+          "link": "http://vietstock.vn/2026/12/tp-ho-chi-minh-tong-luc-cho-muc-tieu-thu-ngan-sach-vuot-nguong-1-trieu-ty-dong-768-1521138.htm",
+          "published": "2026-12-05T09:18+00:00"
+        },
+        {
+          "title": "20 địa phương dự kiến tăng trưởng hai con số, động lực đến từ đâu?",
+          "link": "http://vietstock.vn/2026/12/20-dia-phuong-du-kien-tang-truong-hai-con-so-dong-luc-den-tu-dau-768-1521137.htm",
+          "published": "2026-12-05T08:18+00:00"
+        },
+        {
           "title": "Khai mạc Giải Marathon Quốc tế TP.HCM Techcombank lần thứ 9 năm 2026: Giải chạy biểu trưng của Thành phố, mở đầu Tuần lễ Du lịch TP.HCM, lan tỏa tinh thần “Một bước chạy, triệu bước tiến”",
           "link": "http://vietstock.vn/2026/12/khai-mac-giai-marathon-quoc-te-tphcm-techcombank-lan-thu-9-nam-2026-giai-chay-bieu-trung-cua-thanh-pho-mo-dau-tuan-le-du-lich-tphcm-lan-toa-tinh-than-mot-buoc-chay-trieu-buoc-tien-757-1521135.htm",
           "published": "2026-12-05T07:12+00:00"
         },
         {
-          "title": "Ai đang nắm giữ \"yết hầu\" AI của nước Mỹ?",
-          "link": "http://vietstock.vn/2026/12/ai-dang-nam-giu-yet-hau-ai-cua-nuoc-my-775-1519552.htm",
-          "published": "2026-12-05T06:02+00:00"
-        },
-        {
-          "title": "Nhóm CII mua thêm cổ phiếu PC1, thu hẹp đầu tư tại HUT",
-          "link": "http://vietstock.vn/2026/12/nhom-cii-mua-them-co-phieu-pc1-thu-hep-dau-tu-tai-hut-739-1521133.htm",
-          "published": "2026-12-05T05:38+00:00"
-        },
-        {
-          "title": "VPBank - Ngân hàng đầu tiên và duy nhất lập “hat trick” tại VLCA",
-          "link": "http://vietstock.vn/2026/12/vpbank-ngan-hang-dau-tien-va-duy-nhat-lap-hat-trick-tai-vlca-757-1521126.htm",
-          "published": "2026-12-05T05:02+00:00"
-        },
-        {
-          "title": "VietABank hạ mục tiêu lợi nhuận năm 2026, cổ phiếu dưới mệnh giá",
-          "link": "http://vietstock.vn/2026/12/vietabank-ha-muc-tieu-loi-nhuan-nam-2026-co-phieu-duoi-menh-gia-757-1521117.htm",
-          "published": "2026-12-05T04:45+00:00"
+          "title": "Hơn trăm căn nhà thấp tầng được gỡ vướng để cấp sổ",
+          "link": "http://vietstock.vn/2026/12/hon-tram-can-nha-thap-tang-duoc-go-vuong-de-cap-so-4222-1521136.htm",
+          "published": "2026-12-05T07:02+00:00"
         }
       ],
       "error": null
