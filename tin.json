@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:34:48+00:00",
+  "generated_at": "2026-12-05T07:31:27+00:00",
   "sources": [
     {
       "id": "cafef",
@@ -40,6 +40,11 @@
       "scope": "domestic",
       "items": [
         {
+          "title": "Khai mạc Giải Marathon Quốc tế TP.HCM Techcombank lần thứ 9 năm 2026: Giải chạy biểu trưng của Thành phố, mở đầu Tuần lễ Du lịch TP.HCM, lan tỏa tinh thần “Một bước chạy, triệu bước tiến”",
+          "link": "http://vietstock.vn/2026/12/khai-mac-giai-marathon-quoc-te-tphcm-techcombank-lan-thu-9-nam-2026-giai-chay-bieu-trung-cua-thanh-pho-mo-dau-tuan-le-du-lich-tphcm-lan-toa-tinh-than-mot-buoc-chay-trieu-buoc-tien-757-1521135.htm",
+          "published": "2026-12-05T07:12+00:00"
+        },
+        {
           "title": "Ai đang nắm giữ \"yết hầu\" AI của nước Mỹ?",
           "link": "http://vietstock.vn/2026/12/ai-dang-nam-giu-yet-hau-ai-cua-nuoc-my-775-1519552.htm",
           "published": "2026-12-05T06:02+00:00"
@@ -58,11 +63,6 @@
           "title": "VietABank hạ mục tiêu lợi nhuận năm 2026, cổ phiếu dưới mệnh giá",
           "link": "http://vietstock.vn/2026/12/vietabank-ha-muc-tieu-loi-nhuan-nam-2026-co-phieu-duoi-menh-gia-757-1521117.htm",
           "published": "2026-12-05T04:45+00:00"
-        },
-        {
-          "title": "Tập đoàn Bảo Việt (BVH): Gần 2 thập kỷ được vinh danh doanh nghiệp niêm yết xuất sắc",
-          "link": "http://vietstock.vn/2026/12/tap-doan-bao-viet-bvh-gan-2-thap-ky-duoc-vinh-danh-doanh-nghiep-niem-yet-xuat-sac-737-1521120.htm",
-          "published": "2026-12-05T04:32+00:00"
         }
       ],
       "error": null
@@ -88,14 +88,14 @@
           "published": "2026-12-04T20:51+00:00"
         },
         {
+          "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+          "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+          "published": "2026-12-05T06:00+00:00"
+        },
+        {
           "title": "10-year Treasury yield slides after unexpected November decline in jobs",
           "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
           "published": "2026-12-04T21:11+00:00"
-        },
-        {
-          "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-          "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-          "published": "2026-12-04T20:44+00:00"
         }
       ],
       "error": null
