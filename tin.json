@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-12-06T13:37:47+00:00",
+  "generated_at": "2026-12-06T15:57:08+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Nhà thầu gần 70 năm tuổi từng xây Nhà Quốc hội và sân bay Long Thành có Chủ tịch mới SN 1977",
+          "link": "https://cafef.vn/nha-thau-gan-70-nam-tuoi-tung-xay-nha-quoc-hoi-va-san-bay-long-thanh-co-chu-tich-moi-sn-1977-188261204142430652.chn",
+          "published": "2026-12-06T14:44+00:00"
+        },
+        {
+          "title": "Sớm gỡ vướng hợp đồng mua bán điện Nhà máy Nhiệt điện Thái Bình 2",
+          "link": "https://cafef.vn/som-go-vuong-hop-dong-mua-ban-dien-nha-may-nhiet-dien-thai-binh-2-18826120621300569.chn",
+          "published": "2026-12-06T14:29+00:00"
+        },
         {
           "title": "Samsung Việt Nam mở rộng tuyển dụng nhân lực phục vụ phát triển các dự án mới",
           "link": "https://cafef.vn/samsung-viet-nam-mo-rong-tuyen-dung-nhan-luc-phuc-vu-phat-trien-cac-du-an-moi-188261206203201764.chn",
@@ -20,16 +30,6 @@
           "title": "Tòa tháp biểu tượng của TP.HCM cắm cọc sâu tới 90 m để đỡ 123.680 tấn trên nền đất yếu: Móng bè dày 4 m, 4 tầng hầm đào từ trên xuống giúp rút ngắn ít nhất 1 năm thi công",
           "link": "https://cafef.vn/toa-thap-bieu-tuong-cua-tphcm-cam-coc-sau-toi-90-m-de-do-123680-tan-tren-nen-dat-yeu-mong-be-day-4-m-4-tang-ham-dao-tu-tren-xuong-giup-rut-ngan-it-nhat-1-nam-thi-cong-188261206153526663.chn",
           "published": "2026-12-06T08:34+00:00"
-        },
-        {
-          "title": "10 năm trước nông dân phải đổ bỏ sữa, nay siêu nhà máy 800 triệu lít lớn nhất Đông Nam Á của Vinamilk lại thiếu nguyên liệu",
-          "link": "https://cafef.vn/10-nam-truoc-nong-dan-phai-do-bo-sua-nay-sieu-nha-may-800-trieu-lit-lon-nhat-dong-nam-a-cua-vinamilk-lai-thieu-nguyen-lieu-188261206124805933.chn",
-          "published": "2026-12-06T05:47+00:00"
-        },
-        {
-          "title": "DIG miễn nhiệm một Phó Tổng giám đốc và Chủ tịch Uỷ ban Kiểm toán",
-          "link": "https://cafef.vn/dig-mien-nhiem-mot-pho-tong-giam-doc-va-chu-tich-uy-ban-kiem-toan-188261206121428979.chn",
-          "published": "2026-12-06T05:14+00:00"
         }
       ],
       "error": null
@@ -39,6 +39,11 @@
       "name": "Vietstock",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Doanh nghiệp sẽ tham gia ít nhất 30% nhiệm vụ khoa học công nghệ",
+          "link": "http://vietstock.vn/2026/12/doanh-nghiep-se-tham-gia-it-nhat-30-nhiem-vu-khoa-hoc-cong-nghe-768-1521180.htm",
+          "published": "2026-12-06T15:02+00:00"
+        },
         {
           "title": "Góc nhìn tuần 07-11/12: Trông đợi vào nhóm ngân hàng",
           "link": "http://vietstock.vn/2026/12/goc-nhin-tuan-07-1112-trong-doi-vao-nhom-ngan-hang-145-1521082.htm",
@@ -58,11 +63,6 @@
           "title": "Gamuda Land sắp tung 4 dự án mới vào Việt Nam trong 6 tháng tới, sau năm lãi 3,760 tỷ đồng",
           "link": "http://vietstock.vn/2026/12/gamuda-land-sap-tung-4-du-an-moi-vao-viet-nam-trong-6-thang-toi-sau-nam-lai-3760-ty-dong-4222-1521176.htm",
           "published": "2026-12-06T11:25+00:00"
-        },
-        {
-          "title": "Vietstock Weekly 07-11/12/2026: Chờ tín hiệu từ dòng tiền",
-          "link": "http://vietstock.vn/2026/12/vietstock-weekly-07-11122026-cho-tin-hieu-tu-dong-tien-1636-1521098.htm",
-          "published": "2026-12-06T11:00+00:00"
         }
       ],
       "error": null
@@ -73,9 +73,9 @@
       "scope": "intl",
       "items": [
         {
-          "title": "AI is changing the labor market — even if it’s not killing jobs",
-          "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-          "published": "2026-12-05T13:00+00:00"
+          "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+          "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+          "published": "2026-12-06T14:19+00:00"
         },
         {
           "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
@@ -93,9 +93,9 @@
           "published": "2026-12-05T13:52+00:00"
         },
         {
-          "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-          "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-          "published": "2026-12-05T12:00+00:00"
+          "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+          "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+          "published": "2026-12-06T06:00+00:00"
         }
       ],
       "error": null
