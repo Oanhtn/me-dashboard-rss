@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:37:50+00:00",
+  "generated_at": "2026-12-06T21:29:02+00:00",
   "sources": [
     {
       "id": "cafef",
@@ -83,6 +83,11 @@
           "published": "2026-12-06T17:21+00:00"
         },
         {
+          "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+          "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+          "published": "2026-12-06T20:23+00:00"
+        },
+        {
           "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
           "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
           "published": "2026-12-06T10:24+00:00"
@@ -91,11 +96,6 @@
           "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
           "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
           "published": "2026-12-06T06:00+00:00"
-        },
-        {
-          "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-          "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
-          "published": "2026-12-05T13:52+00:00"
         }
       ],
       "error": null
