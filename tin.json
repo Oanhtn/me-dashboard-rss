@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-12-07T15:00:55+00:00",
+  "generated_at": "2026-12-07T16:44:56+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Máy bay khổng lồ 413 tấn của hãng bay châu Âu lần đầu đến Việt Nam: 4 động cơ với sức đẩy gần 115 tấn, tầm bay tới 12.000 km",
+          "link": "https://cafef.vn/may-bay-khong-lo-413-tan-cua-hang-bay-chau-au-lan-dau-den-viet-nam-4-dong-co-voi-suc-day-gan-115-tan-tam-bay-toi-12000-km-188261207104430264.chn",
+          "published": "2026-12-07T15:32+00:00"
+        },
+        {
+          "title": "Chứng khoán Kafi bổ nhiệm cùng lúc 2 Phó Tổng Giám đốc, chuẩn bị huy động thêm 1.875 tỷ đồng",
+          "link": "https://cafef.vn/chung-khoan-kafi-bo-nhiem-cung-luc-2-pho-tong-giam-doc-chuan-bi-huy-dong-them-1875-ty-dong-188261207210557891.chn",
+          "published": "2026-12-07T14:04+00:00"
+        },
         {
           "title": "Nhà máy VinFast Hải Phòng chính thức sản xuất xe tự lái cấp độ 4, chuẩn bị xuất sang Mỹ và châu Âu",
           "link": "https://cafef.vn/nha-may-vinfast-hai-phong-chinh-thuc-san-xuat-xe-tu-lai-cap-do-4-chuan-bi-xuat-sang-my-va-chau-au-188261207205142957.chn",
@@ -20,16 +30,6 @@
           "title": "Thép Việt chuyển quyền sở hữu 12 triệu cổ phiếu POM theo yêu cầu thi hành án",
           "link": "https://cafef.vn/thep-viet-chuyen-quyen-so-huu-12-trieu-co-phieu-pom-theo-yeu-cau-thi-hanh-an-188261207203148421.chn",
           "published": "2026-12-07T13:31+00:00"
-        },
-        {
-          "title": "Cựu Tổng giám đốc Tổng công ty Khoáng sản TKV - CTCP bị khởi tố trong vụ Hóa chất Đức Giang",
-          "link": "https://cafef.vn/cuu-tong-giam-doc-tong-cong-ty-khoang-san-tkv-ctcp-bi-khoi-to-trong-vu-hoa-chat-duc-giang-188261207192950992.chn",
-          "published": "2026-12-07T13:25+00:00"
-        },
-        {
-          "title": "Khởi tố Tổng Giám đốc Công ty Khoáng sản TKV Trịnh Văn Tuệ",
-          "link": "https://cafef.vn/khoi-to-tong-giam-doc-cong-ty-khoang-san-tkv-trinh-van-tue-188261207193919367.chn",
-          "published": "2026-12-07T12:59+00:00"
         }
       ],
       "error": null
@@ -39,6 +39,16 @@
       "name": "Vietstock",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Vĩnh Long chấp thuận đầu tư dự án điện mặt trời hơn 808 tỷ đồng",
+          "link": "http://vietstock.vn/2026/12/vinh-long-chap-thuan-dau-tu-du-an-dien-mat-troi-hon-808-ty-dong-768-1521633.htm",
+          "published": "2026-12-07T16:32+00:00"
+        },
+        {
+          "title": "Kafi bổ nhiệm cùng lúc hai Phó Tổng Giám đốc",
+          "link": "http://vietstock.vn/2026/12/kafi-bo-nhiem-cung-luc-hai-pho-tong-giam-doc-214-1521631.htm",
+          "published": "2026-12-07T15:32+00:00"
+        },
         {
           "title": "Cựu Tổng Giám đốc KSV bị khởi tố trong vụ án Hóa chất Đức Giang",
           "link": "http://vietstock.vn/2026/12/cuu-tong-giam-doc-ksv-bi-khoi-to-trong-vu-an-hoa-chat-duc-giang-214-1521624.htm",
@@ -53,16 +63,6 @@
           "title": "Dòng tiền tập trung ở nhóm ngân hàng, rút khỏi bất động sản, chứng khoán",
           "link": "http://vietstock.vn/2026/12/dong-tien-tap-trung-o-nhom-ngan-hang-rut-khoi-bat-dong-san-chung-khoan-830-1521460.htm",
           "published": "2026-12-07T13:30+00:00"
-        },
-        {
-          "title": "Thị trường chứng quyền ngày 08/12/2026: Áp lực bán vẫn còn",
-          "link": "http://vietstock.vn/2026/12/thi-truong-chung-quyen-ngay-08122026-ap-luc-ban-van-con-1636-1521400.htm",
-          "published": "2026-12-07T13:00+00:00"
-        },
-        {
-          "title": "Chứng khoán phái sinh ngày 08/12/2026: Chưa hết thận trọng?",
-          "link": "http://vietstock.vn/2026/12/chung-khoan-phai-sinh-ngay-08122026-chua-het-than-trong-1636-1521379.htm",
-          "published": "2026-12-07T12:30+00:00"
         }
       ],
       "error": null
@@ -75,7 +75,7 @@
         {
           "title": "SpaceX and Tesla terminate merger talks after valuation clash",
           "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-          "published": "2026-12-07T14:47+00:00"
+          "published": "2026-12-07T16:31+00:00"
         },
         {
           "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
@@ -85,17 +85,17 @@
         {
           "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
           "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
-          "published": "2026-12-07T13:49+00:00"
+          "published": "2026-12-07T15:55+00:00"
+        },
+        {
+          "title": "Uncle Nearest whiskey founders charged in $250M fraud",
+          "link": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
+          "published": "2026-12-07T16:18+00:00"
         },
         {
           "title": "New York Times to acquire film review platform Letterboxd",
           "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
           "published": "2026-12-07T14:28+00:00"
-        },
-        {
-          "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-          "link": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-          "published": "2026-12-07T11:30+00:00"
         }
       ],
       "error": null
