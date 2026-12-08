@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-08T06:44:03+00:00",
+  "generated_at": "2026-12-08T07:31:35+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Đại gia Xuân Trường đưa 2.000 tấn đá granite đỏ lên đỉnh núi Thất Tinh: 200 nghệ nhân Ấn Độ ghép từng khối không dùng xi măng, mất hơn 1 năm mới hoàn thành",
+          "link": "https://cafef.vn/dai-gia-xuan-truong-dua-2000-tan-da-granite-do-len-dinh-nui-that-tinh-200-nghe-nhan-an-do-ghep-tung-khoi-khong-dung-xi-mang-mat-hon-1-nam-moi-hoan-thanh-188261208140745993.chn",
+          "published": "2026-12-08T07:06+00:00"
+        },
         {
           "title": "Bầu Đức: Nợ 36.000 tỷ đồng, tôi không chọn cách vay nợ mới để trả nợ cũ vì chẳng khác nào nuôi bệnh ung thư",
           "link": "https://cafef.vn/bau-duc-no-36000-ty-dong-toi-khong-chon-cach-vay-no-moi-de-tra-no-cu-vi-chang-khac-nao-nuoi-benh-ung-thu-188261208113052719.chn",
@@ -25,11 +30,6 @@
           "title": "CENTRAL của ông Trần Quang Tuấn là nhà thầu chính xây dựng dự án 9.000 tỷ đồng tại Đài Loan (Trung Quốc), sau siêu tháp cao 369 m",
           "link": "https://cafef.vn/central-cua-ong-tran-quang-tuan-la-nha-thau-chinh-xay-dung-du-an-9000-ty-dong-tai-dai-loan-trung-quoc-sau-sieu-thap-cao-369-m-188261208104457517.chn",
           "published": "2026-12-08T03:53+00:00"
-        },
-        {
-          "title": "Chưa đầy một năm, đội bay Boeing của tỷ phú Nguyễn Thị Phương Thảo tại Thái Lan đã lớn đến mức nào?",
-          "link": "https://cafef.vn/chua-day-mot-nam-doi-bay-boeing-cua-ty-phu-nguyen-thi-phuong-thao-tai-thai-lan-da-lon-den-muc-nao-188261208105215959.chn",
-          "published": "2026-12-08T03:50+00:00"
         }
       ],
       "error": null
@@ -39,6 +39,16 @@
       "name": "Vietstock",
       "scope": "domestic",
       "items": [
+        {
+          "title": "TPHCM công khai 74 giấy phép khai thác khoáng sản làm vật liệu xây dựng còn hiệu lực",
+          "link": "http://vietstock.vn/2026/12/tphcm-cong-khai-74-giay-phep-khai-thac-khoang-san-lam-vat-lieu-xay-dung-con-hieu-luc-4221-1521756.htm",
+          "published": "2026-12-08T07:15+00:00"
+        },
+        {
+          "title": "VNR sắp chi gần 211 tỷ tạm ứng cổ tức, SCIC và Swiss Re bỏ túi gần 138 tỷ",
+          "link": "http://vietstock.vn/2026/12/vnr-sap-chi-gan-211-ty-tam-ung-co-tuc-scic-va-swiss-re-bo-tui-gan-138-ty-738-1521724.htm",
+          "published": "2026-12-08T07:02+00:00"
+        },
         {
           "title": "Hà Nội dự kiến sáp nhập 2 tổng công ty địa ốc UDIC và Handico",
           "link": "http://vietstock.vn/2026/12/ha-noi-du-kien-sap-nhap-2-tong-cong-ty-dia-oc-udic-va-handico-4220-1521762.htm",
@@ -53,16 +63,6 @@
           "title": "Đồng Nai quy hoạch khu đô thị 492ha bên hồ Lộc An, gần sân bay Long Thành",
           "link": "http://vietstock.vn/2026/12/dong-nai-quy-hoach-khu-do-thi-492ha-ben-ho-loc-an-gan-san-bay-long-thanh-4221-1521751.htm",
           "published": "2026-12-08T06:19+00:00"
-        },
-        {
-          "title": "Phân tích kỹ thuật phiên chiều 08/12: Rủi ro gia tăng",
-          "link": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-0812-rui-ro-gia-tang-585-1521753.htm",
-          "published": "2026-12-08T06:06+00:00"
-        },
-        {
-          "title": "Trung tâm Tài chính quốc tế: Từ danh sách thành viên đến dòng vốn thực",
-          "link": "http://vietstock.vn/2026/12/trung-tam-tai-chinh-quoc-te-tu-danh-sach-thanh-vien-den-dong-von-thuc-761-1518468.htm",
-          "published": "2026-12-08T06:02+00:00"
         }
       ],
       "error": null
@@ -73,9 +73,9 @@
       "scope": "intl",
       "items": [
         {
-          "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-          "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-          "published": "2026-12-08T00:00+00:00"
+          "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+          "link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+          "published": "2026-12-07T23:29+00:00"
         },
         {
           "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
@@ -83,9 +83,9 @@
           "published": "2026-12-08T06:31+00:00"
         },
         {
-          "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
-          "link": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
-          "published": "2026-12-08T06:00+00:00"
+          "title": "Treasury yields little changed ahead of Fed’s December meeting",
+          "link": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+          "published": "2026-12-08T07:17+00:00"
         },
         {
           "title": "U.S. State Department payment system hacked, shut down: NBC",
