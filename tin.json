@@ -1,11 +1,26 @@
 {
-  "generated_at": "2026-12-09T06:55:20+00:00",
+  "generated_at": "2026-12-09T07:53:37+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Hành trình 50 năm Dalatmilk: Mảnh ghép di sản trong ngành sữa Việt từ món quà lịch sử",
+          "link": "https://cafef.vn/hanh-trinh-50-nam-dalatmilk-manh-ghep-di-san-trong-nganh-sua-viet-tu-mon-qua-lich-su-188261209141629436.chn",
+          "published": "2026-12-09T07:30+00:00"
+        },
+        {
+          "title": "Cận cảnh khu đất sắp xây tòa tháp Trump Tower 86 tầng, cao nhất Thủ đô",
+          "link": "https://cafef.vn/can-canh-khu-dat-sap-xay-toa-thap-trump-tower-86-tang-cao-nhat-thu-do-188261209124421404.chn",
+          "published": "2026-12-09T07:05+00:00"
+        },
+        {
+          "title": "Tập đoàn Trung Quốc ký hợp đồng nhận thầu tại dự án đường sắt hơn 11 tỷ USD kết nối vùng Tây Bắc Việt Nam với Hải Phòng",
+          "link": "https://cafef.vn/tap-doan-trung-quoc-ky-hop-dong-nhan-thau-tai-du-an-duong-sat-hon-11-ty-usd-ket-noi-vung-tay-bac-viet-nam-voi-hai-phong-188261209135646946.chn",
+          "published": "2026-12-09T06:58+00:00"
+        },
         {
           "title": "Vinachem liên tiếp ký hợp tác với hai trường đại học công nghiệp, dự kiến dành 50 tỷ đồng, mỗi năm hỗ trợ từ 50 đến 100 sinh viên",
           "link": "https://cafef.vn/vinachem-lien-tiep-ky-hop-tac-voi-hai-truong-dai-hoc-cong-nghiep-du-kien-danh-50-ty-dong-moi-nam-ho-tro-tu-50-den-100-sinh-vien-188261209124006192.chn",
@@ -15,21 +30,6 @@
           "title": "Bamboo Airways bị đòi nợ gần 3.000 tỷ đồng",
           "link": "https://cafef.vn/bamboo-airways-bi-doi-no-so-tien-hon-2721-ty-dong-188261209122557049.chn",
           "published": "2026-12-09T05:33+00:00"
-        },
-        {
-          "title": "Tổng Giám đốc Vincom Retail: Tín nhiệm tốt nhất là tín nhiệm được xây dựng khi doanh nghiệp chưa cần vay",
-          "link": "https://cafef.vn/tong-giam-doc-vincom-retail-tin-nhiem-tot-nhat-la-tin-nhiem-duoc-xay-dung-khi-doanh-nghiep-chua-can-vay-188261209120652606.chn",
-          "published": "2026-12-09T05:06+00:00"
-        },
-        {
-          "title": "Chủ tịch TGDĐ Nguyễn Đức Tài: Một doanh nghiệp trẻ muốn tăng doanh thu từ 1,5 tỷ thành 15 tỷ, tôi hỏi có sẵn sàng lấy 500 triệu chia cho nhân viên không thì im lặng",
-          "link": "https://cafef.vn/chu-tich-tgdd-nguyen-duc-tai-mot-doanh-nghiep-tre-muon-tang-doanh-thu-tu-15-ty-thanh-15-ty-toi-hoi-co-san-sang-lay-500-trieu-chia-cho-nhan-vien-khong-thi-im-lang-188261209100753652.chn",
-          "published": "2026-12-09T05:04+00:00"
-        },
-        {
-          "title": "Vì sao doanh nghiệp Việt nên tính chuyện bán hàng từ UAE thay vì chỉ xuất khẩu sang UAE?",
-          "link": "https://cafef.vn/vi-sao-doanh-nghiep-viet-nen-tinh-chuyen-ban-hang-tu-uae-thay-vi-chi-xuat-khau-sang-uae-188261209100906184.chn",
-          "published": "2026-12-09T04:55+00:00"
         }
       ],
       "error": null
@@ -40,29 +40,29 @@
       "scope": "domestic",
       "items": [
         {
-          "title": "G36 muốn nâng vốn đầu tư dự án 6-8 Chùa Bộc lên hơn 5 ngàn tỷ, vượt tổng tài sản",
-          "link": "http://vietstock.vn/2026/12/g36-muon-nang-von-dau-tu-du-an-6-8-chua-boc-len-hon-5-ngan-ty-vuot-tong-tai-san-737-1522187.htm",
-          "published": "2026-12-09T06:25+00:00"
+          "title": "ACV kiện Bamboo Airways, đòi khoản công nợ gần 3,000 tỷ đồng",
+          "link": "http://vietstock.vn/2026/12/acv-kien-bamboo-airways-doi-khoan-cong-no-gan-3000-ty-dong-737-1522201.htm",
+          "published": "2026-12-09T07:40+00:00"
         },
         {
-          "title": "Chi mạnh cho AI nhưng chưa thấy giá trị, doanh nghiệp đang vướng ở đâu?",
-          "link": "http://vietstock.vn/2026/12/chi-manh-cho-ai-nhung-chua-thay-gia-tri-doanh-nghiep-dang-vuong-o-dau-768-1521868.htm",
-          "published": "2026-12-09T06:18+00:00"
+          "title": "Nhịp đập Thị trường 09/12: Rung lắc quanh ngưỡng 1,640 điểm",
+          "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0912-rung-lac-quanh-nguong-1640-diem-1636-1522128.htm",
+          "published": "2026-12-09T07:32+00:00"
         },
         {
-          "title": "Việt Nam muốn có thêm doanh nghiệp xuất khẩu triệu USD qua sàn online",
-          "link": "http://vietstock.vn/2026/12/viet-nam-muon-co-them-doanh-nghiep-xuat-khau-trieu-usd-qua-san-online-768-1522195.htm",
-          "published": "2026-12-09T06:15+00:00"
+          "title": "Thủ tướng: Việt Nam đã hoàn tất đàm phán Hiệp định Thương mại đối ứng với Hoa Kỳ",
+          "link": "http://vietstock.vn/2026/12/thu-tuongviet-nam-da-hoan-tat-dam-phan-hiep-dinh-thuong-mai-doi-ung-voi-hoa-ky-768-1522197.htm",
+          "published": "2026-12-09T07:27+00:00"
         },
         {
-          "title": "Phân tích kỹ thuật phiên chiều 09/12: Rủi ro vẫn hiện hữu",
-          "link": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-0912-rui-ro-van-hien-huu-585-1522188.htm",
-          "published": "2026-12-09T06:04+00:00"
+          "title": "Thái Nguyên: Tăng trưởng GRDP đạt 11,12%, công nghiệp lập đỉnh 5 năm",
+          "link": "http://vietstock.vn/2026/12/thai-nguyen-tang-truong-grdp-dat-1112-cong-nghiep-lap-dinh-5-nam-761-1522232.htm",
+          "published": "2026-12-09T07:17+00:00"
         },
         {
-          "title": "Cuộc đua EPS: Doanh nghiệp nào bứt phá, ai đang hụt hơi?",
-          "link": "http://vietstock.vn/2026/12/cuoc-dua-eps-doanh-nghiep-nao-but-pha-ai-dang-hut-hoi-737-1520707.htm",
-          "published": "2026-12-09T06:02+00:00"
+          "title": "Nam Long giữ nhịp bàn giao dự án đúng tiến độ",
+          "link": "http://vietstock.vn/2026/12/nam-long-giu-nhip-ban-giao-du-an-dung-tien-do-4222-1522194.htm",
+          "published": "2026-12-09T07:17+00:00"
         }
       ],
       "error": null
