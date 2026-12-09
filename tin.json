@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-12-09T05:19:07+00:00",
+  "generated_at": "2026-12-09T06:55:20+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Vinachem liên tiếp ký hợp tác với hai trường đại học công nghiệp, dự kiến dành 50 tỷ đồng, mỗi năm hỗ trợ từ 50 đến 100 sinh viên",
+          "link": "https://cafef.vn/vinachem-lien-tiep-ky-hop-tac-voi-hai-truong-dai-hoc-cong-nghiep-du-kien-danh-50-ty-dong-moi-nam-ho-tro-tu-50-den-100-sinh-vien-188261209124006192.chn",
+          "published": "2026-12-09T06:39+00:00"
+        },
+        {
+          "title": "Bamboo Airways bị đòi nợ gần 3.000 tỷ đồng",
+          "link": "https://cafef.vn/bamboo-airways-bi-doi-no-so-tien-hon-2721-ty-dong-188261209122557049.chn",
+          "published": "2026-12-09T05:33+00:00"
+        },
         {
           "title": "Tổng Giám đốc Vincom Retail: Tín nhiệm tốt nhất là tín nhiệm được xây dựng khi doanh nghiệp chưa cần vay",
           "link": "https://cafef.vn/tong-giam-doc-vincom-retail-tin-nhiem-tot-nhat-la-tin-nhiem-duoc-xay-dung-khi-doanh-nghiep-chua-can-vay-188261209120652606.chn",
@@ -20,16 +30,6 @@
           "title": "Vì sao doanh nghiệp Việt nên tính chuyện bán hàng từ UAE thay vì chỉ xuất khẩu sang UAE?",
           "link": "https://cafef.vn/vi-sao-doanh-nghiep-viet-nen-tinh-chuyen-ban-hang-tu-uae-thay-vi-chi-xuat-khau-sang-uae-188261209100906184.chn",
           "published": "2026-12-09T04:55+00:00"
-        },
-        {
-          "title": "Hà Nội yêu cầu xử lý vụ trung tâm AMES đóng cửa, phụ huynh đòi học phí",
-          "link": "https://cafef.vn/ha-noi-yeu-cau-xu-ly-vu-trung-tam-ames-dong-cua-phu-huynh-doi-hoc-phi-188261209100238875.chn",
-          "published": "2026-12-09T03:54+00:00"
-        },
-        {
-          "title": "“Chân dung” hãng xe Mỹ sản xuất ô tô tại nhà máy VinFast Hải Phòng",
-          "link": "https://cafef.vn/chan-dung-hang-xe-my-san-xuat-o-to-tai-nha-may-vinfast-hai-phong-188261209100406791.chn",
-          "published": "2026-12-09T03:49+00:00"
         }
       ],
       "error": null
@@ -40,29 +40,29 @@
       "scope": "domestic",
       "items": [
         {
-          "title": "TTF hủy đại hội bất thường, nói cần thêm thời gian tìm giải pháp ổn định hoạt động",
-          "link": "http://vietstock.vn/2026/12/ttf-huy-dai-hoi-bat-thuong-noi-can-them-thoi-gian-tim-giai-phap-on-dinh-hoat-dong-737-1522175.htm",
-          "published": "2026-12-09T05:03+00:00"
+          "title": "G36 muốn nâng vốn đầu tư dự án 6-8 Chùa Bộc lên hơn 5 ngàn tỷ, vượt tổng tài sản",
+          "link": "http://vietstock.vn/2026/12/g36-muon-nang-von-dau-tu-du-an-6-8-chua-boc-len-hon-5-ngan-ty-vuot-tong-tai-san-737-1522187.htm",
+          "published": "2026-12-09T06:25+00:00"
         },
         {
-          "title": "BIM Land khai trương Park Hyatt Phu Quoc, nơi chuẩn mực quốc tế gặp gỡ bản sắc Việt",
-          "link": "http://vietstock.vn/2026/12/bim-land-khai-truong-park-hyatt-phu-quoc-noi-chuan-muc-quoc-te-gap-go-ban-sac-viet-4222-1522183.htm",
-          "published": "2026-12-09T05:02+00:00"
+          "title": "Chi mạnh cho AI nhưng chưa thấy giá trị, doanh nghiệp đang vướng ở đâu?",
+          "link": "http://vietstock.vn/2026/12/chi-manh-cho-ai-nhung-chua-thay-gia-tri-doanh-nghiep-dang-vuong-o-dau-768-1521868.htm",
+          "published": "2026-12-09T06:18+00:00"
         },
         {
-          "title": "Ngân hàng Phát triển châu Á tăng mạnh dự báo tăng trưởng GDP Việt Nam năm 2026",
-          "link": "http://vietstock.vn/2026/12/ngan-hang-phat-trien-chau-a-tang-manh-du-bao-tang-truong-gdp-viet-nam-nam-2026-761-1522184.htm",
-          "published": "2026-12-09T05:02+00:00"
+          "title": "Việt Nam muốn có thêm doanh nghiệp xuất khẩu triệu USD qua sàn online",
+          "link": "http://vietstock.vn/2026/12/viet-nam-muon-co-them-doanh-nghiep-xuat-khau-trieu-usd-qua-san-online-768-1522195.htm",
+          "published": "2026-12-09T06:15+00:00"
         },
         {
-          "title": "Chứng khoán Tiên Phong và T&N Financial Group chi gần 500 tỷ mua cổ phiếu NAF thấp hơn 30% thị giá",
-          "link": "http://vietstock.vn/2026/12/chung-khoan-tien-phong-va-tn-financial-group-chi-gan-500-ty-mua-co-phieu-naf-thap-hon-30-thi-gia-764-1522147.htm",
-          "published": "2026-12-09T05:01+00:00"
+          "title": "Phân tích kỹ thuật phiên chiều 09/12: Rủi ro vẫn hiện hữu",
+          "link": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-0912-rui-ro-van-hien-huu-585-1522188.htm",
+          "published": "2026-12-09T06:04+00:00"
         },
         {
-          "title": "Nhịp đập Thị trường 09/12: Sắc đỏ lan rộng, VN-Index lùi về vùng 1,636 điểm dù họ Vingroup nỗ lực nâng đỡ",
-          "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0912-sac-do-lan-rong-vn-index-lui-ve-vung-1636-diem-du-ho-vingroup-no-luc-nang-do-1636-1522128.htm",
-          "published": "2026-12-09T04:47+00:00"
+          "title": "Cuộc đua EPS: Doanh nghiệp nào bứt phá, ai đang hụt hơi?",
+          "link": "http://vietstock.vn/2026/12/cuoc-dua-eps-doanh-nghiep-nao-but-pha-ai-dang-hut-hoi-737-1520707.htm",
+          "published": "2026-12-09T06:02+00:00"
         }
       ],
       "error": null
@@ -78,24 +78,24 @@
           "published": "2026-12-09T03:01+00:00"
         },
         {
+          "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+          "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+          "published": "2026-12-09T06:24+00:00"
+        },
+        {
+          "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+          "link": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+          "published": "2026-12-09T06:00+00:00"
+        },
+        {
+          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+          "published": "2026-12-09T06:03+00:00"
+        },
+        {
           "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
           "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
           "published": "2026-12-09T02:19+00:00"
-        },
-        {
-          "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-          "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-          "published": "2026-12-09T03:58+00:00"
-        },
-        {
-          "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
-          "link": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
-          "published": "2026-12-09T04:12+00:00"
-        },
-        {
-          "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-          "link": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
-          "published": "2026-12-09T00:43+00:00"
         }
       ],
       "error": null
