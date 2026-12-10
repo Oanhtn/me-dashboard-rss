@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-10T05:00:34+00:00",
+  "generated_at": "2026-12-10T05:59:20+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Xử phạt công ty X.E.X GROUP vì quảng cáo sản phẩm ‘số 1 Nhật Bản’",
+          "link": "https://cafef.vn/xu-phat-cong-ty-xex-group-vi-quang-cao-san-pham-so-1-nhat-ban-188261210105856538.chn",
+          "published": "2026-12-10T04:59+00:00"
+        },
         {
           "title": "Sáng nay, tàu container dài hơn ba sân bóng đá đến Hải Phòng, sức chở hơn 13.000 TEU, kết nối Việt Nam với bờ Tây nước Mỹ",
           "link": "https://cafef.vn/sang-nay-tau-container-dai-hon-ba-san-bong-da-den-hai-phong-suc-cho-hon-13000-teu-ket-noi-viet-nam-voi-bo-tay-nuoc-my-188261210102806162.chn",
@@ -25,11 +30,6 @@
           "title": "4 dự án của Đại Quang Minh mà tổ chức, cá nhân nước ngoài được phép sở hữu",
           "link": "https://cafef.vn/4-du-an-cua-dai-quang-minh-ma-to-chuc-ca-nhan-nuoc-ngoai-duoc-phep-so-huu-188261210095301108.chn",
           "published": "2026-12-10T02:52+00:00"
-        },
-        {
-          "title": "Doanh nghiệp Việt chế tạo giàn khí có khối thượng tầng 26.000 tấn, lớn nhất Việt Nam",
-          "link": "https://cafef.vn/doanh-nghiep-viet-che-tao-gian-khi-co-khoi-thuong-tang-26000-tan-lon-nhat-viet-nam-188261210075105947.chn",
-          "published": "2026-12-10T02:01+00:00"
         }
       ],
       "error": null
@@ -40,29 +40,29 @@
       "scope": "domestic",
       "items": [
         {
-          "title": "Nhịp đập Thị trường 10/12: Thanh khoản ảm đạm, điểm số giằng co",
-          "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1012-thanh-khoan-am-dam-diem-so-giang-co-1636-1522560.htm",
-          "published": "2026-12-10T04:57+00:00"
+          "title": "Giao dịch hợp đồng tương lai chỉ số VN30 sôi động trong tháng 11",
+          "link": "http://vietstock.vn/2026/12/giao-dich-hop-dong-tuong-lai-chi-so-vn30-soi-dong-trong-thang-11-4186-1522613.htm",
+          "published": "2026-12-10T05:51+00:00"
         },
         {
-          "title": "CEO Nvidia nhận lương cơ bản 1 USD/năm",
-          "link": "http://vietstock.vn/2026/12/ceo-nvidia-nhan-luong-co-ban-1-usdnam-775-1522585.htm",
-          "published": "2026-12-10T04:32+00:00"
+          "title": "BIDV chào bán 8,000 tỷ đồng trái phiếu đợt 1, mở màn kế hoạch huy động 20,000 tỷ",
+          "link": "http://vietstock.vn/2026/12/bidv-chao-ban-8000-ty-dong-trai-phieu-dot-1-mo-man-ke-hoach-huy-dong-20000-ty-3118-1522593.htm",
+          "published": "2026-12-10T05:49+00:00"
         },
         {
-          "title": "Hai bảng cổ phiếu mới tại HOSE kỳ vọng thúc đẩy cải thiện cơ cấu cổ đông, tăng free-float",
-          "link": "http://vietstock.vn/2026/12/hai-bang-co-phieu-moi-tai-hose-ky-vong-thuc-day-cai-thien-co-cau-co-dong-tang-free-float-143-1522566.htm",
-          "published": "2026-12-10T04:30+00:00"
+          "title": "Phê duyệt 3 phương án vận hành hệ thống điện năm 2027",
+          "link": "http://vietstock.vn/2026/12/phe-duyet-3-phuong-an-van-hanh-he-thong-dien-nam-2027-768-1522611.htm",
+          "published": "2026-12-10T05:47+00:00"
         },
         {
-          "title": "Điều hành tiền tệ trước triển vọng lãi suất Mỹ duy trì ở mức cao",
-          "link": "http://vietstock.vn/2026/12/dieu-hanh-tien-te-truoc-trien-vong-lai-suat-my-duy-tri-o-muc-cao-757-1522519.htm",
-          "published": "2026-12-10T04:02+00:00"
+          "title": "Tập đoàn Bảo Việt hơn một thập kỷ được vinh danh Top 10 Doanh nghiệp bền vững nhất Việt Nam",
+          "link": "http://vietstock.vn/2026/12/tap-doan-bao-viet-hon-mot-thap-ky-duoc-vinh-danh-top-10-doanh-nghiep-ben-vung-nhat-viet-nam-737-1522609.htm",
+          "published": "2026-12-10T05:34+00:00"
         },
         {
-          "title": "Ngày 10/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
-          "link": "http://vietstock.vn/2026/12/ngay-10122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1522386.htm",
-          "published": "2026-12-10T03:00+00:00"
+          "title": "GVR sắp họp ĐHĐCĐ bất thường sửa đổi ngành nghề và bầu HĐQT nhiệm kỳ 2027 - 2032",
+          "link": "http://vietstock.vn/2026/12/gvr-sap-hop-dhdcd-bat-thuong-sua-doi-nganh-nghe-va-bau-hdqt-nhiem-ky-2027-2032-737-1522600.htm",
+          "published": "2026-12-10T05:32+00:00"
         }
       ],
       "error": null
@@ -73,29 +73,29 @@
       "scope": "intl",
       "items": [
         {
-          "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-          "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-          "published": "2026-12-09T23:53+00:00"
-        },
-        {
           "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
           "link": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
           "published": "2026-12-10T03:25+00:00"
         },
         {
-          "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-          "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-          "published": "2026-12-09T22:10+00:00"
+          "title": "TSMC’s November sales jump as AI chip demand stays strong",
+          "link": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+          "published": "2026-12-10T05:56+00:00"
         },
         {
-          "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-          "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-          "published": "2026-12-10T03:13+00:00"
+          "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
+          "link": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+          "published": "2026-12-10T05:01+00:00"
         },
         {
-          "title": "Senate stumbles on funding proposal, as shutdown looms",
-          "link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-          "published": "2026-12-10T00:08+00:00"
+          "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+          "link": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+          "published": "2026-12-10T05:27+00:00"
+        },
+        {
+          "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+          "link": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+          "published": "2026-12-10T05:47+00:00"
         }
       ],
       "error": null
