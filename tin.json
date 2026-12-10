@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-12-10T01:26:11+00:00",
+  "generated_at": "2026-12-10T02:15:07+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Doanh nghiệp Việt chế tạo giàn khí có khối thượng tầng 26.000 tấn, lớn nhất Việt Nam",
+          "link": "https://cafef.vn/doanh-nghiep-viet-che-tao-gian-khi-co-khoi-thuong-tang-26000-tan-lon-nhat-viet-nam-188261210075105947.chn",
+          "published": "2026-12-10T02:01+00:00"
+        },
+        {
+          "title": "95% người Việt ăn vặt mỗi ngày, muốn bánh kẹo vừa ngon, vừa lành mạnh, vừa túi tiền: Cách Mondelez Kinh Đô giải bài toán tỷ đô",
+          "link": "https://cafef.vn/95-nguoi-viet-an-vat-moi-ngay-muon-banh-keo-vua-ngon-vua-lanh-manh-vua-tui-tien-cach-mondelez-kinh-do-giai-bai-toan-ty-do-188261210071605519.chn",
+          "published": "2026-12-10T01:29+00:00"
+        },
         {
           "title": "Siêu cảng 153.500 tỷ đồng tại TP HCM của liên danh Vingroup có bước tiến mới",
           "link": "https://cafef.vn/sieu-cang-153500-ty-dong-tai-tp-hcm-cua-lien-danh-vingroup-co-buoc-tien-moi-188261210082121281.chn",
@@ -20,16 +30,6 @@
           "title": "Đại gia Vũ Văn Tiền tiếp tục bắt tay ông lớn Trung Quốc sản xuất ô tô, robot, đưa cả ngân hàng vào cuộc chơi",
           "link": "https://cafef.vn/dai-gia-vu-van-tien-tiep-tuc-bat-tay-ong-lon-trung-quoc-san-xuat-o-to-robot-dua-ca-ngan-hang-vao-cuoc-choi-188261210072800961.chn",
           "published": "2026-12-10T00:45+00:00"
-        },
-        {
-          "title": "Nữ giảng viên FPT được trao Huân chương Lao động hạng Nhất: Giành hơn 10 huy chương vàng, vô địch cả châu Á và thế giới",
-          "link": "https://cafef.vn/nu-giang-vien-fpt-duoc-trao-huan-chuong-lao-dong-hang-nhat-gianh-hon-10-huy-chuong-vang-vo-dich-ca-chau-a-va-the-gioi-188261210071708642.chn",
-          "published": "2026-12-10T00:27+00:00"
-        },
-        {
-          "title": "Vụ \"Master Anh Đức\": Sự thật về “khóa học làm giàu”, thu nhập vượt trội",
-          "link": "https://cafef.vn/vu-master-anh-duc-su-that-ve-khoa-hoc-lam-giau-thu-nhap-vuot-troi-188261210070105423.chn",
-          "published": "2026-12-10T00:00+00:00"
         }
       ],
       "error": null
@@ -40,29 +40,29 @@
       "scope": "domestic",
       "items": [
         {
-          "title": "Top cổ phiếu đáng chú ý đầu phiên 10/12",
-          "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1012-830-1522502.htm",
-          "published": "2026-12-10T01:00+00:00"
+          "title": "Ông Trump lên tiếng chỉ trích Fed sau quyết định nâng lãi suất",
+          "link": "http://vietstock.vn/2026/12/ong-trump-len-tieng-chi-trich-fed-sau-quyet-dinh-nang-lai-suat-775-1522510.htm",
+          "published": "2026-12-10T02:10+00:00"
         },
         {
-          "title": "Apple trước bài toán giữ sức hút của iPhone trong kỷ nguyên tác nhân AI",
-          "link": "http://vietstock.vn/2026/12/apple-truoc-bai-toan-giu-suc-hut-cua-iphone-trong-ky-nguyen-tac-nhan-ai-772-1522505.htm",
-          "published": "2026-12-10T00:11+00:00"
+          "title": "Vàng thế giới lên đỉnh 3 tuần sau cuộc họp Fed",
+          "link": "http://vietstock.vn/2026/12/vang-the-gioi-len-dinh-3-tuan-sau-cuoc-hop-fed-759-1522509.htm",
+          "published": "2026-12-10T01:59+00:00"
         },
         {
-          "title": "Hãng hàng không UAE đặt mua 150 máy bay Airbus trị giá 24 tỷ USD",
-          "link": "http://vietstock.vn/2026/12/hang-hang-khong-uae-dat-mua-150-may-bay-airbus-tri-gia-24-ty-usd-775-1522504.htm",
-          "published": "2026-12-09T23:46+00:00"
+          "title": "5 điểm quan trọng từ cuộc họp của Fed",
+          "link": "http://vietstock.vn/2026/12/5-diem-quan-trong-tu-cuoc-hop-cua-fed-775-1522508.htm",
+          "published": "2026-12-10T01:57+00:00"
         },
         {
-          "title": "Nhật Bản: 70% cổ phiếu sau IPO giao dịch dưới giá chào bán",
-          "link": "http://vietstock.vn/2026/12/nhat-ban-70-co-phieu-sau-ipo-giao-dich-duoi-gia-chao-ban-775-1522498.htm",
-          "published": "2026-12-09T23:36+00:00"
+          "title": "Dầu Brent về dưới mốc 90 USD",
+          "link": "http://vietstock.vn/2026/12/dau-brent-ve-duoi-moc-90-usd-34-1522507.htm",
+          "published": "2026-12-10T01:55+00:00"
         },
         {
-          "title": "Hà Nội phấn đấu hoàn thành cấp sổ đỏ cho 12.322 căn hộ vào quý 3 năm 2027",
-          "link": "http://vietstock.vn/2026/12/ha-noi-phan-dau-hoan-thanh-cap-so-do-cho-12322-can-ho-vao-quy-3-nam-2027-4221-1522495.htm",
-          "published": "2026-12-09T23:15+00:00"
+          "title": "Phố Wall giảm sâu rồi về lại tham chiếu sau cuộc họp Fed",
+          "link": "http://vietstock.vn/2026/12/pho-wall-giam-sau-roi-ve-lai-tham-chieu-sau-cuoc-hop-fed-773-1522506.htm",
+          "published": "2026-12-10T01:45+00:00"
         }
       ],
       "error": null
@@ -93,9 +93,9 @@
           "published": "2026-12-09T22:59+00:00"
         },
         {
-          "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-          "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-          "published": "2026-12-09T23:12+00:00"
+          "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+          "link": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+          "published": "2026-12-10T00:25+00:00"
         }
       ],
       "error": null
