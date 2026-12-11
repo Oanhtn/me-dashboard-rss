@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-12-11T07:49:50+00:00",
+  "generated_at": "2026-12-11T10:33:20+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Tổ chức quốc tế dự báo GDP Việt Nam tăng trưởng 9,6% năm 2027, đứng đầu châu Á",
+          "link": "https://cafef.vn/to-chuc-quoc-te-du-bao-gdp-viet-nam-tang-truong-96-nam-2027-dung-dau-chau-a-188261211143546293.chn",
+          "published": "2026-12-11T08:42+00:00"
+        },
+        {
+          "title": "Công ty Việt Nam đưa 7.000 tấn thép sang xây \"quả sầu riêng\" khổng lồ cao 73 m giữa lòng Trung Đông",
+          "link": "https://cafef.vn/cong-ty-viet-nam-dua-7000-tan-thep-sang-xay-qua-sau-rieng-khong-lo-cao-73-m-giua-long-trung-dong-188261211143335416.chn",
+          "published": "2026-12-11T08:31+00:00"
+        },
         {
           "title": "Suối Tiên trả lại 5.500m2 đất cho TP.HCM",
           "link": "https://cafef.vn/suoi-tien-tra-lai-5500m2-dat-cho-tphcm-188261211144055592.chn",
@@ -20,16 +30,6 @@
           "title": "Công ty họ dầu khí ước doanh thu năm 2026 kỷ lục gần 14.000 tỷ đồng, lãi gấp 2,2 lần",
           "link": "https://cafef.vn/cong-ty-ho-dau-khi-uoc-doanh-thu-nam-2026-ky-luc-gan-14000-ty-dong-lai-gap-22-lan-188261211133329219.chn",
           "published": "2026-12-11T07:27+00:00"
-        },
-        {
-          "title": "Từ 127m trên cao đến hơn 231.000 cọc dưới đất: Bên trong công trường sân bay Gia Bình",
-          "link": "https://cafef.vn/tu-127m-tren-cao-den-hon-231000-coc-duoi-dat-ben-trong-cong-truong-san-bay-gia-binh-188261211130643013.chn",
-          "published": "2026-12-11T06:30+00:00"
-        },
-        {
-          "title": "Hai thành viên quỹ Endurance Capital 'sang tay' 5,9 triệu cổ phiếu TNH",
-          "link": "https://cafef.vn/hai-thanh-vien-quy-endurance-capital-sang-tay-59-trieu-co-phieu-tnh-188261211124641758.chn",
-          "published": "2026-12-11T05:59+00:00"
         }
       ],
       "error": null
@@ -40,29 +40,29 @@
       "scope": "domestic",
       "items": [
         {
-          "title": "Section 301 và phép thử mới đối với mô hình tăng trưởng Việt Nam",
-          "link": "http://vietstock.vn/2026/12/section-301-va-phep-thu-moi-doi-voi-mo-hinh-tang-truong-viet-nam-761-1519547.htm",
-          "published": "2026-12-11T06:02+00:00"
+          "title": "Một doanh nghiệp rót thêm hơn 500 tỷ đồng vào Giầy Thượng Đình",
+          "link": "http://vietstock.vn/2026/12/mot-doanh-nghiep-rot-them-hon-500-ty-dong-vao-giay-thuong-dinh-739-1522795.htm",
+          "published": "2026-12-11T10:10+00:00"
         },
         {
-          "title": "Phân tích kỹ thuật phiên chiều 11/12: Tiếp tục giằng co",
-          "link": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-1112-tiep-tuc-giang-co-585-1522909.htm",
-          "published": "2026-12-11T05:50+00:00"
+          "title": "Giá dầu bất ngờ giảm 5% nhờ hy vọng chiến tranh Iran hạ nhiệt",
+          "link": "http://vietstock.vn/2026/12/gia-dau-bat-ngo-giam-5-nho-hy-vong-chien-tranh-iran-ha-nhiet-34-1523046.htm",
+          "published": "2026-12-11T10:01+00:00"
         },
         {
-          "title": "Công bố 19 luật mới: Bộ luật Hình sự 2026 bỏ cấm huy động vốn với pháp nhân thương mại, nâng gấp đôi nhiều mức phạt tiền",
-          "link": "http://vietstock.vn/2026/12/cong-bo-19-luat-moi-bo-luat-hinh-su-2026-bo-cam-huy-dong-von-voi-phap-nhan-thuong-mai-nang-gap-doi-nhieu-muc-phat-tien-761-1522910.htm",
-          "published": "2026-12-11T05:49+00:00"
+          "title": "Hạ viện Mỹ thông qua nghị quyết yêu cầu chấm dứt chiến dịch quân sự tại Iran",
+          "link": "http://vietstock.vn/2026/12/ha-vien-my-thong-qua-nghi-quyet-yeu-cau-cham-dut-chien-dich-quan-su-tai-iran-775-1523042.htm",
+          "published": "2026-12-11T09:58+00:00"
         },
         {
-          "title": "Nhịp đập thị trường 11/12: Rung lắc quanh mốc 1,667 điểm",
-          "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1112-rung-lac-quanh-moc-1667-diem-1636-1522866.htm",
-          "published": "2026-12-11T05:46+00:00"
+          "title": "Hơn 104 triệu cp LPB được 'sang tay', trị giá gần 3,254 tỷ",
+          "link": "http://vietstock.vn/2026/12/hon-104-trieu-cp-lpb-duoc-sang-tay-tri-gia-gan-3254-ty-830-1523029.htm",
+          "published": "2026-12-11T09:49+00:00"
         },
         {
-          "title": "Bỗng dưng nợ thuế: Lo sốt vó về quê ăn Tết rồi... mắc kẹt",
-          "link": "http://vietstock.vn/2026/12/bong-dung-no-thue-lo-sot-vo-ve-que-an-tet-roi-mac-ket-758-1522895.htm",
-          "published": "2026-12-11T05:44+00:00"
+          "title": "Nhịp đập Thị trường 11/12: Phân hóa mạnh, giao dịch thỏa thuận tiếp tục sôi động",
+          "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1112-phan-hoa-manh-giao-dich-thoa-thuan-tiep-tuc-soi-dong-1636-1522866.htm",
+          "published": "2026-12-11T09:42+00:00"
         }
       ],
       "error": null
@@ -73,14 +73,14 @@
       "scope": "intl",
       "items": [
         {
-          "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-          "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
-          "published": "2026-12-11T07:26+00:00"
+          "title": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+          "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+          "published": "2026-12-11T08:52+00:00"
         },
         {
-          "title": "Quantumania: How quantum computers work and why they could threaten digital security",
-          "link": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
-          "published": "2026-12-11T06:02+00:00"
+          "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+          "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+          "published": "2026-12-11T09:00+00:00"
         },
         {
           "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
@@ -88,14 +88,14 @@
           "published": "2026-12-10T22:53+00:00"
         },
         {
-          "title": "Nvidia’s China problem: A map through the indictments",
-          "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-          "published": "2026-12-10T17:31+00:00"
+          "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+          "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+          "published": "2026-12-10T21:36+00:00"
         },
         {
-          "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-          "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-          "published": "2026-12-11T00:22+00:00"
+          "title": "Michigan auto industry under pressure from China, Southern states",
+          "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+          "published": "2026-12-10T21:00+00:00"
         }
       ],
       "error": null
