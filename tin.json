@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-11T10:33:20+00:00",
+  "generated_at": "2026-12-11T11:19:27+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Kiều bào bị mạo danh, hoãn xuất cảnh: Đề xuất xử lý trong 24 giờ",
+          "link": "https://cafef.vn/kieu-bao-bi-mao-danh-hoan-xuat-canh-de-xuat-xu-ly-trong-24-gio-188261211172555414.chn",
+          "published": "2026-12-11T11:05+00:00"
+        },
         {
           "title": "Tổ chức quốc tế dự báo GDP Việt Nam tăng trưởng 9,6% năm 2027, đứng đầu châu Á",
           "link": "https://cafef.vn/to-chuc-quoc-te-du-bao-gdp-viet-nam-tang-truong-96-nam-2027-dung-dau-chau-a-188261211143546293.chn",
@@ -25,11 +30,6 @@
           "title": "Thương hiệu đồ mặc nhà 10 năm tuổi sắp đóng cửa hàng cuối cùng, founder tiết lộ mỗi tháng gánh gần 100 triệu đồng chi phí",
           "link": "https://cafef.vn/thuong-hieu-do-mac-nha-10-nam-tuoi-sap-dong-cua-hang-cuoi-cung-founder-tiet-lo-moi-thang-ganh-gan-100-trieu-dong-chi-phi-188261211143652655.chn",
           "published": "2026-12-11T07:36+00:00"
-        },
-        {
-          "title": "Công ty họ dầu khí ước doanh thu năm 2026 kỷ lục gần 14.000 tỷ đồng, lãi gấp 2,2 lần",
-          "link": "https://cafef.vn/cong-ty-ho-dau-khi-uoc-doanh-thu-nam-2026-ky-luc-gan-14000-ty-dong-lai-gap-22-lan-188261211133329219.chn",
-          "published": "2026-12-11T07:27+00:00"
         }
       ],
       "error": null
@@ -40,29 +40,29 @@
       "scope": "domestic",
       "items": [
         {
-          "title": "Một doanh nghiệp rót thêm hơn 500 tỷ đồng vào Giầy Thượng Đình",
-          "link": "http://vietstock.vn/2026/12/mot-doanh-nghiep-rot-them-hon-500-ty-dong-vao-giay-thuong-dinh-739-1522795.htm",
-          "published": "2026-12-11T10:10+00:00"
+          "title": "Chứng khoán Tuần 07-11/12/2026: Dòng tiền phân hóa",
+          "link": "http://vietstock.vn/2026/12/chung-khoan-tuan-07-11122026-dong-tien-phan-hoa-1636-1523099.htm",
+          "published": "2026-12-11T11:17+00:00"
         },
         {
-          "title": "Giá dầu bất ngờ giảm 5% nhờ hy vọng chiến tranh Iran hạ nhiệt",
-          "link": "http://vietstock.vn/2026/12/gia-dau-bat-ngo-giam-5-nho-hy-vong-chien-tranh-iran-ha-nhiet-34-1523046.htm",
-          "published": "2026-12-11T10:01+00:00"
+          "title": "VINADIC chuyển hơn 26ha đất thuê tại hai cụm công nghiệp ở Hà Nội sang trả tiền một lần",
+          "link": "http://vietstock.vn/2026/12/vinadic-chuyen-hon-26ha-dat-thue-tai-hai-cum-cong-nghiep-o-ha-noi-sang-tra-tien-mot-lan-4221-1523104.htm",
+          "published": "2026-12-11T11:02+00:00"
         },
         {
-          "title": "Hạ viện Mỹ thông qua nghị quyết yêu cầu chấm dứt chiến dịch quân sự tại Iran",
-          "link": "http://vietstock.vn/2026/12/ha-vien-my-thong-qua-nghi-quyet-yeu-cau-cham-dut-chien-dich-quan-su-tai-iran-775-1523042.htm",
-          "published": "2026-12-11T09:58+00:00"
+          "title": "Giá cổ phiếu TCI tăng sốc, giảm sâu sau thông báo chào bán cổ phiếu",
+          "link": "http://vietstock.vn/2026/12/gia-co-phieu-tci-tang-soc-giam-sau-sau-thong-bao-chao-ban-co-phieu-830-1523083.htm",
+          "published": "2026-12-11T11:02+00:00"
         },
         {
-          "title": "Hơn 104 triệu cp LPB được 'sang tay', trị giá gần 3,254 tỷ",
-          "link": "http://vietstock.vn/2026/12/hon-104-trieu-cp-lpb-duoc-sang-tay-tri-gia-gan-3254-ty-830-1523029.htm",
-          "published": "2026-12-11T09:49+00:00"
+          "title": "Quỹ đầu tư Phần Lan lỗ 3 tháng liên tiếp, âm 16.51% từ đầu năm",
+          "link": "http://vietstock.vn/2026/12/quy-dau-tu-phan-lan-lo-3-thang-lien-tiep-am-1651-tu-dau-nam-3358-1523028.htm",
+          "published": "2026-12-11T11:02+00:00"
         },
         {
-          "title": "Nhịp đập Thị trường 11/12: Phân hóa mạnh, giao dịch thỏa thuận tiếp tục sôi động",
-          "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1112-phan-hoa-manh-giao-dich-thoa-thuan-tiep-tuc-soi-dong-1636-1522866.htm",
-          "published": "2026-12-11T09:42+00:00"
+          "title": "Thủ tướng nêu 5 hướng phát triển khởi nghiệp sáng tạo",
+          "link": "http://vietstock.vn/2026/12/thu-tuong-neu-5-huong-phat-trien-khoi-nghiep-sang-tao-768-1523070.htm",
+          "published": "2026-12-11T11:02+00:00"
         }
       ],
       "error": null
@@ -73,9 +73,9 @@
       "scope": "intl",
       "items": [
         {
-          "title": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+          "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
           "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-          "published": "2026-12-11T08:52+00:00"
+          "published": "2026-12-11T10:43+00:00"
         },
         {
           "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
@@ -88,14 +88,14 @@
           "published": "2026-12-10T22:53+00:00"
         },
         {
-          "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
-          "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-          "published": "2026-12-10T21:36+00:00"
+          "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+          "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+          "published": "2026-12-11T10:58+00:00"
         },
         {
-          "title": "Michigan auto industry under pressure from China, Southern states",
-          "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
-          "published": "2026-12-10T21:00+00:00"
+          "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+          "link": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
+          "published": "2026-12-11T11:16+00:00"
         }
       ],
       "error": null
