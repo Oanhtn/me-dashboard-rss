@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-15T08:27:31+00:00",
+  "generated_at": "2026-12-15T09:13:49+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "VNVC hợp tác tập đoàn công nghệ sinh học Mỹ Moderna",
+          "link": "https://cafef.vn/vnvc-hop-tac-tap-doan-cong-nghe-sinh-hoc-my-moderna-188261215152943468.chn",
+          "published": "2026-12-15T08:30+00:00"
+        },
         {
           "title": "Thủ tướng chứng kiến tỷ phú Trần Bá Dương nhận biên bản ghi nhớ dự án khu công nghiệp 4,8 tỷ USD tại Đà Nẵng",
           "link": "https://cafef.vn/thu-tuong-chung-kien-ty-phu-tran-ba-duong-nhan-bien-ban-ghi-nho-du-an-khu-cong-nghiep-48-ty-usd-tai-da-nang-188261215144459552.chn",
@@ -25,11 +30,6 @@
           "title": "Ngày 14/12, máy bay rời Phú Quốc về châu Âu, hành lý du khách bất ngờ nằm lại Việt Nam",
           "link": "https://cafef.vn/ngay-14-12-may-bay-roi-phu-quoc-ve-chau-au-hanh-ly-du-khach-bat-ngo-nam-lai-viet-nam-188261215133514949.chn",
           "published": "2026-12-15T06:35+00:00"
-        },
-        {
-          "title": "Mừng tuổi mới, trao ưu đãi – TNEX Finance tri ân khách hàng đồng hành",
-          "link": "https://cafef.vn/mung-tuoi-moi-trao-uu-dai-tnex-finance-tri-an-khach-hang-dong-hanh-188261215130424331.chn",
-          "published": "2026-12-15T06:30+00:00"
         }
       ],
       "error": null
@@ -40,6 +40,21 @@
       "scope": "domestic",
       "items": [
         {
+          "title": "Ngân hàng chuyển từ cạnh tranh quy mô tín dụng sang hiệu quả phân bổ vốn",
+          "link": "http://vietstock.vn/2026/12/ngan-hang-chuyen-tu-canh-tranh-quy-mo-tin-dung-sang-hieu-qua-phan-bo-von-757-1523990.htm",
+          "published": "2026-12-15T09:10+00:00"
+        },
+        {
+          "title": "HoREA lo hệ số K đẩy tiền sử dụng đất lên cao từ năm 2028",
+          "link": "http://vietstock.vn/2026/12/horea-lo-he-so-k-day-tien-su-dung-dat-len-cao-tu-nam-2028-4266-1523875.htm",
+          "published": "2026-12-15T08:55+00:00"
+        },
+        {
+          "title": "Thủ tướng Chỉ thị nghiên cứu giảm hình thức phạt tiền đối với người vô ý vi phạm giao thông",
+          "link": "http://vietstock.vn/2026/12/thu-tuong-chi-thi-nghien-cuu-giam-hinh-thuc-phat-tien-doi-voi-nguoi-vo-y-vi-pham-giao-thong-4260-1523962.htm",
+          "published": "2026-12-15T08:35+00:00"
+        },
+        {
           "title": "Hà Nội giao hơn 50ha đất ven đường Tố Hữu cho dự án Thành phố Công nghệ xanh",
           "link": "http://vietstock.vn/2026/12/ha-noi-giao-hon-50ha-dat-ven-duong-to-huu-cho-du-an-thanh-pho-cong-nghe-xanh-4221-1523981.htm",
           "published": "2026-12-15T08:17+00:00"
@@ -48,21 +63,6 @@
           "title": "Việt Nam-Hoa Kỳ thúc đẩy sửa đổi Hiệp định tránh đánh thuế hai lần",
           "link": "http://vietstock.vn/2026/12/viet-nam-hoa-ky-thuc-day-sua-doi-hiep-dinh-tranh-danh-thue-hai-lan-768-1523982.htm",
           "published": "2026-12-15T08:10+00:00"
-        },
-        {
-          "title": "Saigontel thu hẹp danh mục đầu tư, giải thể 5 đơn vị",
-          "link": "http://vietstock.vn/2026/12/saigontel-thu-hep-danh-muc-dau-tu-giai-the-5-don-vi-737-1523938.htm",
-          "published": "2026-12-15T08:02+00:00"
-        },
-        {
-          "title": "Nhịp đập Thị trường 15/12: Thanh khoản chủ yếu đến từ giao dịch thỏa thuận",
-          "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1512-thanh-khoan-chu-yeu-den-tu-giao-dich-thoa-thuan-1636-1523898.htm",
-          "published": "2026-12-15T07:47+00:00"
-        },
-        {
-          "title": "Báo chí quốc tế đánh giá tích cực triển vọng hợp tác thương mại Việt Nam-Hoa Kỳ",
-          "link": "http://vietstock.vn/2026/12/bao-chi-quoc-te-danh-gia-tich-cuc-trien-vong-hop-tac-thuong-mai-viet-nam-hoa-ky-761-1523946.htm",
-          "published": "2026-12-15T07:31+00:00"
         }
       ],
       "error": null
@@ -75,17 +75,17 @@
         {
           "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
           "link": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-          "published": "2026-12-15T05:37+00:00"
+          "published": "2026-12-15T09:10+00:00"
         },
         {
           "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
           "link": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
-          "published": "2026-12-15T05:03+00:00"
+          "published": "2026-12-15T08:33+00:00"
         },
         {
           "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
           "link": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
-          "published": "2026-12-15T05:34+00:00"
+          "published": "2026-12-15T08:58+00:00"
         },
         {
           "title": "Treasury yields steady as traders brace for wholesale inflation data",
