@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:13:49+00:00",
+  "generated_at": "2026-12-15T10:03:46+00:00",
   "sources": [
     {
       "id": "cafef",
@@ -40,6 +40,21 @@
       "scope": "domestic",
       "items": [
         {
+          "title": "PVFCCo- Phú Mỹ vào Top 30 doanh nghiệp xuất sắc ngành Công Thương và giữ vững hai thập kỷ trong VNR500",
+          "link": "http://vietstock.vn/2026/12/pvfcco-phu-my-vao-top-30-doanh-nghiep-xuat-sac-nganh-cong-thuong-va-giu-vung-hai-thap-ky-trong-vnr500-737-1523980.htm",
+          "published": "2026-12-15T09:55+00:00"
+        },
+        {
+          "title": "Nhịp đập Thị trường 15/12: Lực mua trở lại, VN-Index thu hẹp mức giảm",
+          "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1512-luc-mua-tro-lai-vn-index-thu-hep-muc-giam-1636-1523898.htm",
+          "published": "2026-12-15T09:55+00:00"
+        },
+        {
+          "title": "Đà Nẵng trao quyết định đầu tư cho loạt dự án hơn 136,000 tỷ, THACO tính làm khu công nghiệp nặng 4.8 tỷ USD",
+          "link": "http://vietstock.vn/2026/12/da-nang-trao-quyet-dinh-dau-tu-cho-loat-du-an-hon-136000-ty-thaco-tinh-lam-khu-cong-nghiep-nang-48-ty-usd-4222-1523960.htm",
+          "published": "2026-12-15T09:17+00:00"
+        },
+        {
           "title": "Ngân hàng chuyển từ cạnh tranh quy mô tín dụng sang hiệu quả phân bổ vốn",
           "link": "http://vietstock.vn/2026/12/ngan-hang-chuyen-tu-canh-tranh-quy-mo-tin-dung-sang-hieu-qua-phan-bo-von-757-1523990.htm",
           "published": "2026-12-15T09:10+00:00"
@@ -48,21 +63,6 @@
           "title": "HoREA lo hệ số K đẩy tiền sử dụng đất lên cao từ năm 2028",
           "link": "http://vietstock.vn/2026/12/horea-lo-he-so-k-day-tien-su-dung-dat-len-cao-tu-nam-2028-4266-1523875.htm",
           "published": "2026-12-15T08:55+00:00"
-        },
-        {
-          "title": "Thủ tướng Chỉ thị nghiên cứu giảm hình thức phạt tiền đối với người vô ý vi phạm giao thông",
-          "link": "http://vietstock.vn/2026/12/thu-tuong-chi-thi-nghien-cuu-giam-hinh-thuc-phat-tien-doi-voi-nguoi-vo-y-vi-pham-giao-thong-4260-1523962.htm",
-          "published": "2026-12-15T08:35+00:00"
-        },
-        {
-          "title": "Hà Nội giao hơn 50ha đất ven đường Tố Hữu cho dự án Thành phố Công nghệ xanh",
-          "link": "http://vietstock.vn/2026/12/ha-noi-giao-hon-50ha-dat-ven-duong-to-huu-cho-du-an-thanh-pho-cong-nghe-xanh-4221-1523981.htm",
-          "published": "2026-12-15T08:17+00:00"
-        },
-        {
-          "title": "Việt Nam-Hoa Kỳ thúc đẩy sửa đổi Hiệp định tránh đánh thuế hai lần",
-          "link": "http://vietstock.vn/2026/12/viet-nam-hoa-ky-thuc-day-sua-doi-hiep-dinh-tranh-danh-thue-hai-lan-768-1523982.htm",
-          "published": "2026-12-15T08:10+00:00"
         }
       ],
       "error": null
@@ -78,6 +78,11 @@
           "published": "2026-12-15T09:10+00:00"
         },
         {
+          "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+          "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+          "published": "2026-12-15T09:50+00:00"
+        },
+        {
           "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
           "link": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
           "published": "2026-12-15T08:33+00:00"
@@ -91,11 +96,6 @@
           "title": "Treasury yields steady as traders brace for wholesale inflation data",
           "link": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
           "published": "2026-12-15T07:26+00:00"
-        },
-        {
-          "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-          "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-          "published": "2026-12-14T23:51+00:00"
         }
       ],
       "error": null
