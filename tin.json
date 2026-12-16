@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:01:42+00:00",
+  "generated_at": "2026-12-16T16:48:52+00:00",
   "sources": [
     {
       "id": "cafef",
@@ -73,14 +73,14 @@
       "scope": "intl",
       "items": [
         {
+          "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+          "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+          "published": "2026-12-16T16:39+00:00"
+        },
+        {
           "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
           "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
           "published": "2026-12-16T12:44+00:00"
-        },
-        {
-          "title": "Apple announces $8.5 billion deal with Micron for memory",
-          "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-          "published": "2026-12-16T15:18+00:00"
         },
         {
           "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
@@ -88,14 +88,14 @@
           "published": "2026-12-16T12:55+00:00"
         },
         {
-          "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-          "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-          "published": "2026-12-16T15:28+00:00"
+          "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+          "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+          "published": "2026-12-16T14:37+00:00"
         },
         {
-          "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
-          "link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
-          "published": "2026-12-16T15:27+00:00"
+          "title": "Apple announces $8.5 billion deal with Micron for memory",
+          "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+          "published": "2026-12-16T16:42+00:00"
         }
       ],
       "error": null
