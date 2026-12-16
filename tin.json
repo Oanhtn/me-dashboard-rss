@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:43:54+00:00",
+  "generated_at": "2026-12-16T05:44:21+00:00",
   "sources": [
     {
       "id": "cafef",
@@ -40,6 +40,21 @@
       "scope": "domestic",
       "items": [
         {
+          "title": "Doanh nghiệp cần lưu ý gì trước thay đổi tiêu chí xác định doanh nghiệp nhỏ và vừa từ 01/01/2027?",
+          "link": "http://vietstock.vn/2026/12/doanh-nghiep-can-luu-y-gi-truoc-thay-doi-tieu-chi-xac-dinh-doanh-nghiep-nho-va-vua-tu-01012027-768-1523539.htm",
+          "published": "2026-12-16T05:34+00:00"
+        },
+        {
+          "title": "Du học kỳ xuân 2027: Tận dụng nhịp giảm tỷ giá cùng VIB",
+          "link": "http://vietstock.vn/2026/12/du-hoc-ky-xuan-2027-tan-dung-nhip-giam-ty-gia-cung-vib-757-1524298.htm",
+          "published": "2026-12-16T04:53+00:00"
+        },
+        {
+          "title": "Nhật Bản tăng lãi suất, vì sao dòng vốn vẫn chưa muốn trở về?",
+          "link": "http://vietstock.vn/2026/12/nhat-ban-tang-lai-suat-vi-sao-dong-von-van-chua-muon-tro-ve-772-1524297.htm",
+          "published": "2026-12-16T04:48+00:00"
+        },
+        {
           "title": "Nhịp đập Thị trường 16/12: VIC đảo chiều kéo VN-Index vượt 1,661 điểm, thanh khoản tăng tốc",
           "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1612-vic-dao-chieu-keo-vn-index-vuot-1661-diem-thanh-khoan-tang-toc-1636-1524270.htm",
           "published": "2026-12-16T04:37+00:00"
@@ -48,21 +63,6 @@
           "title": "Dĩ An đề xuất giá bồi thường đất làm metro Bình Dương - Suối Tiên cao nhất 67.3 triệu đồng/m²",
           "link": "http://vietstock.vn/2026/12/di-an-de-xuat-gia-boi-thuong-dat-lam-metro-binh-duong-suoi-tien-cao-nhat-673-trieu-dongm-4220-1524286.htm",
           "published": "2026-12-16T04:27+00:00"
-        },
-        {
-          "title": "Thấy gì việc nông sản Mỹ ồ ạt vào Việt Nam?",
-          "link": "http://vietstock.vn/2026/12/thay-gi-viec-nong-san-my-o-at-vao-viet-nam-118-1524293.htm",
-          "published": "2026-12-16T04:19+00:00"
-        },
-        {
-          "title": "Hơn 60% doanh nghiệp mua phần mềm công nghệ theo phong trào",
-          "link": "http://vietstock.vn/2026/12/hon-60-doanh-nghiep-mua-phan-mem-cong-nghe-theo-phong-trao-768-1524265.htm",
-          "published": "2026-12-16T04:15+00:00"
-        },
-        {
-          "title": "Lãnh đạo SSM muốn bán ra hơn 33% vốn",
-          "link": "http://vietstock.vn/2026/12/lanh-dao-ssm-muon-ban-ra-hon-33-von-739-1524287.htm",
-          "published": "2026-12-16T04:05+00:00"
         }
       ],
       "error": null
@@ -78,6 +78,11 @@
           "published": "2026-12-16T04:13+00:00"
         },
         {
+          "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+          "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+          "published": "2026-12-16T05:00+00:00"
+        },
+        {
           "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
           "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
           "published": "2026-12-16T02:54+00:00"
@@ -91,11 +96,6 @@
           "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
           "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
           "published": "2026-12-16T01:16+00:00"
-        },
-        {
-          "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-          "link": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
-          "published": "2026-12-15T21:46+00:00"
         }
       ],
       "error": null
