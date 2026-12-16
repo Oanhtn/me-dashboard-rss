@@ -1,11 +1,26 @@
 {
-  "generated_at": "2026-12-16T07:53:43+00:00",
+  "generated_at": "2026-12-16T08:41:28+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Nuôi hàu trên sông Gianh, người dân thu gần 25 tỷ đồng mỗi năm",
+          "link": "https://cafef.vn/nuoi-hau-tren-song-gianh-nguoi-dan-thu-gan-25-ty-dong-moi-nam-188261216153459776.chn",
+          "published": "2026-12-16T08:34+00:00"
+        },
+        {
+          "title": "Carlsberg Việt Nam được vinh danh Top 100 Doanh nghiệp bền vững Việt Nam của VCCI",
+          "link": "https://cafef.vn/carlsberg-viet-nam-duoc-vinh-danh-top-100-doanh-nghiep-ben-vung-viet-nam-cua-vcci-18826121614464589.chn",
+          "published": "2026-12-16T08:30+00:00"
+        },
+        {
+          "title": "Vingroup của tỷ phú Phạm Nhật Vượng có động thái mới với Vinmec, hé lộ thương vụ gần 4.000 tỷ đồng phát triển 2 bệnh viện với 414 giường",
+          "link": "https://cafef.vn/vingroup-cua-ty-phu-pham-nhat-vuong-co-dong-thai-moi-voi-vinmec-he-lo-thuong-vu-gan-4000-ty-dong-phat-trien-2-benh-vien-voi-414-giuong-188261216144548308.chn",
+          "published": "2026-12-16T07:55+00:00"
+        },
         {
           "title": "Một sân bay đón lượng khách 'khủng' tới 7,6 triệu lượt, mới được Sun Group đầu tư 500 tỷ đồng cải tạo nhà ga",
           "link": "https://cafef.vn/mot-san-bay-don-luong-khach-khung-toi-76-trieu-luot-moi-duoc-sun-group-dau-tu-500-ty-dong-cai-tao-nha-ga-188261216134612727.chn",
@@ -15,21 +30,6 @@
           "title": "Một Tập đoàn nước ngoài bất ngờ muốn chi hơn 1.100 tỷ đồng thâu tóm nhà máy đã ngừng hoạt động 2 năm tại Hải Phòng",
           "link": "https://cafef.vn/mot-tap-doan-nuoc-ngoai-bat-ngo-muon-chi-hon-1100-ty-dong-thau-tom-nha-may-da-ngung-hoat-dong-2-nam-tai-hai-phong-188261216120239514.chn",
           "published": "2026-12-16T07:24+00:00"
-        },
-        {
-          "title": "Truy tố cựu Chủ tịch tỉnh Đồng Nai Đinh Quốc Thái và 4 cấp phó trong vụ án đại gia Vũ Minh Lý",
-          "link": "https://cafef.vn/truy-to-cuu-chu-tich-tinh-dong-nai-dinh-quoc-thai-va-4-cap-pho-trong-vu-an-dai-gia-vu-minh-ly-188261216135038695.chn",
-          "published": "2026-12-16T07:23+00:00"
-        },
-        {
-          "title": "DIC Corp còn gần 939 tỷ đồng chưa giải ngân từ đợt chào bán cổ phiếu năm 2025",
-          "link": "https://cafef.vn/dic-corp-con-gan-939-ty-dong-chua-giai-ngan-tu-dot-chao-ban-co-phieu-nam-2025-188261216132645329.chn",
-          "published": "2026-12-16T06:54+00:00"
-        },
-        {
-          "title": "Doanh nghiệp Việt sở hữu 69 con tàu với tổng sức chở hơn 2,1 triệu tấn: Vừa nhận thêm \"tân binh\" đóng tại Nhật Bản",
-          "link": "https://cafef.vn/doanh-nghiep-viet-so-huu-69-con-tau-voi-tong-suc-cho-hon-21-trieu-tan-vua-nhan-them-tan-binh-dong-tai-nhat-ban-188261216134047597.chn",
-          "published": "2026-12-16T06:40+00:00"
         }
       ],
       "error": null
@@ -39,6 +39,16 @@
       "name": "Vietstock",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Dragon Capital Việt Nam dự chi 300 tỷ vào đợt IPO của Chứng khoán HD",
+          "link": "http://vietstock.vn/2026/12/dragon-capital-viet-nam-du-chi-300-ty-vao-dot-ipo-cua-chung-khoan-hd-739-1524322.htm",
+          "published": "2026-12-16T08:00+00:00"
+        },
+        {
+          "title": "Logistics kết nối khu công nghiệp, mở lối cho nhà cung ứng Việt vào chuỗi sản xuất",
+          "link": "http://vietstock.vn/2026/12/logistics-ket-noi-khu-cong-nghiep-mo-loi-cho-nha-cung-ung-viet-vao-chuoi-san-xuat-768-1524311.htm",
+          "published": "2026-12-16T07:53+00:00"
+        },
         {
           "title": "LSG chào bán 165 triệu cp giá 10,000 đồng/cp cho dự án khởi công cùng Phú Long, HDS cam kết mua hết phần “ế”",
           "link": "http://vietstock.vn/2026/12/lsg-chao-ban-165-trieu-cp-gia-10000-dongcp-cho-du-an-khoi-cong-cung-phu-long-hds-cam-ket-mua-het-phan-e-737-1524335.htm",
@@ -53,16 +63,6 @@
           "title": "Ông lớn soju Hàn Quốc mang nhà máy ra nước ngoài, chọn Việt Nam làm cứ điểm",
           "link": "http://vietstock.vn/2026/12/ong-lon-soju-han-quoc-mang-nha-may-ra-nuoc-ngoai-chon-viet-nam-lam-cu-diem-768-1524314.htm",
           "published": "2026-12-16T07:27+00:00"
-        },
-        {
-          "title": "Công ty liên kết của VPH được chuyển hơn 8ha đất nông nghiệp làm khu dân cư gần 1,300 tỷ ở TPHCM",
-          "link": "http://vietstock.vn/2026/12/cong-ty-lien-ket-cua-vph-duoc-chuyen-hon-8ha-dat-nong-nghiep-lam-khu-dan-cu-gan-1300-ty-o-tphcm-4222-1524310.htm",
-          "published": "2026-12-16T07:16+00:00"
-        },
-        {
-          "title": "Nhịp đập Thị trường 16/12: Rung lắc quanh mốc tham chiếu, thị trường phân hóa rõ nét",
-          "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1612-rung-lac-quanh-moc-tham-chieu-thi-truong-phan-hoa-ro-net-1636-1524270.htm",
-          "published": "2026-12-16T07:07+00:00"
         }
       ],
       "error": null
@@ -80,7 +80,7 @@
         {
           "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
           "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-          "published": "2026-12-16T07:10+00:00"
+          "published": "2026-12-16T07:58+00:00"
         },
         {
           "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
