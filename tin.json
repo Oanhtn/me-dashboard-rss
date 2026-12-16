@@ -1,11 +1,26 @@
 {
-  "generated_at": "2026-12-16T07:03:45+00:00",
+  "generated_at": "2026-12-16T07:53:43+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Một sân bay đón lượng khách 'khủng' tới 7,6 triệu lượt, mới được Sun Group đầu tư 500 tỷ đồng cải tạo nhà ga",
+          "link": "https://cafef.vn/mot-san-bay-don-luong-khach-khung-toi-76-trieu-luot-moi-duoc-sun-group-dau-tu-500-ty-dong-cai-tao-nha-ga-188261216134612727.chn",
+          "published": "2026-12-16T07:38+00:00"
+        },
+        {
+          "title": "Một Tập đoàn nước ngoài bất ngờ muốn chi hơn 1.100 tỷ đồng thâu tóm nhà máy đã ngừng hoạt động 2 năm tại Hải Phòng",
+          "link": "https://cafef.vn/mot-tap-doan-nuoc-ngoai-bat-ngo-muon-chi-hon-1100-ty-dong-thau-tom-nha-may-da-ngung-hoat-dong-2-nam-tai-hai-phong-188261216120239514.chn",
+          "published": "2026-12-16T07:24+00:00"
+        },
+        {
+          "title": "Truy tố cựu Chủ tịch tỉnh Đồng Nai Đinh Quốc Thái và 4 cấp phó trong vụ án đại gia Vũ Minh Lý",
+          "link": "https://cafef.vn/truy-to-cuu-chu-tich-tinh-dong-nai-dinh-quoc-thai-va-4-cap-pho-trong-vu-an-dai-gia-vu-minh-ly-188261216135038695.chn",
+          "published": "2026-12-16T07:23+00:00"
+        },
         {
           "title": "DIC Corp còn gần 939 tỷ đồng chưa giải ngân từ đợt chào bán cổ phiếu năm 2025",
           "link": "https://cafef.vn/dic-corp-con-gan-939-ty-dong-chua-giai-ngan-tu-dot-chao-ban-co-phieu-nam-2025-188261216132645329.chn",
@@ -15,21 +30,6 @@
           "title": "Doanh nghiệp Việt sở hữu 69 con tàu với tổng sức chở hơn 2,1 triệu tấn: Vừa nhận thêm \"tân binh\" đóng tại Nhật Bản",
           "link": "https://cafef.vn/doanh-nghiep-viet-so-huu-69-con-tau-voi-tong-suc-cho-hon-21-trieu-tan-vua-nhan-them-tan-binh-dong-tai-nhat-ban-188261216134047597.chn",
           "published": "2026-12-16T06:40+00:00"
-        },
-        {
-          "title": "Vinatex sắp chi 250 tỷ đồng tạm ứng cổ tức năm 2026",
-          "link": "https://cafef.vn/vinatex-sap-chi-250-ty-dong-tam-ung-co-tuc-nam-2026-188261216132438897.chn",
-          "published": "2026-12-16T06:36+00:00"
-        },
-        {
-          "title": "Tân Tổng giám đốc Cao su Đà Nẵng dự kiến được bầu vào HĐQT",
-          "link": "https://cafef.vn/tan-tong-giam-doc-cao-su-da-nang-du-kien-duoc-bau-vao-hdqt-188261216132323178.chn",
-          "published": "2026-12-16T06:23+00:00"
-        },
-        {
-          "title": "PNJ tím trần 4 phiên liên tiếp nhưng phải tăng gần 500% mới bằng đỉnh đầu năm",
-          "link": "https://cafef.vn/pnj-tim-tran-4-phien-lien-tiep-nhung-phai-tang-gan-500-moi-bang-dinh-dau-nam-188261216103144652.chn",
-          "published": "2026-12-16T04:30+00:00"
         }
       ],
       "error": null
@@ -40,29 +40,29 @@
       "scope": "domestic",
       "items": [
         {
-          "title": "'Việt Nam không được để mất thị trường đồ uống 500.000 tỷ'",
-          "link": "http://vietstock.vn/2026/12/viet-nam-khong-duoc-de-mat-thi-truong-do-uong-500000-ty-768-1524334.htm",
-          "published": "2026-12-16T06:51+00:00"
+          "title": "LSG chào bán 165 triệu cp giá 10,000 đồng/cp cho dự án khởi công cùng Phú Long, HDS cam kết mua hết phần “ế”",
+          "link": "http://vietstock.vn/2026/12/lsg-chao-ban-165-trieu-cp-gia-10000-dongcp-cho-du-an-khoi-cong-cung-phu-long-hds-cam-ket-mua-het-phan-e-737-1524335.htm",
+          "published": "2026-12-16T07:53+00:00"
         },
         {
-          "title": "Truy tố cựu Chủ tịch tỉnh Đồng Nai Đinh Quốc Thái và 4 cấp phó trong vụ án đại gia Vũ Minh Lý",
-          "link": "http://vietstock.vn/2026/12/truy-to-cuu-chu-tich-tinh-dong-nai-dinh-quoc-thai-va-4-cap-pho-trong-vu-an-dai-gia-vu-minh-ly-768-1524313.htm",
-          "published": "2026-12-16T06:48+00:00"
+          "title": "VPBank lấy ý kiến cổ đông về việc lập ngân hàng con tại VIFC",
+          "link": "http://vietstock.vn/2026/12/vpbank-lay-y-kien-co-dong-ve-viec-lap-ngan-hang-con-tai-vifc-757-1524316.htm",
+          "published": "2026-12-16T07:38+00:00"
         },
         {
-          "title": "Trung Quốc hóa nền kinh tế 'siêu bán - siêu mua' của thế giới",
-          "link": "http://vietstock.vn/2026/12/trung-quoc-hoa-nen-kinh-te-sieu-ban-sieu-mua-cua-the-gioi-775-1524317.htm",
-          "published": "2026-12-16T06:35+00:00"
+          "title": "Ông lớn soju Hàn Quốc mang nhà máy ra nước ngoài, chọn Việt Nam làm cứ điểm",
+          "link": "http://vietstock.vn/2026/12/ong-lon-soju-han-quoc-mang-nha-may-ra-nuoc-ngoai-chon-viet-nam-lam-cu-diem-768-1524314.htm",
+          "published": "2026-12-16T07:27+00:00"
         },
         {
-          "title": "Hội đồng Kinh doanh Mỹ-ASEAN hoan nghênh bước tiến trong đàm phán thương mại Việt Nam-Mỹ",
-          "link": "http://vietstock.vn/2026/12/hoi-dong-kinh-doanh-my-asean-hoan-nghenh-buoc-tien-trong-dam-phan-thuong-mai-viet-nam-my-761-1524315.htm",
-          "published": "2026-12-16T06:24+00:00"
+          "title": "Công ty liên kết của VPH được chuyển hơn 8ha đất nông nghiệp làm khu dân cư gần 1,300 tỷ ở TPHCM",
+          "link": "http://vietstock.vn/2026/12/cong-ty-lien-ket-cua-vph-duoc-chuyen-hon-8ha-dat-nong-nghiep-lam-khu-dan-cu-gan-1300-ty-o-tphcm-4222-1524310.htm",
+          "published": "2026-12-16T07:16+00:00"
         },
         {
-          "title": "Phân tích kỹ thuật phiên chiều 16/12: Tiếp tục giằng co tại đáy cũ",
-          "link": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-1612-tiep-tuc-giang-co-tai-day-cu-585-1524308.htm",
-          "published": "2026-12-16T06:03+00:00"
+          "title": "Nhịp đập Thị trường 16/12: Rung lắc quanh mốc tham chiếu, thị trường phân hóa rõ nét",
+          "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1612-rung-lac-quanh-moc-tham-chieu-thi-truong-phan-hoa-ro-net-1636-1524270.htm",
+          "published": "2026-12-16T07:07+00:00"
         }
       ],
       "error": null
@@ -75,27 +75,27 @@
         {
           "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
           "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-          "published": "2026-12-16T04:13+00:00"
+          "published": "2026-12-16T07:25+00:00"
         },
         {
-          "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+          "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+          "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+          "published": "2026-12-16T07:10+00:00"
+        },
+        {
+          "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
           "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
-          "published": "2026-12-16T05:00+00:00"
+          "published": "2026-12-16T07:26+00:00"
         },
         {
-          "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-          "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-          "published": "2026-12-16T02:54+00:00"
+          "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+          "link": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+          "published": "2026-12-16T07:34+00:00"
         },
         {
           "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
           "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
           "published": "2026-12-16T01:30+00:00"
-        },
-        {
-          "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-          "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-          "published": "2026-12-16T01:16+00:00"
         }
       ],
       "error": null
