@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-16T15:08:15+00:00",
+  "generated_at": "2026-12-16T16:01:42+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Ông lớn Hàn Quốc rót thêm hơn 900 triệu USD vào Hải Phòng",
+          "link": "https://cafef.vn/ong-lon-han-quoc-rot-them-hon-900-trieu-usd-vao-hai-phong-188261216155128484.chn",
+          "published": "2026-12-16T15:33+00:00"
+        },
         {
           "title": "Bầu Đức: Tiền tôi không thiếu, xài thoải mái ba đời cũng không hết, tôi làm việc chỉ vì đam mê",
           "link": "https://cafef.vn/bau-duc-tien-toi-khong-thieu-xai-thoai-mai-ba-doi-cung-khong-het-toi-lam-viec-chi-vi-dam-me-188261216165323386.chn",
@@ -25,11 +30,6 @@
           "title": "Vingroup của tỷ phú Phạm Nhật Vượng có động thái mới với Vinmec, hé lộ thương vụ gần 4.000 tỷ đồng phát triển 2 bệnh viện với 414 giường",
           "link": "https://cafef.vn/vingroup-cua-ty-phu-pham-nhat-vuong-co-dong-thai-moi-voi-vinmec-he-lo-thuong-vu-gan-4000-ty-dong-phat-trien-2-benh-vien-voi-414-giuong-188261216144548308.chn",
           "published": "2026-12-16T07:55+00:00"
-        },
-        {
-          "title": "Một sân bay đón lượng khách 'khủng' tới 7,6 triệu lượt, mới được Sun Group đầu tư 500 tỷ đồng cải tạo nhà ga",
-          "link": "https://cafef.vn/mot-san-bay-don-luong-khach-khung-toi-76-trieu-luot-moi-duoc-sun-group-dau-tu-500-ty-dong-cai-tao-nha-ga-188261216134612727.chn",
-          "published": "2026-12-16T07:38+00:00"
         }
       ],
       "error": null
@@ -40,6 +40,21 @@
       "scope": "domestic",
       "items": [
         {
+          "title": "Amata hạ giá thoái vốn hai công ty đô thị dịch vụ tại Long Thành, đổi bên mua sang nhà đầu tư cá nhân",
+          "link": "http://vietstock.vn/2026/12/amata-ha-gia-thoai-von-hai-cong-ty-do-thi-dich-vu-tai-long-thanh-doi-ben-mua-sang-nha-dau-tu-ca-nhan-4222-1524562.htm",
+          "published": "2026-12-16T15:56+00:00"
+        },
+        {
+          "title": "Dự án trung tâm thương mại của Rita Võ tại khu CityLand Gò Vấp đang ra sao?",
+          "link": "http://vietstock.vn/2026/12/du-an-trung-tam-thuong-mai-cua-rita-vo-tai-khu-cityland-go-vap-dang-ra-sao-4222-1524561.htm",
+          "published": "2026-12-16T15:51+00:00"
+        },
+        {
+          "title": "Vượt mốc xuất nhập khẩu 1,000 tỷ USD, chuỗi cung ứng Việt Nam đối mặt bài toán xuất xứ và ESG",
+          "link": "http://vietstock.vn/2026/12/vuot-moc-xuat-nhap-khau-1000-ty-usd-chuoi-cung-ung-viet-nam-doi-mat-bai-toan-xuat-xu-va-esg-768-1524398.htm",
+          "published": "2026-12-16T15:16+00:00"
+        },
+        {
           "title": "Các hãng hàng không Mỹ đề nghị tăng trợ cấp khi chi phí nhiên liệu tăng cao",
           "link": "http://vietstock.vn/2026/12/cac-hang-hang-khong-my-de-nghi-tang-tro-cap-khi-chi-phi-nhien-lieu-tang-cao-775-1524556.htm",
           "published": "2026-12-16T13:42+00:00"
@@ -48,21 +63,6 @@
           "title": "Châu Á dẫn đầu làn sóng thanh toán không tiền mặt toàn cầu",
           "link": "http://vietstock.vn/2026/12/chau-a-dan-dau-lan-song-thanh-toan-khong-tien-mat-toan-cau-775-1524557.htm",
           "published": "2026-12-16T13:19+00:00"
-        },
-        {
-          "title": "Gỗ An Cường nhận chuyển nhượng vốn của nhà máy Đồng Nai từ Chủ tịch Lê Đức Nghĩa",
-          "link": "http://vietstock.vn/2026/12/go-an-cuong-nhan-chuyen-nhuong-von-cua-nha-may-dong-nai-tu-chu-tich-le-duc-nghia-737-1524545.htm",
-          "published": "2026-12-16T13:12+00:00"
-        },
-        {
-          "title": "Thị trường chứng quyền ngày 17/12/2026: Áp lực bán gia tăng",
-          "link": "http://vietstock.vn/2026/12/thi-truong-chung-quyen-ngay-17122026-ap-luc-ban-gia-tang-1636-1524385.htm",
-          "published": "2026-12-16T13:00+00:00"
-        },
-        {
-          "title": "Góc nhìn 17/12: Giằng co",
-          "link": "http://vietstock.vn/2026/12/goc-nhin-1712-giang-co-145-1524543.htm",
-          "published": "2026-12-16T12:37+00:00"
         }
       ],
       "error": null
@@ -80,7 +80,7 @@
         {
           "title": "Apple announces $8.5 billion deal with Micron for memory",
           "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-          "published": "2026-12-16T14:53+00:00"
+          "published": "2026-12-16T15:18+00:00"
         },
         {
           "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
@@ -90,12 +90,12 @@
         {
           "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
           "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-          "published": "2026-12-16T15:04+00:00"
+          "published": "2026-12-16T15:28+00:00"
         },
         {
-          "title": "The mortgage market is 'frozen,' says MBA economist",
-          "link": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
-          "published": "2026-12-16T12:00+00:00"
+          "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+          "link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+          "published": "2026-12-16T15:27+00:00"
         }
       ],
       "error": null
