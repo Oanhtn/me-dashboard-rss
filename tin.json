@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-16T09:50:52+00:00",
+  "generated_at": "2026-12-16T12:41:43+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Bầu Đức: Tiền tôi không thiếu, xài thoải mái ba đời cũng không hết, tôi làm việc chỉ vì đam mê",
+          "link": "https://cafef.vn/bau-duc-tien-toi-khong-thieu-xai-thoai-mai-ba-doi-cung-khong-het-toi-lam-viec-chi-vi-dam-me-188261216165323386.chn",
+          "published": "2026-12-16T10:00+00:00"
+        },
         {
           "title": "Nuôi hàu trên sông Gianh, người dân thu gần 25 tỷ đồng mỗi năm",
           "link": "https://cafef.vn/nuoi-hau-tren-song-gianh-nguoi-dan-thu-gan-25-ty-dong-moi-nam-188261216153459776.chn",
@@ -25,11 +30,6 @@
           "title": "Một sân bay đón lượng khách 'khủng' tới 7,6 triệu lượt, mới được Sun Group đầu tư 500 tỷ đồng cải tạo nhà ga",
           "link": "https://cafef.vn/mot-san-bay-don-luong-khach-khung-toi-76-trieu-luot-moi-duoc-sun-group-dau-tu-500-ty-dong-cai-tao-nha-ga-188261216134612727.chn",
           "published": "2026-12-16T07:38+00:00"
-        },
-        {
-          "title": "Một Tập đoàn nước ngoài bất ngờ muốn chi hơn 1.100 tỷ đồng thâu tóm nhà máy đã ngừng hoạt động 2 năm tại Hải Phòng",
-          "link": "https://cafef.vn/mot-tap-doan-nuoc-ngoai-bat-ngo-muon-chi-hon-1100-ty-dong-thau-tom-nha-may-da-ngung-hoat-dong-2-nam-tai-hai-phong-188261216120239514.chn",
-          "published": "2026-12-16T07:24+00:00"
         }
       ],
       "error": null
@@ -40,29 +40,29 @@
       "scope": "domestic",
       "items": [
         {
-          "title": "Nhịp đập Thị trường 16/12: Thị trường tiếp tục phân hóa trong bối cảnh thiếu hụt dòng tiền",
-          "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1612-thi-truong-tiep-tuc-phan-hoa-trong-boi-canh-thieu-hut-dong-tien-1636-1524270.htm",
-          "published": "2026-12-16T09:37+00:00"
+          "title": "Góc nhìn 17/12: Giằng co",
+          "link": "http://vietstock.vn/2026/12/goc-nhin-1712-giang-co-145-1524543.htm",
+          "published": "2026-12-16T12:37+00:00"
         },
         {
-          "title": "Đề xuất mở rộng 24 nhà máy thủy điện: Tránh tính sai hiệu quả, đầu tư dàn trải",
-          "link": "http://vietstock.vn/2026/12/de-xuat-mo-rong-24-nha-may-thuy-dien-tranh-tinh-sai-hieu-qua-dau-tu-dan-trai-768-1524377.htm",
-          "published": "2026-12-16T09:21+00:00"
+          "title": "Chứng khoán phái sinh ngày 17/12/2026: Tốt xấu đan xen",
+          "link": "http://vietstock.vn/2026/12/chung-khoan-phai-sinh-ngay-17122026-tot-xau-dan-xen-1636-1524374.htm",
+          "published": "2026-12-16T12:30+00:00"
         },
         {
-          "title": "Đức Long Gia Lai khất nợ hơn 270 tỷ đồng gốc trái phiếu sau gần 7 năm quá hạn",
-          "link": "http://vietstock.vn/2026/12/duc-long-gia-lai-khat-no-hon-270-ty-dong-goc-trai-phieu-sau-gan-7-nam-qua-han-3118-1524352.htm",
-          "published": "2026-12-16T09:19+00:00"
+          "title": "Theo dấu dòng tiền cá mập 16/12: Tự doanh, khối ngoại cùng bán ròng trong ngày dòng tiền heo hút",
+          "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1612-tu-doanh-khoi-ngoai-cung-ban-rong-trong-ngay-dong-tien-heo-hut-830-1524534.htm",
+          "published": "2026-12-16T12:26+00:00"
         },
         {
-          "title": "Thị trường carbon rừng: Biến tiềm năng thành nguồn thu thực tế",
-          "link": "http://vietstock.vn/2026/12/thi-truong-carbon-rung-bien-tiem-nang-thanh-nguon-thu-thuc-te-768-1524376.htm",
-          "published": "2026-12-16T08:52+00:00"
+          "title": "Vietstock Daily 17/12/2026: Giằng co kéo dài",
+          "link": "http://vietstock.vn/2026/12/vietstock-daily-17122026-giang-co-keo-dai-1636-1524443.htm",
+          "published": "2026-12-16T11:17+00:00"
         },
         {
-          "title": "Dragon Capital Việt Nam dự chi 300 tỷ vào đợt IPO của Chứng khoán HD",
-          "link": "http://vietstock.vn/2026/12/dragon-capital-viet-nam-du-chi-300-ty-vao-dot-ipo-cua-chung-khoan-hd-739-1524322.htm",
-          "published": "2026-12-16T08:00+00:00"
+          "title": "BKAV Pro còn nợ gần 7.1 tỷ đồng tiền lãi trái phiếu tới hạn",
+          "link": "http://vietstock.vn/2026/12/bkav-pro-con-no-gan-71-ty-dong-tien-lai-trai-phieu-toi-han-3118-1524397.htm",
+          "published": "2026-12-16T10:52+00:00"
         }
       ],
       "error": null
@@ -73,29 +73,29 @@
       "scope": "intl",
       "items": [
         {
+          "title": "Anthropic, OpenAI, Meta, SpaceX sued by four states over safety concerns",
+          "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+          "published": "2026-12-16T12:40+00:00"
+        },
+        {
+          "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+          "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+          "published": "2026-12-16T11:00+00:00"
+        },
+        {
           "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
           "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-          "published": "2026-12-16T07:25+00:00"
+          "published": "2026-12-16T12:09+00:00"
         },
         {
-          "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-          "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-          "published": "2026-12-16T07:58+00:00"
+          "title": "The mortgage market is 'frozen,' says MBA economist",
+          "link": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
+          "published": "2026-12-16T12:00+00:00"
         },
         {
-          "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
-          "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
-          "published": "2026-12-16T07:26+00:00"
-        },
-        {
-          "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
-          "link": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
-          "published": "2026-12-16T07:34+00:00"
-        },
-        {
-          "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-          "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-          "published": "2026-12-16T01:30+00:00"
+          "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+          "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+          "published": "2026-12-16T12:00+00:00"
         }
       ],
       "error": null
