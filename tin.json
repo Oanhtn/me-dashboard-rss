@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:45:49+00:00",
+  "generated_at": "2026-12-17T23:08:12+00:00",
   "sources": [
     {
       "id": "cafef",
@@ -40,6 +40,11 @@
       "scope": "domestic",
       "items": [
         {
+          "title": "18/12: Đọc gì trước giờ giao dịch chứng khoán?",
+          "link": "http://vietstock.vn/2026/12/1812-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1525092.htm",
+          "published": "2026-12-17T23:00+00:00"
+        },
+        {
           "title": "Chủ đầu tư Palm City huy động 1,900 tỷ đồng trái phiếu lãi suất 11%/năm",
           "link": "http://vietstock.vn/2026/12/chu-dau-tu-palm-city-huy-dong-1900-ty-dong-trai-phieu-lai-suat-11nam-3118-1525093.htm",
           "published": "2026-12-17T16:14+00:00"
@@ -58,11 +63,6 @@
           "title": "FPT mở văn phòng đầu tiên tại Tây Ban Nha",
           "link": "http://vietstock.vn/2026/12/fpt-mo-van-phong-dau-tien-tai-tay-ban-nha-737-1525089.htm",
           "published": "2026-12-17T14:54+00:00"
-        },
-        {
-          "title": "Việt Nam – Australia thúc đẩy hợp tác kinh tế, đầu tư",
-          "link": "http://vietstock.vn/2026/12/viet-nam-8211-australiathuc-day-hop-tac-kinh-te-dau-tu-768-1525088.htm",
-          "published": "2026-12-17T14:46+00:00"
         }
       ],
       "error": null
@@ -73,29 +73,29 @@
       "scope": "intl",
       "items": [
         {
-          "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
-          "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-          "published": "2026-12-17T19:15+00:00"
+          "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+          "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+          "published": "2026-12-17T21:15+00:00"
         },
         {
-          "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-          "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-          "published": "2026-12-17T16:17+00:00"
+          "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+          "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+          "published": "2026-12-17T23:02+00:00"
         },
         {
-          "title": "Nvidia options did something interesting during Lutnick's testimony",
-          "link": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
-          "published": "2026-12-17T19:19+00:00"
+          "title": "NYC Council passes delivery bill that targets Amazon’s package network",
+          "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+          "published": "2026-12-17T21:33+00:00"
         },
         {
-          "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-          "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-          "published": "2026-12-17T19:40+00:00"
+          "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+          "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+          "published": "2026-12-17T22:08+00:00"
         },
         {
-          "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-          "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-          "published": "2026-12-17T18:01+00:00"
+          "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+          "link": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+          "published": "2026-12-17T22:55+00:00"
         }
       ],
       "error": null
