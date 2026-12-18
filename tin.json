@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:54:20+00:00",
+  "generated_at": "2026-12-18T19:44:02+00:00",
   "sources": [
     {
       "id": "cafef",
@@ -7,29 +7,29 @@
       "scope": "domestic",
       "items": [
         {
+          "title": "Doanh nghiệp của tỷ phú Nguyễn Thị Phương Thảo sắp huy động 1.650 tỷ đồng cho dự án tại khu 'đất vàng' TP.HCM khởi công từ 9 năm trước",
+          "link": "https://cafef.vn/doanh-nghiep-cua-ty-phu-nguyen-thi-phuong-thao-sap-huy-dong-1650-ty-dong-cho-du-an-tai-khu-dat-vang-tphcm-khoi-cong-tu-9-nam-truoc-188261218225548341.chn",
+          "published": "2026-12-18T17:03+00:00"
+        },
+        {
+          "title": "Pomina (POM) nhận thông báo thụ lý đơn yêu cầu phá sản từ chủ nợ",
+          "link": "https://cafef.vn/pomina-pom-nhan-thong-bao-thu-ly-don-yeu-cau-pha-san-tu-chu-no-188261218225225096.chn",
+          "published": "2026-12-18T17:03+00:00"
+        },
+        {
+          "title": "Công ty do 5 cá nhân mỗi người góp 1.000 tỷ lập nên: Chính thức được TP.HCM công nhận trúng đấu giá 5 lô đất Thủ Thiêm với giá hơn 18.300 tỷ đồng",
+          "link": "https://cafef.vn/cong-ty-do-5-ca-nhan-moi-nguoi-gop-1000-ty-lap-nen-chinh-thuc-duoc-tphcm-cong-nhan-trung-dau-gia-5-lo-dat-thu-thiem-voi-gia-hon-18300-ty-dong-188261218224949375.chn",
+          "published": "2026-12-18T17:02+00:00"
+        },
+        {
+          "title": "Nhà máy đóng tàu lớn nhất Việt Nam rộng 100 ha: Nắm đơn hàng 51 tàu chở dầu với tổng trọng tải 3,7 triệu tấn, thu hơn 14.000 tỷ đồng chỉ trong 9 tháng",
+          "link": "https://cafef.vn/nha-may-dong-tau-lon-nhat-viet-nam-rong-100-ha-nam-don-hang-51-tau-cho-dau-voi-tong-trong-tai-37-trieu-tan-thu-hon-14000-ty-dong-chi-trong-9-thang-188261218224630605.chn",
+          "published": "2026-12-18T17:01+00:00"
+        },
+        {
           "title": "Phát triển chuỗi khép kín từ chăn nuôi đến siêu thị, BAF được dự báo lãi tăng gần 250% trong năm 2027",
           "link": "https://cafef.vn/phat-trien-chuoi-khep-kin-tu-chan-nuoi-den-sieu-thi-baf-duoc-du-bao-lai-tang-gan-250-trong-nam-2027-188261218155441435.chn",
           "published": "2026-12-18T15:48+00:00"
-        },
-        {
-          "title": "Cường Đô La ôm chặt anh em công nhân, trực tiếp lì xì cho gần 1.000 người lao động tại lễ cất nóc dự án chung cư 40 tầng",
-          "link": "https://cafef.vn/cuong-do-la-om-chat-anh-em-cong-nhan-truc-tiep-li-xi-cho-gan-1000-nguoi-lao-dong-tai-le-cat-noc-du-an-chung-cu-40-tang-188261218160013479.chn",
-          "published": "2026-12-18T09:13+00:00"
-        },
-        {
-          "title": "Một vùng biển rộng 2.300 ha được GELEX chọn khảo sát để làm dự án gần 6.000 tỷ đồng",
-          "link": "https://cafef.vn/mot-vung-bien-rong-2300-ha-duoc-gelex-chon-khao-sat-de-lam-du-an-gan-6000-ty-dong-188261218151128189.chn",
-          "published": "2026-12-18T09:09+00:00"
-        },
-        {
-          "title": "Không cần công nhân băng rừng, cho drone mang tải tới 70 kg bay luồn dây qua từng cột điện tại 2 công trình 154 trụ trên đảo ngọc",
-          "link": "https://cafef.vn/khong-can-cong-nhan-bang-rung-cho-drone-mang-tai-toi-70-kg-bay-luon-day-qua-tung-cot-dien-tai-2-cong-trinh-154-tru-tren-dao-ngoc-188261218140009968.chn",
-          "published": "2026-12-18T07:59+00:00"
-        },
-        {
-          "title": "Giải pháp thanh toán VNPAY-POS được vinh danh tại chương trình Tin dùng 2026",
-          "link": "https://cafef.vn/giai-phap-thanh-toan-vnpay-pos-duoc-vinh-danh-tai-chuong-trinh-tin-dung-2026-188261218135626784.chn",
-          "published": "2026-12-18T06:30+00:00"
         }
       ],
       "error": null
@@ -73,6 +73,11 @@
       "scope": "intl",
       "items": [
         {
+          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+          "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+          "published": "2026-12-18T18:38+00:00"
+        },
+        {
           "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
           "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
           "published": "2026-12-18T15:15+00:00"
@@ -80,22 +85,17 @@
         {
           "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
           "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-          "published": "2026-12-18T15:02+00:00"
+          "published": "2026-12-18T17:11+00:00"
         },
         {
-          "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-          "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-          "published": "2026-12-18T14:43+00:00"
+          "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+          "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+          "published": "2026-12-18T19:25+00:00"
         },
         {
-          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-          "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-          "published": "2026-12-18T14:48+00:00"
-        },
-        {
-          "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
-          "link": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
-          "published": "2026-12-18T10:34+00:00"
+          "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+          "link": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
+          "published": "2026-12-18T18:15+00:00"
         }
       ],
       "error": null
