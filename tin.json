@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-12-18T08:21:34+00:00",
+  "generated_at": "2026-12-18T15:08:45+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Cường Đô La ôm chặt anh em công nhân, trực tiếp lì xì cho gần 1.000 người lao động tại lễ cất nóc dự án chung cư 40 tầng",
+          "link": "https://cafef.vn/cuong-do-la-om-chat-anh-em-cong-nhan-truc-tiep-li-xi-cho-gan-1000-nguoi-lao-dong-tai-le-cat-noc-du-an-chung-cu-40-tang-188261218160013479.chn",
+          "published": "2026-12-18T09:13+00:00"
+        },
+        {
+          "title": "Một vùng biển rộng 2.300 ha được GELEX chọn khảo sát để làm dự án gần 6.000 tỷ đồng",
+          "link": "https://cafef.vn/mot-vung-bien-rong-2300-ha-duoc-gelex-chon-khao-sat-de-lam-du-an-gan-6000-ty-dong-188261218151128189.chn",
+          "published": "2026-12-18T09:09+00:00"
+        },
         {
           "title": "Không cần công nhân băng rừng, cho drone mang tải tới 70 kg bay luồn dây qua từng cột điện tại 2 công trình 154 trụ trên đảo ngọc",
           "link": "https://cafef.vn/khong-can-cong-nhan-bang-rung-cho-drone-mang-tai-toi-70-kg-bay-luon-day-qua-tung-cot-dien-tai-2-cong-trinh-154-tru-tren-dao-ngoc-188261218140009968.chn",
@@ -20,16 +30,6 @@
           "title": "HEINEKEN Việt Nam đồng hành cùng Đà Nẵng hiện thực hóa mục tiêu tăng trưởng bền vững",
           "link": "https://cafef.vn/heineken-viet-nam-dong-hanh-cung-da-nang-hien-thuc-hoa-muc-tieu-tang-truong-ben-vung-188261218135536007.chn",
           "published": "2026-12-18T06:30+00:00"
-        },
-        {
-          "title": "Tasco mua lại Cốc Cốc",
-          "link": "https://cafef.vn/tasco-mua-lai-coc-coc-188261218111724698.chn",
-          "published": "2026-12-18T05:15+00:00"
-        },
-        {
-          "title": "Sau Vingroup, 'ông lớn' Nhật Bản Sumitomo muốn xây nhà máy điện khí LNG công suất 1.600 MW tại Hải Phòng",
-          "link": "https://cafef.vn/sau-vingroup-ong-lon-nhat-ban-sumitomo-muon-xay-nha-may-dien-khi-lng-cong-suat-1600-mw-tai-hai-phong-188261218104945761.chn",
-          "published": "2026-12-18T04:51+00:00"
         }
       ],
       "error": null
@@ -40,29 +40,29 @@
       "scope": "domestic",
       "items": [
         {
-          "title": "Thành viên GELEX chuẩn bị làm nhà máy điện gió 129MW ở Cần Thơ",
-          "link": "http://vietstock.vn/2026/12/thanh-vien-gelex-chuan-bi-lam-nha-may-dien-gio-129mw-o-can-tho-737-1525230.htm",
-          "published": "2026-12-18T08:15+00:00"
+          "title": "Thủ tướng đề nghị Liên Hợp Quốc hỗ trợ quản trị AI, chống tội phạm mạng",
+          "link": "http://vietstock.vn/2026/12/thu-tuong-de-nghi-lien-hop-quoc-ho-tro-quan-tri-ai-chong-toi-pham-mang-768-1525552.htm",
+          "published": "2026-12-18T15:07+00:00"
         },
         {
-          "title": "Làm sạch dữ liệu, xử lý nợ kỹ thuật và kiểm soát vibe coding là phép thử khi doanh nghiệp triển khai AI",
-          "link": "http://vietstock.vn/2026/12/lam-sach-du-lieu-xu-ly-no-ky-thuat-va-kiem-soat-vibe-coding-la-phep-thu-khi-doanh-nghiep-trien-khai-ai-4264-1524829.htm",
-          "published": "2026-12-18T08:02+00:00"
+          "title": "Bài toán vốn không thể chỉ trông vào tín dụng",
+          "link": "http://vietstock.vn/2026/12/bai-toan-von-khong-the-chi-trong-vao-tin-dung-145-1525543.htm",
+          "published": "2026-12-18T13:47+00:00"
         },
         {
-          "title": "Giá rao bán bất động sản giảm 13%, vì sao người mua vẫn chưa xuống tiền?",
-          "link": "http://vietstock.vn/2026/12/gia-rao-ban-bat-dong-san-giam-13-vi-sao-nguoi-mua-van-chua-xuong-tien-4220-1525184.htm",
-          "published": "2026-12-18T08:01+00:00"
+          "title": "Tuần 14-18/12: Tỷ giá trung tâm lập đỉnh mới, USD ngân hàng và tự do trái chiều",
+          "link": "http://vietstock.vn/2026/12/tuan-14-1812-ty-gia-trung-tam-lap-dinh-moi-usd-ngan-hang-va-tu-do-trai-chieu-757-1525255.htm",
+          "published": "2026-12-18T13:32+00:00"
         },
         {
-          "title": "TPHCM dự kiến dành hơn 3.800 tỷ đồng hỗ trợ người thuê nhà và chủ trọ",
-          "link": "http://vietstock.vn/2026/12/tphcm-du-kien-danh-hon-3800-ty-dong-ho-tro-nguoi-thue-nha-va-chu-tro-4265-1525258.htm",
-          "published": "2026-12-18T07:38+00:00"
+          "title": "Chứng khoán 2027: Định giá thấp nhưng dòng tiền vẫn chờ lãi suất",
+          "link": "http://vietstock.vn/2026/12/chung-khoan-2027-dinh-gia-thap-nhung-dong-tien-van-cho-lai-suat-145-1525504.htm",
+          "published": "2026-12-18T13:17+00:00"
         },
         {
-          "title": "Giữ đà tăng trưởng lợi nhuận 80%, DHC sắp chia cổ phiếu thưởng tỷ lệ 10%",
-          "link": "http://vietstock.vn/2026/12/giu-da-tang-truong-loi-nhuan-80-dhc-sap-chia-co-phieu-thuong-ty-le-10-764-1522868.htm",
-          "published": "2026-12-18T07:02+00:00"
+          "title": "Dự án Thành phố Công nghệ xanh Hà Nội được giao hơn 50 ha đất",
+          "link": "http://vietstock.vn/2026/12/du-an-thanh-pho-cong-nghe-xanh-ha-noi-duoc-giao-hon-50-ha-dat-4222-1525545.htm",
+          "published": "2026-12-18T12:35+00:00"
         }
       ],
       "error": null
@@ -73,29 +73,29 @@
       "scope": "intl",
       "items": [
         {
-          "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-          "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
-          "published": "2026-12-17T21:15+00:00"
+          "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+          "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+          "published": "2026-12-18T14:43+00:00"
         },
         {
-          "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
-          "link": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
-          "published": "2026-12-18T06:19+00:00"
+          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+          "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+          "published": "2026-12-18T12:00+00:00"
         },
         {
-          "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-          "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-          "published": "2026-12-17T23:21+00:00"
+          "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+          "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+          "published": "2026-12-18T14:55+00:00"
         },
         {
-          "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
-          "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
-          "published": "2026-12-18T07:24+00:00"
+          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+          "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+          "published": "2026-12-18T15:02+00:00"
         },
         {
-          "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-          "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-          "published": "2026-12-18T03:58+00:00"
+          "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+          "link": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+          "published": "2026-12-18T10:34+00:00"
         }
       ],
       "error": null
