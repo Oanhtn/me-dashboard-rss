@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-18T15:08:45+00:00",
+  "generated_at": "2026-12-18T15:54:20+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Phát triển chuỗi khép kín từ chăn nuôi đến siêu thị, BAF được dự báo lãi tăng gần 250% trong năm 2027",
+          "link": "https://cafef.vn/phat-trien-chuoi-khep-kin-tu-chan-nuoi-den-sieu-thi-baf-duoc-du-bao-lai-tang-gan-250-trong-nam-2027-188261218155441435.chn",
+          "published": "2026-12-18T15:48+00:00"
+        },
         {
           "title": "Cường Đô La ôm chặt anh em công nhân, trực tiếp lì xì cho gần 1.000 người lao động tại lễ cất nóc dự án chung cư 40 tầng",
           "link": "https://cafef.vn/cuong-do-la-om-chat-anh-em-cong-nhan-truc-tiep-li-xi-cho-gan-1000-nguoi-lao-dong-tai-le-cat-noc-du-an-chung-cu-40-tang-188261218160013479.chn",
@@ -25,11 +30,6 @@
           "title": "Giải pháp thanh toán VNPAY-POS được vinh danh tại chương trình Tin dùng 2026",
           "link": "https://cafef.vn/giai-phap-thanh-toan-vnpay-pos-duoc-vinh-danh-tai-chuong-trinh-tin-dung-2026-188261218135626784.chn",
           "published": "2026-12-18T06:30+00:00"
-        },
-        {
-          "title": "HEINEKEN Việt Nam đồng hành cùng Đà Nẵng hiện thực hóa mục tiêu tăng trưởng bền vững",
-          "link": "https://cafef.vn/heineken-viet-nam-dong-hanh-cung-da-nang-hien-thuc-hoa-muc-tieu-tang-truong-ben-vung-188261218135536007.chn",
-          "published": "2026-12-18T06:30+00:00"
         }
       ],
       "error": null
@@ -39,6 +39,16 @@
       "name": "Vietstock",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Bộ Xây dựng báo cáo Chính phủ phương án khai thác sân bay Long Thành từ tháng 10/2027",
+          "link": "http://vietstock.vn/2026/12/bo-xay-dung-bao-cao-chinh-phu-phuong-an-khai-thac-san-bay-long-thanh-tu-thang-102027-4222-1525554.htm",
+          "published": "2026-12-18T15:43+00:00"
+        },
+        {
+          "title": "Vietcap: Làn sóng tái cơ cấu vốn Nhà nước với tâm điểm BSR, GAS và PGV",
+          "link": "http://vietstock.vn/2026/12/vietcap-lan-song-tai-co-cau-von-nha-nuoc-voi-tam-diem-bsr-gas-va-pgv-145-1525546.htm",
+          "published": "2026-12-18T15:30+00:00"
+        },
         {
           "title": "Thủ tướng đề nghị Liên Hợp Quốc hỗ trợ quản trị AI, chống tội phạm mạng",
           "link": "http://vietstock.vn/2026/12/thu-tuong-de-nghi-lien-hop-quoc-ho-tro-quan-tri-ai-chong-toi-pham-mang-768-1525552.htm",
@@ -53,16 +63,6 @@
           "title": "Tuần 14-18/12: Tỷ giá trung tâm lập đỉnh mới, USD ngân hàng và tự do trái chiều",
           "link": "http://vietstock.vn/2026/12/tuan-14-1812-ty-gia-trung-tam-lap-dinh-moi-usd-ngan-hang-va-tu-do-trai-chieu-757-1525255.htm",
           "published": "2026-12-18T13:32+00:00"
-        },
-        {
-          "title": "Chứng khoán 2027: Định giá thấp nhưng dòng tiền vẫn chờ lãi suất",
-          "link": "http://vietstock.vn/2026/12/chung-khoan-2027-dinh-gia-thap-nhung-dong-tien-van-cho-lai-suat-145-1525504.htm",
-          "published": "2026-12-18T13:17+00:00"
-        },
-        {
-          "title": "Dự án Thành phố Công nghệ xanh Hà Nội được giao hơn 50 ha đất",
-          "link": "http://vietstock.vn/2026/12/du-an-thanh-pho-cong-nghe-xanh-ha-noi-duoc-giao-hon-50-ha-dat-4222-1525545.htm",
-          "published": "2026-12-18T12:35+00:00"
         }
       ],
       "error": null
@@ -73,24 +73,24 @@
       "scope": "intl",
       "items": [
         {
-          "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-          "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-          "published": "2026-12-18T14:43+00:00"
-        },
-        {
-          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-          "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-          "published": "2026-12-18T12:00+00:00"
-        },
-        {
           "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
           "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-          "published": "2026-12-18T14:55+00:00"
+          "published": "2026-12-18T15:15+00:00"
         },
         {
           "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
           "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
           "published": "2026-12-18T15:02+00:00"
+        },
+        {
+          "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+          "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+          "published": "2026-12-18T14:43+00:00"
+        },
+        {
+          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+          "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+          "published": "2026-12-18T14:48+00:00"
         },
         {
           "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
