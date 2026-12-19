@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-19T02:04:06+00:00",
+  "generated_at": "2026-12-19T03:19:18+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Rạng sáng 16/12, chiếc máy bay Boeing 747 cuối cùng xuất xưởng trở lại Việt Nam: Cao bằng nhà 6 tầng, vừa bay gần 29.000 km xuyên 2 châu lục",
+          "link": "https://cafef.vn/rang-sang-16-12-chiec-may-bay-boeing-747-cuoi-cung-xuat-xuong-tro-lai-viet-nam-cao-bang-nha-6-tang-vua-bay-gan-29000-km-xuyen-2-chau-luc-188261219095109006.chn",
+          "published": "2026-12-19T03:01+00:00"
+        },
         {
           "title": "Doanh nghiệp bất động sản của THACO có hơn 20.900 tỷ đồng tài sản, nguồn thu đến từ đâu?",
           "link": "https://cafef.vn/doanh-nghiep-bat-dong-san-cua-thaco-co-hon-20900-ty-dong-tai-san-nguon-thu-den-tu-dau-188261219081945399.chn",
@@ -25,11 +30,6 @@
           "title": "Doanh nghiệp của tỷ phú Nguyễn Thị Phương Thảo sắp huy động 1.650 tỷ đồng cho dự án tại khu 'đất vàng' TP.HCM khởi công từ 9 năm trước",
           "link": "https://cafef.vn/doanh-nghiep-cua-ty-phu-nguyen-thi-phuong-thao-sap-huy-dong-1650-ty-dong-cho-du-an-tai-khu-dat-vang-tphcm-khoi-cong-tu-9-nam-truoc-188261218225548341.chn",
           "published": "2026-12-18T17:03+00:00"
-        },
-        {
-          "title": "Pomina (POM) nhận thông báo thụ lý đơn yêu cầu phá sản từ chủ nợ",
-          "link": "https://cafef.vn/pomina-pom-nhan-thong-bao-thu-ly-don-yeu-cau-pha-san-tu-chu-no-188261218225225096.chn",
-          "published": "2026-12-18T17:03+00:00"
         }
       ],
       "error": null
@@ -40,29 +40,29 @@
       "scope": "domestic",
       "items": [
         {
-          "title": "TPHCM duyệt kết quả đấu giá 3.790 căn hộ tái định cư Thủ Thiêm",
-          "link": "http://vietstock.vn/2026/12/tphcm-duyet-ket-qua-dau-gia-3790-can-ho-tai-dinh-cu-thu-thiem-4266-1525565.htm",
-          "published": "2026-12-19T02:00+00:00"
+          "title": "Trung Quốc dự kiến giữ nguyên lãi suất tháng thứ 19 liên tiếp",
+          "link": "http://vietstock.vn/2026/12/trung-quoc-du-kien-giu-nguyen-lai-suat-thang-thu-19-lien-tiep-775-1525589.htm",
+          "published": "2026-12-19T03:14+00:00"
         },
         {
-          "title": "Vàng thế giới giảm hai tuần liên tiếp",
-          "link": "http://vietstock.vn/2026/12/vang-the-gioi-giam-hai-tuan-lien-tiep-759-1525557.htm",
-          "published": "2026-12-19T01:37+00:00"
+          "title": "Hãng xe điện 130 năm tuổi tính mở rộng sản xuất tại Việt Nam, nghiên cứu xe điện và pin",
+          "link": "http://vietstock.vn/2026/12/hang-xe-dien-130-nam-tuoi-tinh-mo-rong-san-xuat-tai-viet-nam-nghien-cuu-xe-dien-va-pin-768-1525568.htm",
+          "published": "2026-12-19T03:09+00:00"
         },
         {
-          "title": "Giá dầu tăng hơn 5% trong tuần qua",
-          "link": "http://vietstock.vn/2026/12/gia-dau-tang-hon-5-trong-tuan-qua-34-1525556.htm",
-          "published": "2026-12-19T01:35+00:00"
+          "title": "Thượng viện Mỹ thông qua dự luật nông nghiệp trị giá 1.400 tỷ USD",
+          "link": "http://vietstock.vn/2026/12/thuong-vien-my-thong-qua-du-luat-nong-nghiep-tri-gia-1400-ty-usd-775-1525588.htm",
+          "published": "2026-12-19T03:06+00:00"
         },
         {
-          "title": "Chứng khoán Mỹ tràn ngập sắc xanh, Dow Jones tăng 600 điểm",
-          "link": "http://vietstock.vn/2026/12/chung-khoan-my-tran-ngap-sac-xanh-dow-jones-tang-600-diem-773-1525555.htm",
-          "published": "2026-12-19T01:31+00:00"
+          "title": "Hàng chục doanh nghiệp vào danh sách đen của Mỹ, đáng chú ý nhất là Megaspeed Indonesia",
+          "link": "http://vietstock.vn/2026/12/hang-chuc-doanh-nghiep-vao-danh-sach-den-cua-my-dang-chu-y-nhat-la-megaspeed-indonesia-775-1525566.htm",
+          "published": "2026-12-19T03:04+00:00"
         },
         {
-          "title": "Trái phiếu thảm họa: Khi rủi ro thiên tai được chuyển lên thị trường vốn",
-          "link": "http://vietstock.vn/2026/12/trai-phieu-tham-hoa-khi-rui-ro-thien-tai-duoc-chuyen-len-thi-truong-von-785-1523378.htm",
-          "published": "2026-12-19T01:00+00:00"
+          "title": "Chính sách bảo hiểm nhân thọ năm 2026: Minh bạch phí, siết quản lý đại lý và bổ sung quyền lợi thuế",
+          "link": "http://vietstock.vn/2026/12/chinh-sach-bao-hiem-nhan-tho-nam-2026-minh-bach-phi-siet-quan-ly-dai-ly-va-bo-sung-quyen-loi-thue-3113-1520803.htm",
+          "published": "2026-12-19T03:02+00:00"
         }
       ],
       "error": null
