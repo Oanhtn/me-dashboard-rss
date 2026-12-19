@@ -1,11 +1,26 @@
 {
-  "generated_at": "2026-12-19T03:19:18+00:00",
+  "generated_at": "2026-12-19T07:46:36+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Công an TPHCM đề nghị Tổng giám đốc Công ty nghệ sĩ Quyền Linh sớm trình diện",
+          "link": "https://cafef.vn/cong-an-tphcm-de-nghi-tong-giam-doc-cong-ty-nghe-si-quyen-linh-som-trinh-dien-188261219103603828.chn",
+          "published": "2026-12-19T04:32+00:00"
+        },
+        {
+          "title": "Viet Phoenix Air – Dấu mốc mới trong chiến lược phát triển hàng không của T&T Group",
+          "link": "https://cafef.vn/viet-phoenix-air-dau-moc-moi-trong-chien-luoc-phat-trien-hang-khong-cua-tt-group-188261219092731458.chn",
+          "published": "2026-12-19T03:30+00:00"
+        },
+        {
+          "title": "Nóng: Vietjet của tỷ phú Nguyễn Thị Phương Thảo nhận siêu máy bay 251 tấn đầu tiên trong đơn hàng hơn 390.000 tỷ đồng, bay ngay về Việt Nam rạng sáng 19/12",
+          "link": "https://cafef.vn/nong-vietjet-cua-ty-phu-nguyen-thi-phuong-thao-nhan-sieu-may-bay-251-tan-dau-tien-trong-don-hang-hon-390000-ty-dong-bay-ngay-ve-viet-nam-rang-sang-19-12-188261219102155715.chn",
+          "published": "2026-12-19T03:22+00:00"
+        },
         {
           "title": "Rạng sáng 16/12, chiếc máy bay Boeing 747 cuối cùng xuất xưởng trở lại Việt Nam: Cao bằng nhà 6 tầng, vừa bay gần 29.000 km xuyên 2 châu lục",
           "link": "https://cafef.vn/rang-sang-16-12-chiec-may-bay-boeing-747-cuoi-cung-xuat-xuong-tro-lai-viet-nam-cao-bang-nha-6-tang-vua-bay-gan-29000-km-xuyen-2-chau-luc-188261219095109006.chn",
@@ -15,21 +30,6 @@
           "title": "Doanh nghiệp bất động sản của THACO có hơn 20.900 tỷ đồng tài sản, nguồn thu đến từ đâu?",
           "link": "https://cafef.vn/doanh-nghiep-bat-dong-san-cua-thaco-co-hon-20900-ty-dong-tai-san-nguon-thu-den-tu-dau-188261219081945399.chn",
           "published": "2026-12-19T01:45+00:00"
-        },
-        {
-          "title": "Lãi lớn, Vinapharm (DVN) chốt cổ tức 10%, hé lộ thù lao của Tổng Giám đốc",
-          "link": "https://cafef.vn/lai-lon-vinapharm-dvn-chot-co-tuc-10-he-lo-thu-lao-cua-tong-giam-doc-188261219081820394.chn",
-          "published": "2026-12-19T01:18+00:00"
-        },
-        {
-          "title": "Chủ tịch Lọc hóa dầu Việt Nam nói về nút thắt quy hoạch",
-          "link": "https://cafef.vn/chu-tich-loc-hoa-dau-viet-nam-noi-ve-nut-that-quy-hoach-188261219081043068.chn",
-          "published": "2026-12-19T01:10+00:00"
-        },
-        {
-          "title": "Doanh nghiệp của tỷ phú Nguyễn Thị Phương Thảo sắp huy động 1.650 tỷ đồng cho dự án tại khu 'đất vàng' TP.HCM khởi công từ 9 năm trước",
-          "link": "https://cafef.vn/doanh-nghiep-cua-ty-phu-nguyen-thi-phuong-thao-sap-huy-dong-1650-ty-dong-cho-du-an-tai-khu-dat-vang-tphcm-khoi-cong-tu-9-nam-truoc-188261218225548341.chn",
-          "published": "2026-12-18T17:03+00:00"
         }
       ],
       "error": null
@@ -40,29 +40,29 @@
       "scope": "domestic",
       "items": [
         {
-          "title": "Trung Quốc dự kiến giữ nguyên lãi suất tháng thứ 19 liên tiếp",
-          "link": "http://vietstock.vn/2026/12/trung-quoc-du-kien-giu-nguyen-lai-suat-thang-thu-19-lien-tiep-775-1525589.htm",
-          "published": "2026-12-19T03:14+00:00"
+          "title": "Từ 01/7/2027, nhà ở xã hội sau 5 năm chỉ được bán cho người đủ điều kiện mua, cần lưu ý gì?",
+          "link": "http://vietstock.vn/2026/12/tu-0172027-nha-o-xa-hoi-sau-5-nam-chi-duoc-ban-cho-nguoi-du-dieu-kien-mua-can-luu-y-gi-4220-1525277.htm",
+          "published": "2026-12-19T07:02+00:00"
         },
         {
-          "title": "Hãng xe điện 130 năm tuổi tính mở rộng sản xuất tại Việt Nam, nghiên cứu xe điện và pin",
-          "link": "http://vietstock.vn/2026/12/hang-xe-dien-130-nam-tuoi-tinh-mo-rong-san-xuat-tai-viet-nam-nghien-cuu-xe-dien-va-pin-768-1525568.htm",
-          "published": "2026-12-19T03:09+00:00"
+          "title": "Điện sạch trước rủi ro thiên tai: Chi phí nào cho những khoản đầu tư dài hạn?",
+          "link": "http://vietstock.vn/2026/12/dien-sach-truoc-rui-ro-thien-tai-chi-phi-nao-cho-nhung-khoan-dau-tu-dai-han-768-1521237.htm",
+          "published": "2026-12-19T06:02+00:00"
         },
         {
-          "title": "Thượng viện Mỹ thông qua dự luật nông nghiệp trị giá 1.400 tỷ USD",
-          "link": "http://vietstock.vn/2026/12/thuong-vien-my-thong-qua-du-luat-nong-nghiep-tri-gia-1400-ty-usd-775-1525588.htm",
-          "published": "2026-12-19T03:06+00:00"
+          "title": "Pomina bị chủ nợ nộp đơn yêu cầu mở thủ tục phá sản",
+          "link": "http://vietstock.vn/2026/12/pomina-bi-chu-no-nop-don-yeu-cau-mo-thu-tuc-pha-san-737-1525600.htm",
+          "published": "2026-12-19T05:42+00:00"
         },
         {
-          "title": "Hàng chục doanh nghiệp vào danh sách đen của Mỹ, đáng chú ý nhất là Megaspeed Indonesia",
-          "link": "http://vietstock.vn/2026/12/hang-chuc-doanh-nghiep-vao-danh-sach-den-cua-my-dang-chu-y-nhat-la-megaspeed-indonesia-775-1525566.htm",
-          "published": "2026-12-19T03:04+00:00"
+          "title": "SMEs chịu sức ép đáp ứng tiêu chuẩn ESG từ chuỗi cung ứng",
+          "link": "http://vietstock.vn/2026/12/smes-chiu-suc-ep-dap-ung-tieu-chuan-esg-tu-chuoi-cung-ung-768-1525563.htm",
+          "published": "2026-12-19T04:26+00:00"
         },
         {
-          "title": "Chính sách bảo hiểm nhân thọ năm 2026: Minh bạch phí, siết quản lý đại lý và bổ sung quyền lợi thuế",
-          "link": "http://vietstock.vn/2026/12/chinh-sach-bao-hiem-nhan-tho-nam-2026-minh-bach-phi-siet-quan-ly-dai-ly-va-bo-sung-quyen-loi-thue-3113-1520803.htm",
-          "published": "2026-12-19T03:02+00:00"
+          "title": "JBSV bị phạt vì vi phạm quy định margin, vừa tạm ngưng giao dịch trực tuyến",
+          "link": "http://vietstock.vn/2026/12/jbsv-bi-phat-vi-vi-pham-quy-dinh-margin-vua-tam-ngung-giao-dich-truc-tuyen-830-1525575.htm",
+          "published": "2026-12-19T04:23+00:00"
         }
       ],
       "error": null
@@ -78,24 +78,24 @@
           "published": "2026-12-18T22:13+00:00"
         },
         {
+          "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+          "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+          "published": "2026-12-19T06:00+00:00"
+        },
+        {
+          "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+          "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+          "published": "2026-12-19T04:28+00:00"
+        },
+        {
           "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
           "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
           "published": "2026-12-18T15:15+00:00"
         },
         {
-          "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-          "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-          "published": "2026-12-18T23:35+00:00"
-        },
-        {
           "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
           "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
           "published": "2026-12-18T22:43+00:00"
-        },
-        {
-          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-          "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-          "published": "2026-12-18T21:38+00:00"
         }
       ],
       "error": null
