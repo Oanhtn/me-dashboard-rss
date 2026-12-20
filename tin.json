@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-12-19T23:36:25+00:00",
+  "generated_at": "2026-12-20T02:20:41+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Hai doanh nghiệp bán than đồng loạt chia cổ tức tiền mặt trên 240%",
+          "link": "https://cafef.vn/hai-doanh-nghiep-ban-than-dong-loat-chia-co-tuc-tien-mat-tren-240-188261220084453576.chn",
+          "published": "2026-12-20T01:44+00:00"
+        },
+        {
+          "title": "Bà Đoàn Thị Đẹp chi hơn 96 tỷ mua 9 triệu cổ phiếu trở thành cổ đông lớn của Chứng khoán Bảo Minh",
+          "link": "https://cafef.vn/ba-doan-thi-dep-chi-hon-96-ty-mua-9-trieu-co-phieu-tro-thanh-co-dong-lon-cua-chung-khoan-bao-minh-188261220084302408.chn",
+          "published": "2026-12-20T01:42+00:00"
+        },
         {
           "title": "Từng phải cạnh tranh gom dầu ăn đã qua sử dụng từ Việt Nam sang Nhật, 'đại gia' nhiên liệu tính chuyện mở nhà máy tại Việt Nam",
           "link": "https://cafef.vn/tung-phai-canh-tranh-gom-dau-an-da-qua-su-dung-tu-viet-nam-sang-nhat-dai-gia-nhien-lieu-tinh-chuyen-mo-nha-may-tai-viet-nam-18826121923094097.chn",
@@ -20,16 +30,6 @@
           "title": "Mắc kẹt giữa điểm nóng Trung Đông, tàu dầu 47.000 tấn của Việt Nam vẫn đạt doanh thu gấp 7 lần kế hoạch",
           "link": "https://cafef.vn/mac-ket-giua-diem-nong-trung-dong-tau-dau-47000-tan-cua-viet-nam-van-dat-doanh-thu-gap-7-lan-ke-hoach-188261219230556499.chn",
           "published": "2026-12-19T17:01+00:00"
-        },
-        {
-          "title": "Không cần tạo ra một ChatGPT, Việt Nam có thể kiếm tiền từ cuộc đua AI toàn cầu như thế nào?",
-          "link": "https://cafef.vn/khong-can-tao-ra-mot-chatgpt-viet-nam-co-the-kiem-tien-tu-cuoc-dua-ai-toan-cau-nhu-the-nao-188261219230341145.chn",
-          "published": "2026-12-19T17:01+00:00"
-        },
-        {
-          "title": "Diễn biến mới vụ Vingroup kiện Nguyễn Văn Đài tại Đức",
-          "link": "https://cafef.vn/dien-bien-moi-vu-vingroup-kien-nguyen-van-dai-tai-duc-188261219182557322.chn",
-          "published": "2026-12-19T12:09+00:00"
         }
       ],
       "error": null
@@ -39,6 +39,16 @@
       "name": "Vietstock",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Giao dịch quỹ đầu tư trầm lắng",
+          "link": "http://vietstock.vn/2026/12/giao-dich-quy-dau-tu-tram-lang-3358-1525590.htm",
+          "published": "2026-12-20T01:30+00:00"
+        },
+        {
+          "title": "Phân tích kỹ thuật chứng khoán Việt Nam: Tuần 21-25/12/2026",
+          "link": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-chung-khoan-viet-nam-tuan-21-25122026-585-1525570.htm",
+          "published": "2026-12-20T00:30+00:00"
+        },
         {
           "title": "Mua chứng quyền có bảo đảm, bạn đang mua gì?",
           "link": "http://vietstock.vn/2026/12/mua-chung-quyen-co-bao-dam-ban-dang-mua-gi-4308-1524573.htm",
@@ -53,16 +63,6 @@
           "title": "Tuần 14-18/12: Cổ phiếu trụ tác động trái chiều lên VN-Index, HNX-Index ngược dòng nhờ ba cái tên",
           "link": "http://vietstock.vn/2026/12/tuan-14-1812-co-phieu-tru-tac-dong-trai-chieu-len-vn-index-hnx-index-nguoc-dong-nho-ba-cai-ten-830-1525595.htm",
           "published": "2026-12-19T13:30+00:00"
-        },
-        {
-          "title": "Chứng khoán phái sinh tuần 21-25/12/2026: Triển vọng ngắn hạn đang xấu đi",
-          "link": "http://vietstock.vn/2026/12/chung-khoan-phai-sinh-tuan-21-25122026-trien-vong-ngan-han-dang-xau-di-1636-1525344.htm",
-          "published": "2026-12-19T13:00+00:00"
-        },
-        {
-          "title": "Người mua nhà kỳ vọng thị trường 'ấm' lên trong 2027",
-          "link": "http://vietstock.vn/2026/12/nguoi-mua-nha-ky-vong-thi-truong-am-len-trong-2027-763-1525612.htm",
-          "published": "2026-12-19T12:32+00:00"
         }
       ],
       "error": null
