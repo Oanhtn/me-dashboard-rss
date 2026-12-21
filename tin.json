@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:54:54+00:00",
+  "generated_at": "2026-12-21T23:24:02+00:00",
   "sources": [
     {
       "id": "cafef",
@@ -7,29 +7,29 @@
       "scope": "domestic",
       "items": [
         {
+          "title": "Doanh nghiệp ngành điện từng chào bán hơn 14.000 tỷ đồng cổ phần nhưng chỉ thu về 6,45 tỷ đồng, nay ra sao?",
+          "link": "https://cafef.vn/doanh-nghiep-nganh-dien-tung-chao-ban-hon-14000-ty-dong-co-phan-nhung-chi-thu-ve-645-ty-dong-nay-ra-sao-188261222000107765.chn",
+          "published": "2026-12-21T17:05+00:00"
+        },
+        {
+          "title": "CEO sinh năm 2002 điều hành doanh nghiệp được cấp phép đầu tư nhà máy nhôm gần 1.000 tỷ đồng, công suất 144.000 tấn/năm",
+          "link": "https://cafef.vn/ceo-sinh-nam-2002-dieu-hanh-doanh-nghiep-duoc-cap-phep-dau-tu-nha-may-nhom-gan-1000-ty-dong-cong-suat-144000-tan-nam-18826122200001198.chn",
+          "published": "2026-12-21T17:04+00:00"
+        },
+        {
+          "title": "Pomina lên tiếng về đơn yêu cầu mở thủ tục phá sản, khẳng định cả 3 nhà máy đang hoạt động",
+          "link": "https://cafef.vn/pomina-len-tieng-ve-don-yeu-cau-mo-thu-tuc-pha-san-khang-dinh-ca-3-nha-may-dang-hoat-dong-188261222000222904.chn",
+          "published": "2026-12-21T17:02+00:00"
+        },
+        {
+          "title": "Doanh nghiệp Việt lắp đặt thành công cụm thiết bị nặng 187,5 tấn tại nhà máy lọc dầu 9 tỷ USD lớn nhất Việt Nam",
+          "link": "https://cafef.vn/doanh-nghiep-viet-lap-dat-thanh-cong-cum-thiet-bi-nang-1875-tan-tai-nha-may-loc-dau-9-ty-usd-lon-nhat-viet-nam-188261221235903391.chn",
+          "published": "2026-12-21T17:02+00:00"
+        },
+        {
           "title": "UPRIZE x Shopee chiến thắng Best Brand Ambassador tại WeYoung Awards 2026",
           "link": "https://cafef.vn/uprize-x-shopee-chien-thang-best-brand-ambassador-tai-weyoung-awards-2026-188261221210512767.chn",
           "published": "2026-12-21T14:30+00:00"
-        },
-        {
-          "title": "Vietmap: 20 năm từ bản đồ số Việt Nam đến hệ sinh thái công nghệ giao thông thông minh",
-          "link": "https://cafef.vn/vietmap-20-nam-tu-ban-do-so-viet-nam-den-he-sinh-thai-cong-nghe-giao-thong-thong-minh-188261221193455338.chn",
-          "published": "2026-12-21T13:00+00:00"
-        },
-        {
-          "title": "Tòa án Mỹ tuyên Hiền Nguyễn thua kiện Vingroup, phải bồi thường 10.000 USD",
-          "link": "https://cafef.vn/toa-an-my-tuyen-hien-nguyen-thua-kien-vingroup-phai-boi-thuong-10000-usd-188261221171423347.chn",
-          "published": "2026-12-21T10:30+00:00"
-        },
-        {
-          "title": "Chủ tịch Tập đoàn Vingroup, Hòa Phát, Techcombank, VPBank học trường đại học nào?",
-          "link": "https://cafef.vn/chu-tich-tap-doan-vingroup-hoa-phat-techcombank-vpbank-hoc-truong-dai-hoc-nao-188261221161847097.chn",
-          "published": "2026-12-21T09:18+00:00"
-        },
-        {
-          "title": "Vinataba nộp ngân sách hơn 24.000 tỷ đồng, giữ vị thế dẫn đầu toàn ngành",
-          "link": "https://cafef.vn/vinataba-nop-ngan-sach-hon-24000-ty-dong-giu-vi-the-dan-dau-toan-nganh-188261221161621335.chn",
-          "published": "2026-12-21T09:16+00:00"
         }
       ],
       "error": null
@@ -39,6 +39,16 @@
       "name": "Vietstock",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Khối ngoại mua ròng FPT tuần thứ tư liên tiếp, Mirae Asset dự báo lợi nhuận 2027 tăng 14.4%",
+          "link": "http://vietstock.vn/2026/12/khoi-ngoai-mua-rong-fpt-tuan-thu-tu-lien-tiep-mirae-asset-du-bao-loi-nhuan-2027-tang-144-768-1526119.htm",
+          "published": "2026-12-21T23:00+00:00"
+        },
+        {
+          "title": "22/12: Đọc gì trước giờ giao dịch chứng khoán?",
+          "link": "http://vietstock.vn/2026/12/2212-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1526121.htm",
+          "published": "2026-12-21T23:00+00:00"
+        },
         {
           "title": "Bắc Ninh điều chỉnh chủ trương đầu tư lần 2 Khu đô thị Mỹ Hưng của Vietsing Group",
           "link": "http://vietstock.vn/2026/12/bac-ninh-dieu-chinh-chu-truong-dau-tu-lan-2-khu-do-thi-my-hung-cua-vietsing-group-4222-1526117.htm",
@@ -53,16 +63,6 @@
           "title": "FPT hợp tác Pasqal triển khai máy tính lượng tử 140 qubit tại Việt Nam",
           "link": "http://vietstock.vn/2026/12/fpt-hop-tac-pasqal-trien-khai-may-tinh-luong-tu-140-qubit-tai-viet-nam-737-1526115.htm",
           "published": "2026-12-21T14:29+00:00"
-        },
-        {
-          "title": "Aqua One do Shark Liên làm Chủ tịch báo lỗ 31 tỷ đồng nửa đầu năm 2026",
-          "link": "http://vietstock.vn/2026/12/aqua-one-do-shark-lien-lam-chu-tich-bao-lo-31-ty-dong-nua-dau-nam-2026-737-1525798.htm",
-          "published": "2026-12-21T14:26+00:00"
-        },
-        {
-          "title": "Vụ ITA khiếu kiện khoản tiền thuê đất và chậm nộp hơn 126 tỷ đồng được xét xử phúc thẩm lại",
-          "link": "http://vietstock.vn/2026/12/vu-ita-khieu-kien-khoan-tien-thue-dat-va-cham-nop-hon-126-ty-dong-duoc-xet-xu-phuc-tham-lai-4266-1525982.htm",
-          "published": "2026-12-21T14:15+00:00"
         }
       ],
       "error": null
@@ -73,29 +73,29 @@
       "scope": "intl",
       "items": [
         {
-          "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-          "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-          "published": "2026-12-21T12:26+00:00"
+          "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+          "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+          "published": "2026-12-21T22:08+00:00"
+        },
+        {
+          "title": "Nike ends lifetime deal with Kevin Durant",
+          "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+          "published": "2026-12-21T23:13+00:00"
         },
         {
           "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
           "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-          "published": "2026-12-21T16:34+00:00"
+          "published": "2026-12-21T21:04+00:00"
         },
         {
-          "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-          "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-          "published": "2026-12-21T14:37+00:00"
+          "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+          "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+          "published": "2026-12-21T18:45+00:00"
         },
         {
-          "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
+          "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
           "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-          "published": "2026-12-21T16:53+00:00"
-        },
-        {
-          "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-          "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-          "published": "2026-12-21T15:09+00:00"
+          "published": "2026-12-21T21:07+00:00"
         }
       ],
       "error": null
