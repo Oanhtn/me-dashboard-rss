@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:03:30+00:00",
+  "generated_at": "2026-12-22T22:56:52+00:00",
   "sources": [
     {
       "id": "cafef",
@@ -73,9 +73,14 @@
       "scope": "intl",
       "items": [
         {
-          "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-          "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-          "published": "2026-12-22T18:02+00:00"
+          "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+          "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+          "published": "2026-12-22T22:38+00:00"
+        },
+        {
+          "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+          "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+          "published": "2026-12-22T21:20+00:00"
         },
         {
           "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
@@ -83,19 +88,14 @@
           "published": "2026-12-22T13:12+00:00"
         },
         {
-          "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-          "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-          "published": "2026-12-22T17:55+00:00"
-        },
-        {
           "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
           "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
           "published": "2026-12-22T17:03+00:00"
         },
         {
-          "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-          "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-          "published": "2026-12-22T17:22+00:00"
+          "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+          "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+          "published": "2026-12-22T18:44+00:00"
         }
       ],
       "error": null
