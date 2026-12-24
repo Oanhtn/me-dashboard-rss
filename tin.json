@@ -1,11 +1,26 @@
 {
-  "generated_at": "2026-12-24T09:15:06+00:00",
+  "generated_at": "2026-12-24T10:05:08+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Thượng tướng Nguyễn Quang Ngọc dự lễ khởi công siêu cảng container gần 14.800 tỷ đồng, đón tàu trọng tải 200.000 tấn tại Hải Phòng",
+          "link": "https://cafef.vn/thuong-tuong-nguyen-quang-ngoc-du-le-khoi-cong-sieu-cang-container-gan-14800-ty-dong-don-tau-trong-tai-200000-tan-tai-hai-phong-188261224153744413.chn",
+          "published": "2026-12-24T09:37+00:00"
+        },
+        {
+          "title": "Vụ chủ tiệm spa đăng ảnh ở Hội trường Diên Hồng: Làm rõ ổ nhóm làm lộ bí mật Nhà nước",
+          "link": "https://cafef.vn/vu-chu-tiem-spa-dang-anh-o-hoi-truong-dien-hong-lam-ro-o-nhom-lam-lo-bi-mat-nha-nuoc-188261224153836467.chn",
+          "published": "2026-12-24T09:30+00:00"
+        },
+        {
+          "title": "Đề nghị truy tố nữ chủ spa trong vụ mua bán thẻ đại biểu vào Hội trường Diên Hồng",
+          "link": "https://cafef.vn/de-nghi-truy-to-nu-chu-spa-trong-vu-mua-ban-the-dai-bieu-vao-hoi-truong-dien-hong-188261224153504285.chn",
+          "published": "2026-12-24T09:16+00:00"
+        },
         {
           "title": "Cần Thơ khởi công nhà máy điện gió hơn 910 tỷ đồng",
           "link": "https://cafef.vn/can-tho-khoi-cong-nha-may-dien-gio-hon-910-ty-dong-188261224140013896.chn",
@@ -15,21 +30,6 @@
           "title": "Shark Thủy bị buộc bồi thường hơn 5.870 tỷ đồng",
           "link": "https://cafef.vn/shark-thuy-bi-buoc-boi-thuong-hon-5870-ty-dong-188261224135756981.chn",
           "published": "2026-12-24T07:23+00:00"
-        },
-        {
-          "title": "Nhiều người bất ngờ được gỡ lệnh tạm hoãn xuất cảnh",
-          "link": "https://cafef.vn/nhieu-nguoi-bat-ngo-duoc-go-lenh-tam-hoan-xuat-canh-188261224133709701.chn",
-          "published": "2026-12-24T07:14+00:00"
-        },
-        {
-          "title": "Đối tác Trung Quốc cung cấp lốp xe cho VinFast lãi lớn hơn 4.000 tỷ đồng tại Việt Nam trong 9 tháng đầu 2026",
-          "link": "https://cafef.vn/doi-tac-trung-quoc-cung-cap-lop-xe-cho-vinfast-lai-lon-hon-4000-ty-dong-tai-viet-nam-trong-9-thang-dau-2026-188261224140628002.chn",
-          "published": "2026-12-24T07:06+00:00"
-        },
-        {
-          "title": "Ngân hàng số Timo bất ngờ không thể truy cập được dịch vụ trực tuyến, hiện chưa rõ thời điểm có thể khôi phục",
-          "link": "https://cafef.vn/ngan-hang-so-timo-bat-ngo-khong-the-truy-cap-duoc-dich-vu-truc-tuyen-hien-chua-ro-thoi-diem-co-the-khoi-phuc-188261224134037483.chn",
-          "published": "2026-12-24T06:40+00:00"
         }
       ],
       "error": null
@@ -40,29 +40,29 @@
       "scope": "domestic",
       "items": [
         {
+          "title": "Nhịp đập Thị trường 24/12: Hơn 443 mã giảm giá, VN-Index giảm gần 35 điểm",
+          "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2412-hon-443-ma-giam-gia-vn-index-giam-gan-35-diem-1636-1527009.htm",
+          "published": "2026-12-24T09:57+00:00"
+        },
+        {
+          "title": "Sân bay Cà Mau hoạt động trở lại sau 12 tháng nâng cấp hạ tầng",
+          "link": "http://vietstock.vn/2026/12/san-bay-ca-mau-hoat-dong-tro-lai-sau-12-thang-nang-cap-ha-tang-768-1527132.htm",
+          "published": "2026-12-24T09:40+00:00"
+        },
+        {
+          "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Giải quyết dứt điểm những tồn đọng kéo dài, chủ động ngăn ngừa lãng phí mới",
+          "link": "http://vietstock.vn/2026/12/tong-bi-thu-chu-tich-nuoc-to-lam-giai-quyet-dut-diem-nhung-ton-dong-keo-dai-chu-dong-ngan-ngua-lang-phi-moi-761-1527130.htm",
+          "published": "2026-12-24T09:32+00:00"
+        },
+        {
+          "title": "Chủ “Tứ giác Bến Thành” sạch 10,000 tỷ nợ gốc trái phiếu sau hơn 2 năm về tay chủ mới",
+          "link": "http://vietstock.vn/2026/12/chu-tu-giac-ben-thanh-sach-10000-ty-no-goc-trai-phieu-sau-hon-2-nam-ve-tay-chu-moi-3118-1527128.htm",
+          "published": "2026-12-24T09:30+00:00"
+        },
+        {
           "title": "Giá xăng, dầu đồng loạt tăng từ 15h ngày 24/12",
           "link": "http://vietstock.vn/2026/12/gia-xang-dau-dong-loat-tang-tu-15h-ngay-2412-34-1527122.htm",
           "published": "2026-12-24T08:57+00:00"
-        },
-        {
-          "title": "Bà Dương Hoài Liên được bổ nhiệm làm Chủ tịch HĐQT LPBank",
-          "link": "http://vietstock.vn/2026/12/ba-duong-hoai-lien-duoc-bo-nhiem-lam-chu-tichhdqt-lpbank-214-1527108.htm",
-          "published": "2026-12-24T08:56+00:00"
-        },
-        {
-          "title": "Shark Thủy phải bồi thường 5.870 tỷ đồng",
-          "link": "http://vietstock.vn/2026/12/shark-thuy-phai-boi-thuong-5870-ty-dong-4260-1527120.htm",
-          "published": "2026-12-24T08:32+00:00"
-        },
-        {
-          "title": "Liên danh Golf Xuân Thành - Khách sạn Trí Đức dự thầu khu đô thị sân gôn hơn 7.2 ngàn tỷ tại Nghệ An",
-          "link": "http://vietstock.vn/2026/12/lien-danh-golf-xuan-thanh-khach-san-tri-duc-du-thau-khu-do-thi-san-gon-hon-72-ngan-ty-tai-nghe-an-4222-1527094.htm",
-          "published": "2026-12-24T08:25+00:00"
-        },
-        {
-          "title": "Hai tổ chức liên quan lãnh đạo VDP muốn bán sạch 1.35 triệu cp trước đại hội thay đổi nhân sự",
-          "link": "http://vietstock.vn/2026/12/hai-to-chuc-lien-quan-lanh-dao-vdp-muon-ban-sach-135-trieu-cp-truoc-dai-hoi-thay-doi-nhan-su-739-1527076.htm",
-          "published": "2026-12-24T08:09+00:00"
         }
       ],
       "error": null
@@ -73,14 +73,14 @@
       "scope": "intl",
       "items": [
         {
-          "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-          "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-          "published": "2026-12-24T06:00+00:00"
-        },
-        {
           "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
           "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
           "published": "2026-12-23T22:12+00:00"
+        },
+        {
+          "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+          "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+          "published": "2026-12-24T06:00+00:00"
         },
         {
           "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
@@ -93,9 +93,9 @@
           "published": "2026-12-23T22:19+00:00"
         },
         {
-          "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-          "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-          "published": "2026-12-24T06:41+00:00"
+          "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+          "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+          "published": "2026-12-24T00:27+00:00"
         }
       ],
       "error": null
