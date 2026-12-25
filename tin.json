@@ -1,11 +1,26 @@
 {
-  "generated_at": "2026-12-25T15:13:20+00:00",
+  "generated_at": "2026-12-25T20:35:33+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Điều xe cẩu 8 trục, sức nâng 500 tấn đưa 4 cỗ máy lên nóc tòa nhà cao 46m ở TP.HCM để làm một việc kéo dài khoảng 6 tháng",
+          "link": "https://cafef.vn/dieu-xe-cau-8-truc-suc-nang-500-tan-dua-4-co-may-len-noc-toa-nha-cao-46m-o-tphcm-de-lam-mot-viec-keo-dai-khoang-6-thang-188261225234134683.chn",
+          "published": "2026-12-25T17:04+00:00"
+        },
+        {
+          "title": "Quỹ đầu tư Singapore thâu tóm doanh nghiệp lớn nhất Việt Nam sản xuất thứ “vàng đen” giá tới 50 triệu đồng/kg",
+          "link": "https://cafef.vn/quy-dau-tu-singapore-thau-tom-doanh-nghiep-lon-nhat-viet-nam-san-xuat-thu-vang-den-gia-toi-50-trieu-dong-kg-188261225233950996.chn",
+          "published": "2026-12-25T17:03+00:00"
+        },
+        {
+          "title": "Bà Thái Hương bán nước mắm và lời ‘tiên tri’ từ 14 năm trước",
+          "link": "https://cafef.vn/ba-thai-huong-ban-nuoc-mam-va-loi-tien-tri-tu-14-nam-truoc-188261225233332704.chn",
+          "published": "2026-12-25T17:01+00:00"
+        },
         {
           "title": "Kỳ II: Khi nước Mỹ quay lưng với toàn cầu hóa",
           "link": "https://cafef.vn/ky-ii-khi-nuoc-my-quay-lung-voi-toan-cau-hoa-188261225192909065.chn",
@@ -15,21 +30,6 @@
           "title": "VNPT và KDDI ra mắt dayup: Thương hiệu di động số trao quyền chủ động cho người dùng trẻ",
           "link": "https://cafef.vn/vnpt-va-kddi-ra-mat-dayup-thuong-hieu-di-dong-so-trao-quyen-chu-dong-cho-nguoi-dung-tre-188261225160214417.chn",
           "published": "2026-12-25T12:30+00:00"
-        },
-        {
-          "title": "Chuyên gia FPT dùng AI \"soi\" phần mềm của Microsoft, tìm ra 3 lỗ hổng: Có lỗi nằm ngay trong bộ Office hàng triệu người dùng mỗi ngày",
-          "link": "https://cafef.vn/chuyen-gia-fpt-dung-ai-soi-phan-mem-cua-microsoft-tim-ra-3-lo-hong-co-loi-nam-ngay-trong-bo-office-hang-trieu-nguoi-dung-moi-ngay-188261225183105.chn",
-          "published": "2026-12-25T11:53+00:00"
-        },
-        {
-          "title": "SBI Holdings, FPT, GELEX và VIXEX bắt tay hợp tác, mở đường cho một thương vụ bom tấn trong lĩnh vực tài sản số",
-          "link": "https://cafef.vn/sbi-holdings-fpt-gelex-va-vixex-bat-tay-hop-tac-mo-duong-cho-mot-thuong-vu-bom-tan-trong-linh-vuc-tai-san-so-188261225185145207.chn",
-          "published": "2026-12-25T11:51+00:00"
-        },
-        {
-          "title": "DN của tỷ phú Phạm Nhật Vượng khai trương 10 siêu trạm sạc xuyên Việt: Mỗi trạm rộng 7.000 m2, phục vụ 100 ô tô điện cùng lúc",
-          "link": "https://cafef.vn/dn-cua-ty-phu-pham-nhat-vuong-khai-truong-10-sieu-tram-sac-xuyen-viet-moi-tram-rong-7000-m2-phuc-vu-100-o-to-dien-cung-luc-18826122518503758.chn",
-          "published": "2026-12-25T11:50+00:00"
         }
       ],
       "error": null
@@ -39,6 +39,11 @@
       "name": "Vietstock",
       "scope": "domestic",
       "items": [
+        {
+          "title": "TKV ước tiêu thụ kỷ lục hơn 54 triệu tấn than",
+          "link": "http://vietstock.vn/2026/12/tkv-uoc-tieu-thu-ky-luc-hon-54-trieu-tan-than-768-1527912.htm",
+          "published": "2026-12-25T16:02+00:00"
+        },
         {
           "title": "Một doanh nghiệp bất động sản bất ngờ mua lại trước hạn toàn bộ 11,000 tỷ đồng trái phiếu",
           "link": "http://vietstock.vn/2026/12/mot-doanh-nghiep-bat-dong-san-bat-ngo-mua-lai-truoc-han-toan-bo-11000-ty-dong-trai-phieu-3118-1527904.htm",
@@ -58,11 +63,6 @@
           "title": "Tham tán thương mại Việt Nam tại Hoa Kỳ: Cạnh tranh tại Hoa Kỳ không còn chỉ nằm ở giá",
           "link": "http://vietstock.vn/2026/12/tham-tan-thuong-mai-viet-nam-tai-hoa-ky-canh-tranh-tai-hoa-ky-khong-con-chi-nam-o-gia-768-1527829.htm",
           "published": "2026-12-25T13:02+00:00"
-        },
-        {
-          "title": "Một công ty quản lý quỹ bị phạt vì vi phạm quy định phòng chống rửa tiền",
-          "link": "http://vietstock.vn/2026/12/mot-cong-ty-quan-ly-quy-bi-phat-vi-vi-pham-quy-dinh-phong-chong-rua-tien-737-1527847.htm",
-          "published": "2026-12-25T12:47+00:00"
         }
       ],
       "error": null
@@ -83,14 +83,14 @@
           "published": "2026-12-25T00:22+00:00"
         },
         {
-          "title": "Business is booming in the year-round Christmas town",
-          "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-          "published": "2026-12-24T22:35+00:00"
-        },
-        {
           "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
           "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
           "published": "2026-12-24T16:34+00:00"
+        },
+        {
+          "title": "Business is booming in the year-round Christmas town",
+          "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+          "published": "2026-12-24T22:35+00:00"
         },
         {
           "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
