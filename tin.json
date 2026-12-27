@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-26T22:12:55+00:00",
+  "generated_at": "2026-12-27T01:30:31+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Kỳ V: Việt Nam và bài toán phân bổ nguồn lực quốc gia",
+          "link": "https://cafef.vn/ky-v-viet-nam-va-bai-toan-phan-bo-nguon-luc-quoc-gia-188261227081242526.chn",
+          "published": "2026-12-27T01:12+00:00"
+        },
         {
           "title": "Từ 28/12, một mỏ khoáng sản chiến lược trữ lượng 372.000 tấn của Việt Nam tạm dừng khai thác",
           "link": "https://cafef.vn/tu-28-12-mot-mo-khoang-san-chien-luoc-tru-luong-372000-tan-cua-viet-nam-tam-dung-khai-thac-188261226225924402.chn",
@@ -25,11 +30,6 @@
           "title": "Truy tố hai cựu lãnh đạo Trường Đại học Kinh Bắc vì chiếm đoạt con dấu",
           "link": "https://cafef.vn/truy-to-hai-cuu-lanh-dao-truong-dai-hoc-kinh-bac-vi-chiem-doat-con-dau-188261226201429148.chn",
           "published": "2026-12-26T13:37+00:00"
-        },
-        {
-          "title": "Tổng công ty Sông Thu hạ thủy tàu buồm khổng lồ cho Pháp, cao bằng nhà 20 tầng, dùng sức gió chở hơn 1.200 tấn hàng vượt Đại Tây Dương",
-          "link": "https://cafef.vn/tong-cong-ty-song-thu-ha-thuy-tau-buom-khong-lo-cho-phap-cao-bang-nha-20-tang-dung-suc-gio-cho-hon-1200-tan-hang-vuot-dai-tay-duong-188261226111143092.chn",
-          "published": "2026-12-26T13:15+00:00"
         }
       ],
       "error": null
@@ -40,6 +40,21 @@
       "scope": "domestic",
       "items": [
         {
+          "title": "AMI Renewables Quảng Bình nghiên cứu tổ hợp trung tâm dữ liệu 366 MW tại Quảng Trị",
+          "link": "http://vietstock.vn/2026/12/ami-renewables-quang-binh-nghien-cuu-to-hop-trung-tam-du-lieu-366-mw-tai-quang-tri-768-1528113.htm",
+          "published": "2026-12-27T01:27+00:00"
+        },
+        {
+          "title": "Sonadezi đặt mục tiêu lãi sau thuế hơn 1,500 tỷ năm 2027",
+          "link": "http://vietstock.vn/2026/12/sonadezi-dat-muc-tieu-lai-sau-thue-hon-1500-ty-nam-2027-737-1528095.htm",
+          "published": "2026-12-27T01:02+00:00"
+        },
+        {
+          "title": "Phân tích kỹ thuật chứng khoán Việt Nam: Tuần 28-31/12/2026",
+          "link": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-chung-khoan-viet-nam-tuan-28-31122026-585-1527921.htm",
+          "published": "2026-12-27T00:30+00:00"
+        },
+        {
           "title": "Chuyên gia: Người trẻ muốn trải nghiệm nhiều nơi ở thay vì an cư một chỗ",
           "link": "http://vietstock.vn/2026/12/chuyen-gia-nguoi-tre-muon-trai-nghiem-nhieu-noi-o-thay-vi-an-cu-mot-cho-4220-1528087.htm",
           "published": "2026-12-26T17:10+00:00"
@@ -48,21 +63,6 @@
           "title": "Vinhomes dự kiến xây 86 tòa chung cư trong khu đô thị hơn 100,000 dân",
           "link": "http://vietstock.vn/2026/12/vinhomes-du-kien-xay-86-toa-chung-cu-trong-khu-do-thi-hon-100000-dan-737-1528090.htm",
           "published": "2026-12-26T17:08+00:00"
-        },
-        {
-          "title": "Cà Mau huy động 106.000 tỷ đồng vốn đầu tư toàn xã hội cho năm 2027",
-          "link": "http://vietstock.vn/2026/12/ca-mau-huy-dong-106000-ty-dong-von-dau-tu-toan-xa-hoi-cho-nam-2027-761-1528110.htm",
-          "published": "2026-12-26T15:30+00:00"
-        },
-        {
-          "title": "Cao tốc Biên Hòa-Vũng Tàu dự kiến thông xe đồng bộ trước Tết Dương lịch 2027",
-          "link": "http://vietstock.vn/2026/12/cao-toc-bien-hoa-vung-tau-du-kien-thong-xe-dong-bo-truoc-tet-duong-lich-2027-4221-1528108.htm",
-          "published": "2026-12-26T14:45+00:00"
-        },
-        {
-          "title": "HNX chuyển cổ phiếu sang HOSE: Bạn đã biết về Prime Board và Standard Board?",
-          "link": "http://vietstock.vn/2026/12/hnx-chuyen-co-phieu-sang-hose-ban-da-biet-ve-prime-board-va-standard-board-830-1528089.htm",
-          "published": "2026-12-26T14:02+00:00"
         }
       ],
       "error": null
