@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-30T06:57:09+00:00",
+  "generated_at": "2026-12-30T07:43:56+00:00",
   "sources": [
     {
       "id": "cafef",
       "name": "CafeF",
       "scope": "domestic",
       "items": [
+        {
+          "title": "Viettel lập kỷ lục tăng trưởng 18,2% năm 2026, đóng góp 44,8 nghìn tỷ đồng vào ngân sách",
+          "link": "https://cafef.vn/viettel-lap-ky-luc-tang-truong-182-nam-2026-dong-gop-448-nghin-ty-dong-vao-ngan-sach-188261230125822905.chn",
+          "published": "2026-12-30T06:57+00:00"
+        },
         {
           "title": "Cổ phiếu công ty nông nghiệp của ông Trần Bá Dương xuống đáy lịch sử, vốn hóa bốc hơi gần 2.000 tỷ đồng sau chưa đầy một tuần",
           "link": "https://cafef.vn/co-phieu-cong-ty-nong-nghiep-cua-ong-tran-ba-duong-xuong-day-lich-su-von-hoa-boc-hoi-gan-2000-ty-dong-sau-chua-day-mot-tuan-188261230134157104.chn",
@@ -25,11 +30,6 @@
           "title": "BSR hướng tới dấu mốc 30 năm phát triển với khát vọng tăng trưởng mới",
           "link": "https://cafef.vn/bsr-huong-toi-dau-moc-30-nam-phat-trien-voi-khat-vong-tang-truong-moi-188261230121822142.chn",
           "published": "2026-12-30T06:30+00:00"
-        },
-        {
-          "title": "BSR triển khai dự án đường dây đấu nối và trạm biến áp 110 kV tại NMLD Dung Quất",
-          "link": "https://cafef.vn/bsr-trien-khai-du-an-duong-day-dau-noi-va-tram-bien-ap-110-kv-tai-nmld-dung-quat-188261230121227271.chn",
-          "published": "2026-12-30T06:30+00:00"
         }
       ],
       "error": null
@@ -40,29 +40,29 @@
       "scope": "domestic",
       "items": [
         {
+          "title": "TPHCM phá kỷ lục tăng trưởng, lần đầu thu ngân sách vượt 1 triệu tỷ đồng",
+          "link": "http://vietstock.vn/2026/12/tphcm-pha-ky-luc-tang-truong-lan-dau-thu-ngan-sach-vuot-1-trieu-ty-dong-761-1529376.htm",
+          "published": "2026-12-30T07:41+00:00"
+        },
+        {
+          "title": "Nhịp đập Thị trường 30/12: Rung lắc quanh ngưỡng 1,566 điểm",
+          "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3012-rung-lac-quanh-nguong-1566-diem-1636-1529266.htm",
+          "published": "2026-12-30T07:17+00:00"
+        },
+        {
+          "title": "GVR có thêm thành viên HĐQT đến từ Đại học Kinh tế TPHCM",
+          "link": "http://vietstock.vn/2026/12/gvr-co-them-thanh-vien-hdqt-den-tu-dai-hoc-kinh-te-tphcm-214-1529337.htm",
+          "published": "2026-12-30T07:14+00:00"
+        },
+        {
+          "title": "IDC tính thoái sạch vốn tại cảng Mỹ Xuân A hơn 50ha ở TPHCM trước hạn vận hành năm 2027",
+          "link": "http://vietstock.vn/2026/12/idc-tinh-thoai-sach-von-tai-cang-my-xuan-a-hon-50ha-o-tphcm-truoc-han-van-hanh-nam-2027-737-1529338.htm",
+          "published": "2026-12-30T07:11+00:00"
+        },
+        {
           "title": "Đồng yên yếu thách thức BoJ trong năm 2027",
           "link": "http://vietstock.vn/2026/12/dong-yen-yeu-thach-thuc-boj-trong-nam-2027-772-1529368.htm",
           "published": "2026-12-30T06:51+00:00"
-        },
-        {
-          "title": "Bất động sản công nghiệp: Cuộc đua mới không nằm ở giá thuê",
-          "link": "http://vietstock.vn/2026/12/bat-dong-san-cong-nghiep-cuoc-dua-moi-khong-nam-o-gia-thue-4220-1529352.htm",
-          "published": "2026-12-30T06:37+00:00"
-        },
-        {
-          "title": "Thời điểm nào thuận lợi để lãi suất hạ nhiệt?",
-          "link": "http://vietstock.vn/2026/12/thoi-diem-nao-thuan-loi-de-lai-suat-ha-nhiet-757-1529344.htm",
-          "published": "2026-12-30T06:26+00:00"
-        },
-        {
-          "title": "Phân tích kỹ thuật phiên chiều 30/12: Diễn biến giằng co",
-          "link": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-3012-dien-bien-giang-co-585-1529333.htm",
-          "published": "2026-12-30T06:04+00:00"
-        },
-        {
-          "title": "Chu kỳ bất động sản 2026: Người mua đã dừng vay",
-          "link": "http://vietstock.vn/2026/12/chu-ky-bat-dong-san-2026-nguoi-mua-da-dung-vay-4222-1529223.htm",
-          "published": "2026-12-30T06:02+00:00"
         }
       ],
       "error": null
